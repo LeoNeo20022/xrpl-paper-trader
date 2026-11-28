@@ -10039,7 +10039,7 @@
     "last_ratio_net": 0.9906,
     "legs": [],
     "name": "BMT",
-    "peak_hours": 8.67,
+    "peak_hours": 8.75,
     "peak_x": 0.9906,
     "pool_xrp_entry": 6090.82129,
     "remaining": 1.0,
@@ -13836,7 +13836,7 @@
     "excursion_src": "live from 2026-11-27T08:23",
     "issuer": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q",
     "key": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX",
-    "last_ratio_net": 0.9978,
+    "last_ratio_net": 0.9979,
     "legs": [],
     "name": "PLX",
     "peak_hours": 25.12,
@@ -18305,7 +18305,7 @@
     "excursion_src": "live from 2026-11-27T08:23",
     "issuer": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q",
     "key": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX",
-    "last_ratio_net": 0.9978,
+    "last_ratio_net": 0.9979,
     "legs": [],
     "name": "PLX",
     "peak_hours": 25.12,
@@ -18367,7 +18367,7 @@
     "last_ratio_net": 0.9955,
     "legs": [],
     "name": "PHNIX",
-    "peak_hours": 0.42,
+    "peak_hours": 0.5,
     "peak_x": 0.9955,
     "pool_xrp_entry": 190207.873921,
     "remaining": 1.0,
@@ -18389,8 +18389,8 @@
   "trustset_fees_xrp": 0.20734199999999936
  },
  "scalp": {
-  "buys_today": 9,
-  "cash_usd": 73.210066,
+  "buys_today": 10,
+  "cash_usd": 63.210047,
   "closed": [
    {
     "amm_fee": 0.00224,
@@ -33043,11 +33043,36 @@
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1795803535.9188142,
    "rwxrCZTjrxXmtYA6v6krDKjjFaRuUiAhvJ-62756C6C00000000000000000000000000000000": 1795559911.753455
   },
-  "net_fees_xrp": 1.2057659999999484,
-  "positions": [],
+  "net_fees_xrp": 1.2058059999999482,
+  "positions": [
+   {
+    "amm_fee": 0.00461,
+    "currency": "44524F5000000000000000000000000000000000",
+    "entry_eff_px": 2.256212304537995,
+    "entry_spot": 2.245595730745664,
+    "issuer": "rszenFJoDdiGjyezQc8pME9KWDQH43Tswh",
+    "key": "rszenFJoDdiGjyezQc8pME9KWDQH43Tswh-44524F5000000000000000000000000000000000",
+    "legs": [],
+    "name": "DROP",
+    "pool_xrp_entry": 113070.636838,
+    "remaining": 1.0,
+    "t": 1795889468.0040598,
+    "tf": 0.0,
+    "tokens_gross": 4.758311836468799,
+    "tokens_net": 4.735921670154581,
+    "tp_done": false,
+    "ts": "2026-11-28T18:11:08+00:00",
+    "usd_cost": 10.0,
+    "warnings": [
+     "only 27% of LP burned (liquidity can be pulled)"
+    ],
+    "xrp_cost": 10.685244745530897,
+    "xrp_usd_entry": 0.93587
+   }
+  ],
   "start_usd": 100.0,
   "start_xrp_usd": 1.28151,
-  "trustset_fees_xrp": 0.6027570000000085
+  "trustset_fees_xrp": 0.6027770000000086
  },
  "slow_scalp": {
   "buys_today": 4,
@@ -45040,7 +45065,7 @@
     "excursion_src": "live from 2026-11-27T18:23",
     "issuer": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q",
     "key": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX",
-    "last_ratio_net": 0.9919,
+    "last_ratio_net": 0.992,
     "legs": [],
     "name": "PLX",
     "peak_hours": 15.12,
@@ -45158,11 +45183,11 @@
     "excursion_src": "live from 2026-11-28T17:46",
     "issuer": "raHJ4Jz9PYk356wWaDMYw79B17iWtfsSMi",
     "key": "raHJ4Jz9PYk356wWaDMYw79B17iWtfsSMi-404",
-    "last_ratio_net": 0.9912,
+    "last_ratio_net": 0.9916,
     "legs": [],
     "name": "404",
-    "peak_hours": 0.42,
-    "peak_x": 0.9912,
+    "peak_hours": 0.5,
+    "peak_x": 0.9916,
     "pool_xrp_entry": 10876.710469,
     "remaining": 1.0,
     "t": 1795887667.6745903,
