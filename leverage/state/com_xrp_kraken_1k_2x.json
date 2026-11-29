@@ -21,15 +21,15 @@
   "LONG": 0,
   "SHORT": 49,
   "TIE": 0,
-  "IDLE": 3148
+  "IDLE": 3149
  },
  "started": "2026-10-26T18:15:00+00:00",
  "start_price": 1.2998,
- "last_candle_ts": 1795915500,
+ "last_candle_ts": 1795916400,
  "venue": "Kraken Derivatives US PXRPUH (paper)",
- "last_run": "2026-11-29T01:34:06+00:00",
+ "last_run": "2026-11-29T01:49:04+00:00",
  "rules_fired": {
-  "R3": 729,
+  "R3": 730,
   "R1": 333,
   "R6": 76
  },
