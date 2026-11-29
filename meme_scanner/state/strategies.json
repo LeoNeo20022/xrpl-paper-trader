@@ -10107,7 +10107,7 @@
     "excursion_src": "live from 2026-11-29T12:21",
     "issuer": "rU5nUwkBUPx3MFPQSHmMnr9S9yg4g8cKLc",
     "key": "rU5nUwkBUPx3MFPQSHmMnr9S9yg4g8cKLc-XYZ",
-    "last_ratio_net": 1.0031,
+    "last_ratio_net": 1.003,
     "legs": [],
     "name": "XYZ",
     "peak_hours": 0.08,
@@ -10120,7 +10120,7 @@
     "tokens_net": 237930.06921768852,
     "tp_done": false,
     "trigger": "dip_bounce: 19.5% below 24h high 5.61156e-05 XRP, age 36.3d",
-    "trough_x": 1.0031,
+    "trough_x": 1.003,
     "ts": "2026-11-29T12:16:28+00:00",
     "usd_cost": 10.0,
     "warnings": [
@@ -13995,7 +13995,7 @@
     "last_ratio_net": 0.9977,
     "legs": [],
     "name": "PHNIX",
-    "peak_hours": 8.94,
+    "peak_hours": 9.03,
     "peak_x": 0.9977,
     "pool_xrp_entry": 190654.940836,
     "remaining": 1.0,
@@ -18533,7 +18533,7 @@
     "last_ratio_net": 1.0024,
     "legs": [],
     "name": "PHNIX",
-    "peak_hours": 18.67,
+    "peak_hours": 18.76,
     "peak_x": 1.0024,
     "pool_xrp_entry": 190207.873921,
     "remaining": 1.0,
@@ -18584,8 +18584,8 @@
   "trustset_fees_xrp": 0.20738199999999934
  },
  "scalp": {
-  "buys_today": 4,
-  "cash_usd": 63.197078,
+  "buys_today": 5,
+  "cash_usd": 53.19706,
   "closed": [
    {
     "amm_fee": 0.00224,
@@ -33406,7 +33406,7 @@
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1795954588.359249,
    "rwxrCZTjrxXmtYA6v6krDKjjFaRuUiAhvJ-62756C6C00000000000000000000000000000000": 1795559911.753455
   },
-  "net_fees_xrp": 1.2061259999999467,
+  "net_fees_xrp": 1.2061659999999466,
   "positions": [
    {
     "amm_fee": 0.0006,
@@ -33436,11 +33436,33 @@
     ],
     "xrp_cost": 10.819466383917945,
     "xrp_usd_entry": 0.92426
+   },
+   {
+    "amm_fee": 0.0,
+    "currency": "41524D5900000000000000000000000000000000",
+    "entry_eff_px": 0.004838071698647443,
+    "entry_spot": 0.004837825831661848,
+    "issuer": "rGG3wQ4kUzd7Jnmk1n5NWPZjjut62kCBfC",
+    "key": "rGG3wQ4kUzd7Jnmk1n5NWPZjjut62kCBfC-41524D5900000000000000000000000000000000",
+    "legs": [],
+    "name": "ARMY",
+    "pool_xrp_entry": 221354.631592,
+    "remaining": 1.0,
+    "t": 1795955188.2237024,
+    "tf": 0.0,
+    "tokens_gross": 2240.941279247145,
+    "tokens_net": 2240.8273963798492,
+    "tp_done": false,
+    "ts": "2026-11-29T12:26:28+00:00",
+    "usd_cost": 10.0,
+    "warnings": [],
+    "xrp_cost": 10.841283607979184,
+    "xrp_usd_entry": 0.9224
    }
   ],
   "start_usd": 100.0,
   "start_xrp_usd": 1.28151,
-  "trustset_fees_xrp": 0.6029370000000087
+  "trustset_fees_xrp": 0.6029570000000087
  },
  "slow_scalp": {
   "buys_today": 4,
@@ -45736,7 +45758,7 @@
     "excursion_src": "live from 2026-11-29T03:44",
     "issuer": "rU5nUwkBUPx3MFPQSHmMnr9S9yg4g8cKLc",
     "key": "rU5nUwkBUPx3MFPQSHmMnr9S9yg4g8cKLc-XYZ",
-    "last_ratio_net": 1.0637,
+    "last_ratio_net": 1.0636,
     "legs": [],
     "name": "XYZ",
     "peak_hours": 8.69,
@@ -45769,7 +45791,7 @@
     "last_ratio_net": 0.9906,
     "legs": [],
     "name": "DROP",
-    "peak_hours": 0.08,
+    "peak_hours": 0.17,
     "peak_x": 0.9906,
     "pool_xrp_entry": 113009.43187,
     "remaining": 1.0,
