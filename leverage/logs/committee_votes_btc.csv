@@ -3270,3 +3270,4 @@ ts,coin,decision,in_position,long_scout,short_scout,idle_guard,chart_reader,long
 2026-11-29T17:45:00+00:00,BTCUSDT,IDLE,FLAT,IDLE,IDLE,SHORT,SHORT,0,0,0.6,0.6,no uptrend,no downtrend,"no red flags, big trend down",at resistance 60190,0.0049,0.35,3.04,85,11,,1,1,down,down,below,0.88,,,
 2026-11-29T18:00:00+00:00,BTCUSDT,IDLE,FLAT,IDLE,IDLE,SHORT,SHORT,0,0,0.6,0.6,no uptrend,no downtrend,"no red flags, big trend down",at resistance 60190,0.0049,-0.17,3.02,83,11,,1,1,down,down,below,1.11,,,
 2026-11-29T18:15:00+00:00,BTCUSDT,IDLE,FLAT,IDLE,IDLE,SHORT,SHORT,0,0,0.6,0.6,no uptrend,no downtrend,"no red flags, big trend down",at resistance 60190,0.0049,-0.17,3.02,83,11,,1,1,down,down,below,1.11,,,
+2026-11-29T18:30:00+00:00,BTCUSDT,IDLE,FLAT,IDLE,IDLE,IDLE,SHORT,0,0,0,0.6,no uptrend,no downtrend,5m volatility spike,at resistance 60190,0.0049,-0.17,3.02,83,11,,1,1,down,down,below,1.11,,,
