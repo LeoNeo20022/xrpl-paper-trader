@@ -1945,3 +1945,4 @@ ts,line,leverage,price,prices_5m,prices_1h,funding_source,trend_1h,rsi_1h,value_
 2026-12-03T10:41:39+00:00,lev_ta_2x,2,0.8807,binance_spot_data_api,binance_spot_data_api,okx_proxy,down,16.81,100,99.734,-0.266,19.6724,-11.977,31.6973,FLAT,,,,,33,12,3,30,5.9758,-0.0242,5.9516,0,0.0,17.36,68.0368,0
 2026-12-03T10:56:39+00:00,lev_ta_2x,2,0.8795,binance_spot_data_api,binance_spot_data_api,okx_proxy,down,16.81,100,99.734,-0.266,19.6724,-11.977,31.79,FLAT,,,,,33,12,3,30,5.9758,-0.0242,5.9516,0,0.0,17.36,67.9441,0
 2026-12-03T11:11:40+00:00,lev_ta_2x,2,0.8755,binance_spot_data_api,binance_spot_data_api,okx_proxy,down,16.47,100,99.734,-0.266,19.6724,-11.977,32.099,FLAT,,,,,33,12,3,30,5.9758,-0.0242,5.9516,0,0.0,17.36,67.6351,0
+2026-12-04T07:15:43+00:00,lev_ta_2x,2,0.8366,binance_spot_data_api,binance_spot_data_api,okx_proxy,down,38.04,100,98.7132,-1.2868,24.6446,-11.977,34.0833,SHORT,0.83358,0.85607,0.7886,1.24415,33,12,3,31,6.0754,-0.0242,6.0512,0,0.0,20.68,64.6299,1

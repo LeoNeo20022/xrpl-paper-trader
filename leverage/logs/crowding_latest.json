@@ -1,26 +1,26 @@
 {
  "xrp": {
-  "funding_pct": -0.0093,
-  "oi_24h_pct": 25.85,
-  "ls_ratio": 2.89,
-  "ls_pctile": 20,
-  "fng": 13,
-  "crowded": "shorts",
-  "long_signals": 1,
-  "short_signals": 3,
+  "funding_pct": 0.0048,
+  "oi_24h_pct": 14.06,
+  "ls_ratio": 3.25,
+  "ls_pctile": 88,
+  "fng": 6,
+  "crowded": null,
+  "long_signals": 2,
+  "short_signals": 2,
   "symbol": "XRPUSDT",
   "crowd_source": "okx_rubik",
   "fng_source": "alternative.me",
   "funding_source": "okx_proxy",
   "trend_1h": null,
-  "ts": "2026-12-03T11:11:42+00:00"
+  "ts": "2026-12-04T07:15:45+00:00"
  },
  "btc": {
-  "funding_pct": 0.0009,
-  "oi_24h_pct": 10.9,
-  "ls_ratio": 3.56,
-  "ls_pctile": 96,
-  "fng": 13,
+  "funding_pct": 0.0063,
+  "oi_24h_pct": 5.45,
+  "ls_ratio": 4.07,
+  "ls_pctile": 98,
+  "fng": 6,
   "crowded": null,
   "long_signals": 2,
   "short_signals": 2,
@@ -29,6 +29,6 @@
   "fng_source": "alternative.me",
   "funding_source": "okx_proxy",
   "trend_1h": null,
-  "ts": "2026-12-03T11:11:42+00:00"
+  "ts": "2026-12-04T07:15:45+00:00"
  }
 }
