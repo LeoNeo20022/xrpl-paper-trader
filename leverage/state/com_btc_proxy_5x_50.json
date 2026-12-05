@@ -21,17 +21,17 @@
   "LONG": 0,
   "SHORT": 0,
   "TIE": 0,
-  "IDLE": 3792
+  "IDLE": 3793
  },
  "started": "2026-10-26T17:00:00+00:00",
  "start_price": 80236.25,
- "crowded_votes": 784,
+ "crowded_votes": 785,
  "rules_fired": {
   "theo": 136,
   "remy": 324,
   "casey": 75
  },
- "last_run": "2026-12-05T04:54:26+00:00",
+ "last_run": "2026-12-05T05:09:26+00:00",
  "max_dd_usd": 0.0,
  "min_equity": 50.0,
  "scaled_from_100": true
