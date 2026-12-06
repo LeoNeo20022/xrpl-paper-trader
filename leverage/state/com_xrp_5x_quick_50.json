@@ -21,20 +21,20 @@
   "LONG": 0,
   "SHORT": 49,
   "TIE": 0,
-  "IDLE": 3864
+  "IDLE": 3865
  },
  "started": "2026-10-26T17:15:00+00:00",
  "start_price": 1.301,
  "max_dd_usd": 8.470586389313347,
  "min_equity": 45.59534325524476,
- "last_run": "2026-12-06T11:29:04+00:00",
+ "last_run": "2026-12-06T11:44:05+00:00",
  "scaled_from_100": true,
  "rules_fired": {
   "R3": 904,
   "R1": 445,
   "R6": 76
  },
- "crowded_votes": 1084,
+ "crowded_votes": 1085,
  "loss_usd": -16.074427077358997,
  "win_usd": 26.520450040022084
 }
