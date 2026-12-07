@@ -948,8 +948,8 @@
   "trustset_fees_xrp": 0.03166299999999997
  },
  "dip_bounce": {
-  "buys_today": 1,
-  "cash_usd": 66.111511,
+  "buys_today": 2,
+  "cash_usd": 56.111495,
   "closed": [
    {
     "amm_fee": 0.00255,
@@ -10988,7 +10988,7 @@
    "rwfGtVZKpPX6vb51xE5RGTgXkQ4W9wSUrz-53504C4153480000000000000000000000000000": 1793923380.3853269,
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1796219943.4692442
   },
-  "net_fees_xrp": 1.3137279999999745,
+  "net_fees_xrp": 1.3137679999999743,
   "positions": [
    {
     "amm_fee": 0.00145,
@@ -11031,7 +11031,7 @@
     "last_ratio_net": 0.9775,
     "legs": [],
     "name": "X",
-    "peak_hours": 0.17,
+    "peak_hours": 0.25,
     "peak_x": 0.9775,
     "pool_xrp_entry": 9386.164574,
     "remaining": 1.0,
@@ -11050,12 +11050,35 @@
     ],
     "xrp_cost": 12.460438109003912,
     "xrp_usd_entry": 0.80254
+   },
+   {
+    "amm_fee": 0.01,
+    "currency": "4E4F525448000000000000000000000000000000",
+    "entry_eff_px": 0.0001422901422884448,
+    "entry_spot": 0.00014076060663622956,
+    "issuer": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ",
+    "key": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ-4E4F525448000000000000000000000000000000",
+    "legs": [],
+    "name": "NORTH",
+    "pool_xrp_entry": 16258.634518,
+    "remaining": 1.0,
+    "t": 1796643762.6813917,
+    "tf": 0.0,
+    "tokens_gross": 88197.99593271007,
+    "tokens_net": 87249.91915758431,
+    "tp_done": false,
+    "trigger": "dip_bounce: 15.9% below 24h high 0.000167294 XRP, age 407.7d",
+    "ts": "2026-12-07T11:42:42+00:00",
+    "usd_cost": 10.0,
+    "warnings": [],
+    "xrp_cost": 12.414803411587977,
+    "xrp_usd_entry": 0.80549
    }
   ],
   "start_ts": "2026-10-24T13:37:52+00:00",
   "start_usd": 100.0,
   "start_xrp_usd": 1.28033,
-  "trustset_fees_xrp": 0.6568040000000054
+  "trustset_fees_xrp": 0.6568240000000054
  },
  "hold": {
   "buys_today": 1,
@@ -15451,7 +15474,7 @@
     "excursion_src": "live from 2026-12-06T21:00",
     "issuer": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ",
     "key": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ-4E4F525448000000000000000000000000000000",
-    "last_ratio_net": 2.2248,
+    "last_ratio_net": 2.1485,
     "legs": [
      {
       "fraction_of_buy": 0.5,
@@ -37995,7 +38018,7 @@
     "last_ratio_net": 0.9857,
     "legs": [],
     "name": "XYZ",
-    "peak_hours": 0.17,
+    "peak_hours": 0.25,
     "peak_x": 0.9857,
     "pool_xrp_entry": 5682.725292,
     "remaining": 1.0,
@@ -51540,7 +51563,7 @@
     "excursion_src": "live from 2026-12-07T02:14",
     "issuer": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q",
     "key": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX",
-    "last_ratio_net": 0.9956,
+    "last_ratio_net": 0.9955,
     "legs": [],
     "name": "PLX",
     "peak_hours": 0.25,
