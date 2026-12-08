@@ -21,10 +21,10 @@
   "LONG": 0,
   "SHORT": 39,
   "TIE": 0,
-  "IDLE": 4066
+  "IDLE": 4067
  },
- "last_run": "2026-12-08T11:01:21+00:00",
- "crowded_votes": 1088,
+ "last_run": "2026-12-08T11:16:21+00:00",
+ "crowded_votes": 1089,
  "rules_fired": {
   "R6": 120,
   "R3": 756,
