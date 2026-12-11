@@ -11300,7 +11300,7 @@
     "last_ratio_net": 1.0787,
     "legs": [],
     "name": "X",
-    "peak_hours": 17.49,
+    "peak_hours": 17.57,
     "peak_x": 1.0787,
     "pool_xrp_entry": 9274.564155,
     "remaining": 1.0,
@@ -15879,7 +15879,7 @@
     "last_ratio_net": 1.0457,
     "legs": [],
     "name": "Laugh",
-    "peak_hours": 29.76,
+    "peak_hours": 29.85,
     "peak_x": 1.0457,
     "pool_xrp_entry": 11587.377849,
     "remaining": 1.0,
@@ -21159,7 +21159,7 @@
     "excursion_src": "live from 2026-12-08T22:35",
     "issuer": "rEjQsRE5gJDng9bnkV2WUYPtgtkD28fWMd",
     "key": "rEjQsRE5gJDng9bnkV2WUYPtgtkD28fWMd-42464F4F54000000000000000000000000000000",
-    "last_ratio_net": 0.8831,
+    "last_ratio_net": 0.8833,
     "legs": [],
     "name": "BFOOT",
     "peak_hours": 8.48,
@@ -21191,7 +21191,7 @@
     "last_ratio_net": 1.0457,
     "legs": [],
     "name": "Laugh",
-    "peak_hours": 29.76,
+    "peak_hours": 29.85,
     "peak_x": 1.0457,
     "pool_xrp_entry": 11587.377849,
     "remaining": 1.0,
@@ -21243,8 +21243,8 @@
   "trustset_fees_xrp": 0.20808199999999907
  },
  "scalp": {
-  "buys_today": 4,
-  "cash_usd": 18.877432,
+  "buys_today": 5,
+  "cash_usd": 8.877416,
   "closed": [
    {
     "amm_fee": 0.00224,
@@ -39725,7 +39725,7 @@
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1796853862.7753053,
    "rwxrCZTjrxXmtYA6v6krDKjjFaRuUiAhvJ-62756C6C00000000000000000000000000000000": 1795559911.753455
   },
-  "net_fees_xrp": 1.2132859999999142,
+  "net_fees_xrp": 1.213325999999914,
   "positions": [
    {
     "amm_fee": 0.00473,
@@ -39765,11 +39765,11 @@
     "excursion_src": "live from 2026-12-11T03:45",
     "issuer": "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd",
     "key": "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000",
-    "last_ratio_net": 0.9977,
+    "last_ratio_net": 0.9979,
     "legs": [],
     "name": "BURN",
-    "peak_hours": 0.17,
-    "peak_x": 0.9977,
+    "peak_hours": 0.25,
+    "peak_x": 0.9979,
     "pool_xrp_entry": 20118.511882,
     "remaining": 1.0,
     "t": 1796960410.140084,
@@ -39842,11 +39842,35 @@
     "warnings": [],
     "xrp_cost": 12.839607621591085,
     "xrp_usd_entry": 0.77884
+   },
+   {
+    "amm_fee": 0.01,
+    "currency": "486F72697A6F6E00000000000000000000000000",
+    "entry_eff_px": 1.2547708337140542,
+    "entry_spot": 1.2414133913113385,
+    "issuer": "rDKJWtrPqKiMBzK9FTVvebMVec7FJtJLx6",
+    "key": "rDKJWtrPqKiMBzK9FTVvebMVec7FJtJLx6-486F72697A6F6E00000000000000000000000000",
+    "legs": [],
+    "name": "Horizon",
+    "pool_xrp_entry": 19539.873211,
+    "remaining": 1.0,
+    "t": 1796961309.9384007,
+    "tf": 0.0,
+    "tokens_gross": 10.345655651670079,
+    "tokens_net": 10.235522792527606,
+    "tp_done": false,
+    "ts": "2026-12-11T03:55:09+00:00",
+    "usd_cost": 10.0,
+    "warnings": [
+     "top-10 holders own 35%"
+    ],
+    "xrp_cost": 12.843235467879069,
+    "xrp_usd_entry": 0.77862
    }
   ],
   "start_usd": 100.0,
   "start_xrp_usd": 1.28151,
-  "trustset_fees_xrp": 0.6065170000000123
+  "trustset_fees_xrp": 0.6065370000000123
  },
  "slow_scalp": {
   "buys_today": 4,
@@ -53821,11 +53845,11 @@
     "excursion_src": "live from 2026-12-11T03:45",
     "issuer": "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd",
     "key": "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000",
-    "last_ratio_net": 0.9977,
+    "last_ratio_net": 0.9979,
     "legs": [],
     "name": "BURN",
-    "peak_hours": 0.17,
-    "peak_x": 0.9977,
+    "peak_hours": 0.25,
+    "peak_x": 0.9979,
     "pool_xrp_entry": 20118.511882,
     "remaining": 1.0,
     "t": 1796960410.140084,
@@ -53882,7 +53906,7 @@
     "last_ratio_net": 0.9936,
     "legs": [],
     "name": "FUZZY",
-    "peak_hours": 0.17,
+    "peak_hours": 0.25,
     "peak_x": 0.9936,
     "pool_xrp_entry": 517914.057706,
     "remaining": 1.0,
