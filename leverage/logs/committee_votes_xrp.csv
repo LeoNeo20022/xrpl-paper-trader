@@ -4606,3 +4606,4 @@ ts,coin,decision,in_position,long_scout,short_scout,idle_guard,chart_reader,long
 2026-12-13T15:45:00+00:00,XRPUSDT,IDLE,FLAT,LONG,IDLE,IDLE,IDLE,0.8,0,0,0,uptrend + 5m RSI pullback 33->46 + MACD turning up,no downtrend,choppy ADX 15,"R3: last 4h close below the 4h EMA200, no new longs",0.0061,-3.92,2.57,77,7,,0,1,down,down,below,0.03,,R3 no longs below 4h EMA200,
 2026-12-13T16:00:00+00:00,XRPUSDT,IDLE,FLAT,IDLE,IDLE,IDLE,IDLE,0,0,0,0,no uptrend,no downtrend,choppy ADX 15,no clear structure,0.0035,-2.83,2.59,84,7,,1,1,down,down,below,-0.37,,,
 2026-12-13T16:15:00+00:00,XRPUSDT,IDLE,FLAT,IDLE,IDLE,IDLE,IDLE,0,0,0,0,no uptrend,no downtrend,choppy ADX 15,no clear structure,0.0035,-2.83,2.59,84,7,,1,1,down,down,below,-0.37,,,
+2026-12-13T16:30:00+00:00,XRPUSDT,IDLE,FLAT,IDLE,IDLE,IDLE,IDLE,0,0,0,0,no uptrend,no downtrend,choppy ADX 15,no clear structure,0.0035,-2.83,2.59,84,7,,1,1,down,down,below,-0.37,,,
