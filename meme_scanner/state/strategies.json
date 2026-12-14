@@ -16220,7 +16220,7 @@
     "excursion_src": "live from 2026-12-12T10:35",
     "issuer": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q",
     "key": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX",
-    "last_ratio_net": 1.0392,
+    "last_ratio_net": 1.0385,
     "legs": [],
     "name": "PLX",
     "peak_hours": 44.08,
@@ -16280,7 +16280,7 @@
     "last_ratio_net": 0.9925,
     "legs": [],
     "name": "Schmeckles",
-    "peak_hours": 28.78,
+    "peak_hours": 28.86,
     "peak_x": 0.9925,
     "pool_xrp_entry": 14322.177837,
     "remaining": 1.0,
@@ -16310,7 +16310,7 @@
     "last_ratio_net": 1.1342,
     "legs": [],
     "name": "BCHAMP",
-    "peak_hours": 28.78,
+    "peak_hours": 28.86,
     "peak_x": 1.1342,
     "pool_xrp_entry": 91275.0767,
     "remaining": 1.0,
@@ -21774,7 +21774,7 @@
     "last_ratio_net": 0.9925,
     "legs": [],
     "name": "Schmeckles",
-    "peak_hours": 28.78,
+    "peak_hours": 28.86,
     "peak_x": 0.9925,
     "pool_xrp_entry": 14322.177837,
     "remaining": 1.0,
@@ -21799,8 +21799,8 @@
   "trustset_fees_xrp": 0.208261999999999
  },
  "scalp": {
-  "buys_today": 3,
-  "cash_usd": 26.483564,
+  "buys_today": 4,
+  "cash_usd": 16.483548,
   "closed": [
    {
     "amm_fee": 0.00224,
@@ -41155,7 +41155,7 @@
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1797019547.9935594,
    "rwxrCZTjrxXmtYA6v6krDKjjFaRuUiAhvJ-62756C6C00000000000000000000000000000000": 1795559911.753455
   },
-  "net_fees_xrp": 1.2149259999999067,
+  "net_fees_xrp": 1.2149659999999065,
   "positions": [
    {
     "amm_fee": 0.00329,
@@ -41241,11 +41241,35 @@
     ],
     "xrp_cost": 12.731879352711255,
     "xrp_usd_entry": 0.78543
+   },
+   {
+    "amm_fee": 0.00052,
+    "currency": "4255524E00000000000000000000000000000000",
+    "entry_eff_px": 3.2886562155764753e-09,
+    "entry_spot": 3.2848990734013426e-09,
+    "issuer": "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd",
+    "key": "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000",
+    "legs": [],
+    "name": "BURN",
+    "pool_xrp_entry": 20430.650866,
+    "remaining": 1.0,
+    "t": 1797232210.3045077,
+    "tf": 0.0,
+    "tokens_gross": 3868051078.574342,
+    "tokens_net": 3863632003.7637715,
+    "tp_done": false,
+    "ts": "2026-12-14T07:10:10+00:00",
+    "usd_cost": 10.0,
+    "warnings": [
+     "top-10 holders own 34%"
+    ],
+    "xrp_cost": 12.706157403877919,
+    "xrp_usd_entry": 0.78702
    }
   ],
   "start_usd": 100.0,
   "start_xrp_usd": 1.28151,
-  "trustset_fees_xrp": 0.6073370000000131
+  "trustset_fees_xrp": 0.6073570000000131
  },
  "slow_scalp": {
   "buys_today": 0,
