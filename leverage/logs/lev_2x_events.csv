@@ -160,3 +160,6 @@ ts,side,price,qty_xrp,notional_usd,margin_usd,fee_usd,realised_pnl_usd,rate,fund
 2026-12-13T08:00:00+00:00,FUNDING,0.7931,171.8985,,,,,6.10137723404e-05,0.008318,False,,,,,,binance_spot_data_api,PAPER-NOT-REAL
 2026-12-13T16:00:00+00:00,FUNDING,0.7836,171.8985,,,,,3.53443057645e-05,0.004761,False,,,,,,binance_spot_data_api,PAPER-NOT-REAL
 2026-12-14T00:00:00+00:00,FUNDING,0.7858,171.8985,,,,,6.11193082839e-05,0.008256,False,,,,,,binance_spot_data_api,PAPER-NOT-REAL
+2026-12-14T08:00:00+00:00,FUNDING,0.7834,171.8985,,,,,-8.8041884124e-06,-0.001186,False,,,,,,binance_spot_data_api,PAPER-NOT-REAL
+2026-12-14T16:00:00+00:00,FUNDING,0.7741,171.8985,,,,,-3.54253121974e-05,-0.004714,False,,,,,,binance_spot_data_api,PAPER-NOT-REAL
+2026-12-15T00:00:00+00:00,FUNDING,0.746,171.8985,,,,,-7.93566526967e-05,-0.010176,False,,,,,,binance_spot_data_api,PAPER-NOT-REAL
