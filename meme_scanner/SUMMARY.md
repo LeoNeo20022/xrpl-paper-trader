@@ -3,19 +3,19 @@
 Log-only experiment: no wallet, no keys, no orders. Every number below is simulated from public data.
 Data by <a href="https://xrpl.to">xrpl.to</a> (token discovery); safety checks and prices from the public XRP Ledger.
 
-Last run: **2026-12-15T02:50:19+00:00** (UTC) · XRP/USD 0.7494 (bitstamp) · last discovery 2026-12-15T02:50:19+00:00 (UTC, every run, API key) · xrpl.to credits used by last discovery: 4
+Last run: **2026-12-15T02:55:19+00:00** (UTC) · XRP/USD 0.7487 (bitstamp) · last discovery 2026-12-15T02:55:19+00:00 (UTC, every run, API key) · xrpl.to credits used by last discovery: 4
 
 ## Bankrolls — scoreboard is USD/RLUSD (each strategy has its own $100, $10 per trade)
 
 | Strategy | Rule | Started (UTC) | **Equity USD** | **vs $100** | Cash | Open (n / value) | Realized USD | Unrealized USD | Wins / losses (win rate) | Trades (closed) | Realized XRP | Unrealized XRP | Equity XRP | vs start XRP | Fees paid USD (network XRP) | Reserve locked XRP |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| hold | ½ at +100%, stop −50%, 72h | 2026-10-24 11:16 | **$54.13** | **-45.87** | $3.50 | 5 / $50.63 | $-46.31 | $+0.63 | 33 / 79 (29%) | 117 (112) | -10.25 | +3.56 | 72.22 | -5.81 | $10.75 (0.30310) | 1.0 |
-| plus5 | all at +50%, stop −50%, 72h | 2026-10-24 11:16 | **$45.60** | **-54.40** | $7.52 | 4 / $38.08 | $-52.22 | $-1.92 | 34 / 93 (27%) | 131 (127) | -19.43 | -0.41 | 60.85 | -17.18 | $12.66 (0.41664) | 0.8 |
-| scalp | +20% / −10% / 60 min | 2026-10-24 11:16 | **$53.78** | **-46.22** | $4.15 | 5 / $49.63 | $-45.12 | $-0.37 | 128 / 341 (27%) | 474 (469) | -37.49 | -0.56 | 71.76 | -6.27 | $49.68 (1.21533) | 1.0 |
-| slow_scalp | new/top-15 trending, round trip ≤2%; +8% / −6% / 24h (was 6h until Oct 25) | 2026-10-24 13:37 | **$43.79** | **-56.21** | $4.12 | 4 / $39.66 | $-55.18 | $-0.34 | 117 / 222 (35%) | 343 (339) | -22.70 | -0.51 | 58.43 | -19.67 | $34.88 (1.18121) | 0.8 |
-| breakout — **paused Oct 26 (low win rate)** | up ≥10% in 1h + rising volume; trailing stop 8% below high / 24h | 2026-10-24 13:37 | **$88.11** | **-11.89** | $88.11 | 0 / $0.00 | $-11.85 | $+0.00 | 5 / 16 (24%) | 21 (21) | -9.81 | +0.00 | 117.57 | +39.47 | $2.25 (0.06334) | 0.0 |
-| dip_bounce | >3 days old, ≥15% below 24h high; +10% / −10% / 24h | 2026-10-24 13:37 | **$80.22** | **-19.78** | $41.06 | 4 / $39.17 | $-18.14 | $-0.83 | 103 / 143 (42%) | 250 (246) | -1.82 | -1.17 | 107.05 | +28.94 | $32.64 (1.31477) | 0.8 |
-| *baseline: keep $100 in XRP* | buy XRP at $1.2815, hold | 2026-10-24 11:16 | **$58.48** | **-41.52** | – | – | – | – | – | – | – | – | 78.03 | +0.00 | – | – |
+| hold | ½ at +100%, stop −50%, 72h | 2026-10-24 11:16 | **$54.15** | **-45.85** | $3.50 | 5 / $50.65 | $-46.31 | $+0.65 | 33 / 79 (29%) | 117 (112) | -10.25 | +3.66 | 72.32 | -5.71 | $10.75 (0.30310) | 1.0 |
+| plus5 | all at +50%, stop −50%, 72h | 2026-10-24 11:16 | **$45.57** | **-54.43** | $7.52 | 4 / $38.04 | $-52.22 | $-1.96 | 34 / 93 (27%) | 131 (127) | -19.43 | -0.41 | 60.86 | -17.17 | $12.66 (0.41664) | 0.8 |
+| scalp | +20% / −10% / 60 min | 2026-10-24 11:16 | **$53.81** | **-46.19** | $4.15 | 5 / $49.66 | $-45.12 | $-0.34 | 128 / 341 (27%) | 474 (469) | -37.49 | -0.46 | 71.87 | -6.17 | $49.68 (1.21533) | 1.0 |
+| slow_scalp | new/top-15 trending, round trip ≤2%; +8% / −6% / 24h (was 6h until Oct 25) | 2026-10-24 13:37 | **$43.75** | **-56.25** | $4.12 | 4 / $39.63 | $-55.18 | $-0.37 | 117 / 222 (35%) | 343 (339) | -22.70 | -0.51 | 58.44 | -19.67 | $34.88 (1.18121) | 0.8 |
+| breakout — **paused Oct 26 (low win rate)** | up ≥10% in 1h + rising volume; trailing stop 8% below high / 24h | 2026-10-24 13:37 | **$88.11** | **-11.89** | $88.11 | 0 / $0.00 | $-11.85 | $+0.00 | 5 / 16 (24%) | 21 (21) | -9.81 | +0.00 | 117.68 | +39.58 | $2.25 (0.06334) | 0.0 |
+| dip_bounce | >3 days old, ≥15% below 24h high; +10% / −10% / 24h | 2026-10-24 13:37 | **$80.19** | **-19.81** | $41.06 | 4 / $39.13 | $-18.14 | $-0.87 | 103 / 143 (42%) | 250 (246) | -1.82 | -1.17 | 107.10 | +28.99 | $32.64 (1.31477) | 0.8 |
+| *baseline: keep $100 in XRP* | buy XRP at $1.2815, hold | 2026-10-24 11:16 | **$58.42** | **-41.58** | – | – | – | – | – | – | – | – | 78.03 | +0.00 | – | – |
 
 **All P/L above is after fees.** Fees paid = AMM pool fee + price impact (slippage) + issuer transfer fee + XRPL network fee, as if each tx were a plain transaction signed in Xaman (network fee now 0.000020 XRP/tx = max(0.00002, live open-ledger fee 1e-05), cap 0.01). Each buy = TrustSet + swap; each exit = swap; a full exit also removes the trust line (TrustSet). TrustSet fees are charged from Oct 24 ~14:30 UTC on; earlier network fees were 0.000012 XRP per swap. Reserve locked = 0.2 XRP per open trust line: held by the ledger and returned when the line is removed, so it is not a cost. Not included: Xaman's own 0.8% service fee on swaps/DEX trades (see README).
 
@@ -25,10 +25,10 @@ Cash is kept in USD at each fill. Values are net of AMM pool fee, price impact, 
 
 | Token | Bought (UTC) | Cost | Now (net, x) | Peak (x, h after buy) | Low (x) | Warnings |
 |---|---|---|---|---|---|---|
-| [DeepTide](https://xrpl.to/token/rnHDzEH4xyW6u4LbXqDoX1uk36v5ovhbFi-4465657054696465000000000000000000000000) | 2026-12-13T16:18 | $10.00 | 1.02 | 1.02 @ 34.5h | 0.94 | top-10 holders own 31% |
+| [DeepTide](https://xrpl.to/token/rnHDzEH4xyW6u4LbXqDoX1uk36v5ovhbFi-4465657054696465000000000000000000000000) | 2026-12-13T16:18 | $10.00 | 1.03 | 1.03 @ 34.6h | 0.94 | top-10 holders own 31% |
 | [scrap](https://xrpl.to/token/rGHtYnnigyuaHehWGfAdoEhkoirkGNdZzo-7363726170000000000000000000000000000000) | 2026-12-13T02:18 | $10.00 | 1.07 | 1.08 @ 28.3h | 1.00 |  |
-| [Schmeckles](https://xrpl.to/token/rPxw83ZP6thv7KmG5DpAW4cDW55DZRZ9wu-5363686D65636B6C657300000000000000000000) | 2026-12-13T02:18 | $10.00 | 0.99 | 0.99 @ 48.5h | 0.98 | only 0% of LP burned (liquidity can be pulled); top-10 holders own 32% |
-| [BCHAMP](https://xrpl.to/token/rhYhn7s6z4HAfuJm7ehuSE7wxepRoUPwpi-424348414D500000000000000000000000000000) | 2026-12-13T02:18 | $10.00 | 1.16 | 1.16 @ 48.5h | 0.98 | only 39% of LP burned (liquidity can be pulled) |
+| [Schmeckles](https://xrpl.to/token/rPxw83ZP6thv7KmG5DpAW4cDW55DZRZ9wu-5363686D65636B6C657300000000000000000000) | 2026-12-13T02:18 | $10.00 | 0.99 | 0.99 @ 48.6h | 0.98 | only 0% of LP burned (liquidity can be pulled); top-10 holders own 32% |
+| [BCHAMP](https://xrpl.to/token/rhYhn7s6z4HAfuJm7ehuSE7wxepRoUPwpi-424348414D500000000000000000000000000000) | 2026-12-13T02:18 | $10.00 | 1.16 | 1.16 @ 48.6h | 0.98 | only 39% of LP burned (liquidity can be pulled) |
 | [PLX](https://xrpl.to/token/rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX) | 2026-12-12T10:30 | $10.00 | 1.04 | 1.04 @ 44.1h | 0.99 | only 11% of LP burned (liquidity can be pulled); top-10 holders own 35% |
 
 ### plus5 — open positions (4)
@@ -36,7 +36,7 @@ Cash is kept in USD at each fill. Values are net of AMM pool fee, price impact, 
 | Token | Bought (UTC) | Cost | Now (net, x) | Peak (x, h after buy) | Low (x) | Warnings |
 |---|---|---|---|---|---|---|
 | [scrap](https://xrpl.to/token/rGHtYnnigyuaHehWGfAdoEhkoirkGNdZzo-7363726170000000000000000000000000000000) | 2026-12-13T02:18 | $10.00 | 1.07 | 1.08 @ 28.3h | 1.00 |  |
-| [Schmeckles](https://xrpl.to/token/rPxw83ZP6thv7KmG5DpAW4cDW55DZRZ9wu-5363686D65636B6C657300000000000000000000) | 2026-12-13T02:18 | $10.00 | 0.99 | 0.99 @ 48.5h | 0.98 | only 0% of LP burned (liquidity can be pulled); top-10 holders own 32% |
+| [Schmeckles](https://xrpl.to/token/rPxw83ZP6thv7KmG5DpAW4cDW55DZRZ9wu-5363686D65636B6C657300000000000000000000) | 2026-12-13T02:18 | $10.00 | 0.99 | 0.99 @ 48.6h | 0.98 | only 0% of LP burned (liquidity can be pulled); top-10 holders own 32% |
 | [PHNIX](https://xrpl.to/token/rDFXbW2ZZCG5WgPtqwNiA2xZokLMm9ivmN-50484E4958000000000000000000000000000000) | 2026-12-12T10:30 | $10.00 | 0.95 | 1.00 @ 0.2h | 0.95 |  |
 | [DROP](https://xrpl.to/token/rszenFJoDdiGjyezQc8pME9KWDQH43Tswh-44524F5000000000000000000000000000000000) | 2026-12-12T10:30 | $10.00 | 0.96 | 0.99 @ 0.2h | 0.96 | only 27% of LP burned (liquidity can be pulled) |
 
@@ -100,8 +100,8 @@ Median peak **x1.00** · median hours to peak **4.1h** · best x3.18 · median l
 | [PFT](https://xrpl.to/token/rD6DkdnZGaTygQ2PEgyzquoBD5rCYGsqpf-PFT) | FAIL_SAFETY | pool too small (xrpl.to TVL 102 XRP) | 51 |
 | [PHNIX](https://xrpl.to/token/rDFXbW2ZZCG5WgPtqwNiA2xZokLMm9ivmN-50484E4958000000000000000000000000000000) | SKIP_ENTRY | not new and not top trending | 174391 |
 | [Horizon](https://xrpl.to/token/rDKJWtrPqKiMBzK9FTVvebMVec7FJtJLx6-486F72697A6F6E00000000000000000000000000) | SKIP_ENTRY | not new and not top trending; 24h volume 158 XRP too low | 18546 |
-| [GAY](https://xrpl.to/token/rDPoUxhUyby2QmhawYSs6ECVmKKvkfu1Jv-GAY) | FAIL_SAFETY | pool too small (xrpl.to TVL 367 XRP) | 184 |
-| [U589](https://xrpl.to/token/rG9D3yWvqA36r63KU2fqUdTNU9wWaz3GfZ-5535383900000000000000000000000000000000) | FAIL_SAFETY | pool too small (xrpl.to TVL 705 XRP) | 353 |
+| [GAY](https://xrpl.to/token/rDPoUxhUyby2QmhawYSs6ECVmKKvkfu1Jv-GAY) | FAIL_SAFETY | pool too small (xrpl.to TVL 364 XRP) | 182 |
+| [U589](https://xrpl.to/token/rG9D3yWvqA36r63KU2fqUdTNU9wWaz3GfZ-5535383900000000000000000000000000000000) | FAIL_SAFETY | pool too small (xrpl.to TVL 759 XRP) | 379 |
 | [GRIM](https://xrpl.to/token/rHLRdLwXiBZSD53ZQz8ogGJz25LzNCCjSz-4752494D00000000000000000000000000000000) | SKIP_ENTRY | not new and not top trending; 24h volume 256 XRP too low | 14813 |
 | [ANGEL](https://xrpl.to/token/rJH8zQyBfbRbufemefGpv6wDG9Pux4fq3F-414E47454C000000000000000000000000000000) | FAIL_SAFETY | pool too small (xrpl.to TVL 1,630 XRP) | 815 |
 | [XLM](https://xrpl.to/token/rKiCet8SdvWxPXnAgYarFUXMh1zCPz432Y-XLM) | FAIL_SAFETY | issuer not blackholed (can still mint/freeze) | 171251 |
@@ -115,14 +115,14 @@ Median peak **x1.00** · median hours to peak **4.1h** · best x3.18 · median l
 | [SWARM](https://xrpl.to/token/rPeUGJhb6DrrTSRA8WPnae8fv4x3P6G7HS-535741524D000000000000000000000000000000) | FAIL_SAFETY | pool 1,718 XRP < 2,000 | 1718 |
 | [XPM](https://xrpl.to/token/rXPMxBeefHGxx2K7g5qmmWq3gFsgawkoa-XPM) | FAIL_SAFETY | not a meme (stablecoin/major/KYC issuer) | 224944 |
 | [MAG](https://xrpl.to/token/rXmagwMmnFtVet3uL26Q2iwk287SRvVMJ-MAG) | SKIP_ENTRY | not new and not top trending | 307726 |
-| [XSIM](https://xrpl.to/token/rXsimQQ4qTZaPhpqZvGqwVFMgTRMEgQwY-5853494D00000000000000000000000000000000) | FAIL_SAFETY | pool too small (xrpl.to TVL 482 XRP) | 241 |
+| [XSIM](https://xrpl.to/token/rXsimQQ4qTZaPhpqZvGqwVFMgTRMEgQwY-5853494D00000000000000000000000000000000) | FAIL_SAFETY | pool too small (xrpl.to TVL 470 XRP) | 235 |
 | [EVR](https://xrpl.to/token/ra9g3LAJm9xJu8Awe7oWzR6VXFB1mpFtSe-EVR) | FAIL_SAFETY | not a meme (stablecoin/major/KYC issuer) | 121250 |
 | [404](https://xrpl.to/token/raHJ4Jz9PYk356wWaDMYw79B17iWtfsSMi-404) | SKIP_ENTRY | not new and not top trending; 24h volume 307 XRP too low | 11358 |
 | [SGB](https://xrpl.to/token/rctArjqVvTHihekzDeecKo6mkTYTUSBNc-SGB) | FAIL_SAFETY | not a meme (stablecoin/major/KYC issuer) | 12698 |
 | [FLR](https://xrpl.to/token/rcxJwVnftZzXqyH9YheB8TgeiZUhNo1Eu-FLR) | FAIL_SAFETY | not a meme (stablecoin/major/KYC issuer) | 51813 |
 | [SLT](https://xrpl.to/token/rfGCeDUdtbzKbXfgvrpG745qdC1hcZBz8S-SLT) | FAIL_SAFETY | top-10 holders own 60% (excl. AMM) | 40697 |
 | [589](https://xrpl.to/token/rfcasq9uRbvwcmLFvc4ti3j8Qt1CYCGgHz-589) | SKIP_ENTRY | not new and not top trending | 25789 |
-| [SOIL](https://xrpl.to/token/rfmS3zqrQrka8wVyhXifEeyTwe8AMz2Yhw-534F494C00000000000000000000000000000000) | FAIL_SAFETY | issuer not blackholed (can still mint) | 21964 |
+| [SOIL](https://xrpl.to/token/rfmS3zqrQrka8wVyhXifEeyTwe8AMz2Yhw-534F494C00000000000000000000000000000000) | FAIL_SAFETY | issuer not blackholed (can still mint) | 21917 |
 | [WETH](https://xrpl.to/token/rfmS3zqrQrka8wVyhXifEeyTwe8AMz2Yhw-5745544800000000000000000000000000000000) | FAIL_SAFETY | issuer not blackholed (can still mint) | 133538 |
 | [mXRP](https://xrpl.to/token/rfmS3zqrQrka8wVyhXifEeyTwe8AMz2Yhw-6D58525000000000000000000000000000000000) | FAIL_SAFETY | issuer not blackholed (can still mint) | 60644 |
 | [SHX](https://xrpl.to/token/rfmS3zqrQrka8wVyhXifEeyTwe8AMz2Yhw-SHX) | FAIL_SAFETY | issuer not blackholed (can still mint) | 83619 |
