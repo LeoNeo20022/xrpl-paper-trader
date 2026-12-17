@@ -56,11 +56,11 @@
  "xrp_lost_forced": 0.0,
  "fees_xrp": 0.328541,
  "reanchors": 14,
- "bar": 18895,
+ "bar": 18899,
  "fees_usd": 1.0254125983509592,
  "net_fees_xrp": 0.328541,
  "type": "stacker",
  "created": "2026-10-20T08:43:56+00:00",
  "backfilled_from": "2026-10-20T08:43:56+00:00",
- "last_run": "2026-12-17T01:33:47+00:00"
+ "last_run": "2026-12-17T01:48:46+00:00"
 }
