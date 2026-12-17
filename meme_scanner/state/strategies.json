@@ -16786,7 +16786,7 @@
     "excursion_src": "live from 2026-12-16T09:54",
     "issuer": "rszenFJoDdiGjyezQc8pME9KWDQH43Tswh",
     "key": "rszenFJoDdiGjyezQc8pME9KWDQH43Tswh-44524F5000000000000000000000000000000000",
-    "last_ratio_net": 0.9761,
+    "last_ratio_net": 0.976,
     "legs": [],
     "name": "DROP",
     "peak_hours": 0.08,
@@ -22468,8 +22468,8 @@
   "trustset_fees_xrp": 0.20842199999999894
  },
  "scalp": {
-  "buys_today": 7,
-  "cash_usd": 41.448106,
+  "buys_today": 8,
+  "cash_usd": 31.44809,
   "closed": [
    {
     "amm_fee": 0.00224,
@@ -42905,7 +42905,7 @@
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1797302418.8832786,
    "rwxrCZTjrxXmtYA6v6krDKjjFaRuUiAhvJ-62756C6C00000000000000000000000000000000": 1795559911.753455
   },
-  "net_fees_xrp": 1.297741999999899,
+  "net_fees_xrp": 1.2977819999998987,
   "positions": [
    {
     "amm_fee": 0.0,
@@ -42933,11 +42933,33 @@
     "warnings": [],
     "xrp_cost": 12.8308762205371,
     "xrp_usd_entry": 0.77937
+   },
+   {
+    "amm_fee": 4e-05,
+    "currency": "ATM",
+    "entry_eff_px": 5.702846458786023e-06,
+    "entry_spot": 5.701585986628797e-06,
+    "issuer": "raDZ4t8WPXkmDfJWMLBcNZmmSHmBC523NZ",
+    "key": "raDZ4t8WPXkmDfJWMLBcNZmmSHmBC523NZ-ATM",
+    "legs": [],
+    "name": "ATM",
+    "pool_xrp_entry": 71401.338844,
+    "remaining": 1.0,
+    "t": 1797536674.7624996,
+    "tf": 0.0,
+    "tokens_gross": 2248039.5219283537,
+    "tokens_net": 2247542.6487885606,
+    "tp_done": false,
+    "ts": "2026-12-17T19:44:34+00:00",
+    "usd_cost": 10.0,
+    "warnings": [],
+    "xrp_cost": 12.817390635614402,
+    "xrp_usd_entry": 0.78019
    }
   ],
   "start_usd": 100.0,
   "start_xrp_usd": 1.28151,
-  "trustset_fees_xrp": 0.6487450000000138
+  "trustset_fees_xrp": 0.6487650000000138
  },
  "slow_scalp": {
   "buys_today": 5,
@@ -57907,7 +57929,7 @@
     "last_ratio_net": 0.9956,
     "legs": [],
     "name": "DeepTide",
-    "peak_hours": 0.5,
+    "peak_hours": 0.58,
     "peak_x": 0.9956,
     "pool_xrp_entry": 7536.832506,
     "remaining": 1.0,
