@@ -129,3 +129,4 @@ Date (UTC),Type,Sent Asset,Sent Amount,Received Asset,Received Amount,Fee Asset,
 2026-12-18T23:23:54+00:00,Trade,RLUSD,8.3897,XRP,10.8811,XRP,0.000020,xrp_stacker,0.77103,PAPER buy XRP/RLUSD limit order (simulated),PAPER-NOT-ON-LEDGER
 2026-12-18T23:20:00+00:00,Trade,RLUSD,8.1517,XRP,10.56941,XRP,0.000020,xrp_stacker_6pct,0.771253,PAPER buy XRP/RLUSD limit order (simulated),PAPER-NOT-ON-LEDGER
 2026-12-18T23:20:00+00:00,Trade,XRP,10.56941,RLUSD,7.2487,XRP,0.000020,xrp_stacker_6pct,0.68582,PAPER sell XRP/RLUSD limit order (simulated),PAPER-NOT-ON-LEDGER
+2026-12-18T23:25:00+00:00,Trade,XRP,10.8811,RLUSD,7.6145,XRP,0.000020,xrp_stacker,0.699795,PAPER sell XRP/RLUSD limit order (simulated),PAPER-NOT-ON-LEDGER
