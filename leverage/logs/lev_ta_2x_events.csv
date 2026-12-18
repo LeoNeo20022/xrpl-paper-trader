@@ -144,3 +144,4 @@ ts,event,price,qty_xrp,notional_usd,margin_usd,fee_usd,stop,target,liq_price,why
 2026-12-17T16:00:00+00:00,OPEN_SHORT,0.76852,254.767,195.7927,97.8963,0.0979,0.78072,0.74411,1.14704,"RSI in downtrend, ATR 0.0081",,,,,,binance_spot_data_api,PAPER-NOT-REAL
 2026-12-17T18:00:00+00:00,STOP_LOSS_SHORT,0.78111,254.767,,,0.0995,,,,,-3.4053,0.0,,,,binance_spot_data_api,PAPER-NOT-REAL
 2026-12-18T00:00:00+00:00,OPEN_SHORT,0.76202,248.011,188.9889,94.4944,0.09449,0.77635,0.73336,1.13734,"RSI in downtrend, ATR 0.0096",,,,,,binance_spot_data_api,PAPER-NOT-REAL
+2026-12-18T08:00:00+00:00,FUNDING,0.7603,,,,,,,,okx_proxy,,-0.018359,9.73618202188e-05,,,binance_spot_data_api,PAPER-NOT-REAL
