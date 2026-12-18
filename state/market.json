@@ -1,15 +1,15 @@
 {
  "started": "2026-10-20T08:43:56+00:00",
  "start_mid": 1.2948290358744394,
- "last_candle_ts": 1797607200,
+ "last_candle_ts": 1797608100,
  "baseline_usd": 100,
  "baseline_xrp": 77.19167721629505,
- "last_run": "2026-12-18T15:28:05+00:00",
- "last_mid": 0.7636728720191773,
+ "last_run": "2026-12-18T15:43:06+00:00",
+ "last_mid": 0.7580255763651536,
  "last_node": "https://xrplcluster.com",
- "last_ledger": 109074975,
+ "last_ledger": 109075209,
  "candles_this_run": 3,
- "last_close": 0.76383,
+ "last_close": 0.75968,
  "replayed": {
   "on": "2026-10-24",
   "ticks": 173,
@@ -17,6 +17,6 @@
   "book_mids_used": 171,
   "book_mids_rejected": 2
  },
- "net_fee_xrp": 0.005079,
- "open_ledger_fee_xrp": 0.005079
+ "net_fee_xrp": 2e-05,
+ "open_ledger_fee_xrp": 1e-05
 }
