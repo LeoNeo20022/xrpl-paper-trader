@@ -13,13 +13,13 @@
   "fng_source": "alternative.me",
   "funding_source": "okx_proxy",
   "trend_1h": null,
-  "ts": "2026-12-18T02:03:10+00:00"
+  "ts": "2026-12-18T02:18:12+00:00"
  },
  "btc": {
   "funding_pct": 0.0052,
   "oi_24h_pct": -2.25,
-  "ls_ratio": 2.14,
-  "ls_pctile": 33,
+  "ls_ratio": 2.13,
+  "ls_pctile": 29,
   "fng": 8,
   "crowded": null,
   "long_signals": 0,
@@ -29,6 +29,6 @@
   "fng_source": "alternative.me",
   "funding_source": "okx_proxy",
   "trend_1h": null,
-  "ts": "2026-12-18T02:03:10+00:00"
+  "ts": "2026-12-18T02:18:12+00:00"
  }
 }
