@@ -5,21 +5,21 @@
 **Scoreboard: value in RLUSD/USD**, XRP-equivalent second. Each strategy has its own **$100** (paper total **$300**) and is compared with **keep $100 in XRP** (bought at the start).
 
 - Started: **2026-10-20T08:43:56+00:00** at XRPL mid **$1.2948**
-- Last update: **2026-12-19T02:59:09+00:00**, XRPL XRP/RLUSD mid **$0.7873** (bid 0.7870 / ask 0.7876, node https://xrplcluster.com, ledger 109085668)
-- RLUSD issuer transfer fee (live): 0.0000%  |  candles processed this run: 3
+- Last update: **2026-12-19T08:28:06+00:00**, XRPL XRP/RLUSD mid **$0.8014** (bid 0.8012 / ask 0.8016, node https://xrplcluster.com, ledger 109090793)
+- RLUSD issuer transfer fee (live): 0.0000%  |  candles processed this run: 66
 
 | Strategy | Start | **Value (RLUSD/USD)** | Change vs start | **vs keep $100 in XRP** | XRP held | RLUSD | XRP-equivalent* | vs XRP baseline (XRP-eq.) | Fills | XRP sells (taxable) | Fees paid USD (network XRP) | Reserve locked XRP |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Weekly dip-buy ladder, never sells (`dip_ladder`) | $100 | **$64.06** | -35.94 | **+3.28** (+5.40%) | 81.3620 | $0.00 | 81.3620 | +5.40% | 10 | 0 | $0.04 (0.04663) | 2.2 |
-| Static 2% scalp ladder, all profit kept as XRP (`scalp_2pct`) | $100 | **$68.73** | -31.27 | **+7.95** (+13.09%) | 87.2950 | $0.00 | 87.2950 | +13.09% | 27 | 8 | $0.02 (0.02174) | 3.2 |
-| Static 2% scalp ladder, profit banked in RLUSD (variant) (`scalp_2pct_rlusd`) | $100 | **$69.28** | -30.72 | **+8.50** (+13.99%) | 86.0464 | $1.53 | 87.9935 | +13.99% | 27 | 8 | $0.02 (0.02174) | 3.2 |
-| **Experiment total** (all 3) | $300 | **$202.06** | -97.94 | **+19.74** (+10.83%) | 254.7033 | $1.53 | 256.6504 | +10.83% | | | $0.08 (0.09011) | 8.6 |
-| **Baseline: keep $100 in XRP** (bought at start) | $100 | $60.77 | -39.23 | — | 77.1917 | $0.00 | 77.1917 | — | 1 | 0 | $0.05 | — |
-| Baseline for the total: keep $300 in XRP | $300 | $182.32 | -117.68 | — | 231.5750 | $0.00 | 231.5750 | — | | | | |
+| Weekly dip-buy ladder, never sells (`dip_ladder`) | $100 | **$65.20** | -34.80 | **+3.34** (+5.40%) | 81.3620 | $0.00 | 81.3620 | +5.40% | 10 | 0 | $0.04 (0.04663) | 2.2 |
+| Static 2% scalp ladder, all profit kept as XRP (`scalp_2pct`) | $100 | **$69.96** | -30.04 | **+8.10** (+13.09%) | 87.2950 | $0.00 | 87.2950 | +13.09% | 27 | 8 | $0.02 (0.02174) | 3.2 |
+| Static 2% scalp ladder, profit banked in RLUSD (variant) (`scalp_2pct_rlusd`) | $100 | **$70.49** | -29.51 | **+8.63** (+13.95%) | 86.0464 | $1.53 | 87.9591 | +13.95% | 27 | 8 | $0.02 (0.02174) | 3.2 |
+| **Experiment total** (all 3) | $300 | **$205.66** | -94.34 | **+20.07** (+10.81%) | 254.7033 | $1.53 | 256.6161 | +10.81% | | | $0.08 (0.09011) | 8.6 |
+| **Baseline: keep $100 in XRP** (bought at start) | $100 | $61.86 | -38.14 | — | 77.1917 | $0.00 | 77.1917 | — | 1 | 0 | $0.05 | — |
+| Baseline for the total: keep $300 in XRP | $300 | $185.59 | -114.41 | — | 231.5750 | $0.00 | 231.5750 | — | | | | |
 
 _History replayed on 2026-10-24 from Bitstamp 5-min candles after bad XRPL book data was removed, then re-sized to $100 per strategy (earlier versions archived under `*/archive_phantom_2026-10-24/` and `*/archive_resize_2026-10-24/`)._
 
-**Experiment ($300) vs keep $300 in XRP: +19.74 USD (+10.83%)** · XRP-equivalent: +10.83%
+**Experiment ($300) vs keep $300 in XRP: +20.07 USD (+10.81%)** · XRP-equivalent: +10.81%
 
 \* Value = XRP held × current mid + RLUSD. XRP-equivalent = XRP held + RLUSD converted at the current mid with a 0.05% taker cost. XRP held includes the XRP locked as ledger reserve (it is still yours).
 
@@ -36,9 +36,9 @@ _History replayed on 2026-10-24 from Bitstamp 5-min candles after bad XRPL book 
 
 | Line | Step | **XRP held** | **vs keep $100 in XRP (XRP)** | XRP-equivalent* vs holding | Value (RLUSD/USD) | vs keep $100 in XRP (USD) | Round trips | Forced rebuys | RLUSD parked |
 |---|---|---|---|---|---|---|---|---|---|
-| `xrp_stacker` | 4% | **34.0392** | **-43.1525** (-55.90%) | -1.03% | $60.16 | -0.61 | 16 | 2 | $33.36 |
-| `xrp_stacker_6pct` | 6% | **46.3378** | **-30.8539** (-39.97%) | +1.16% | $61.49 | +0.71 | 9 | 2 | $25.01 |
-| Baseline: keep $100 in XRP | — | 77.1917 | — | — | $60.77 | — | | | |
+| `xrp_stacker` | 4% | **34.0392** | **-43.1525** (-55.90%) | -2.00% | $60.64 | -1.22 | 16 | 2 | $33.36 |
+| `xrp_stacker_6pct` | 6% | **46.3378** | **-30.8539** (-39.97%) | +0.43% | $62.14 | +0.28 | 9 | 2 | $25.01 |
+| Baseline: keep $100 in XRP | — | 77.1917 | — | — | $61.86 | — | | | |
 
 ## Separate line: XRP stacker, 4% steps (`xrp_stacker`, PAPER-NOT-ON-LEDGER) — scoreboard is XRP COUNT
 
@@ -46,8 +46,8 @@ XRP stacker: sell slices high, buy back lower with all the RLUSD (goal: more XRP
 
 | | **XRP held** | vs start XRP | RLUSD parked (waiting to rebuy) | XRP-equivalent* | Value (RLUSD/USD) | vs keep $100 in XRP (USD) | Round trips | XRP gained from trips | Forced rebuys (XRP lost) | Fees paid USD (network XRP) | Reserve locked XRP |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `xrp_stacker` | **34.0392** | **-43.1525** (-55.90%) | $33.36 | 76.3936 (-1.03%) | $60.16 | -0.61 | 16 | +6.4882 | 2 (-2.6970) | $1.39 (0.32868) | 2.0 |
-| Baseline: keep $100 in XRP | 77.1917 | +0.0000 | $0.00 | 77.1917 | $60.77 | — | | | | | |
+| `xrp_stacker` | **34.0392** | **-43.1525** (-55.90%) | $33.36 | 75.6473 (-2.00%) | $60.64 | -1.22 | 16 | +6.4882 | 2 (-2.6970) | $1.39 (0.32868) | 2.0 |
+| Baseline: keep $100 in XRP | 77.1917 | +0.0000 | $0.00 | 77.1917 | $61.86 | — | | | | | |
 
 - Rules: 4 sell slices of 15% of the sellable stack at +4% steps above the reference; each sold slice rebuys with ALL its RLUSD one step (4%) lower, so each round trip ends with more XRP. No RLUSD profit is banked. Cost 0.25% per fill (AMM 0.205% + slippage) + network fee. Ladder trails down when nothing is parked and price is 4% below the reference. A slice parked over 14 days is bought back at market (can lose XRP).
 - Orders now (reference 0.647): rebuy 0.6470 rebuy 0.6729 rebuy 0.6998 rebuy 0.7278
@@ -59,8 +59,8 @@ XRP stacker 6% steps (side-by-side test): sell slices high, buy back 6% lower wi
 
 | | **XRP held** | vs start XRP | RLUSD parked (waiting to rebuy) | XRP-equivalent* | Value (RLUSD/USD) | vs keep $100 in XRP (USD) | Round trips | XRP gained from trips | Forced rebuys (XRP lost) | Fees paid USD (network XRP) | Reserve locked XRP |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `xrp_stacker_6pct` | **46.3378** | **-30.8539** (-39.97%) | $25.01 | 78.0833 (+1.16%) | $61.49 | +0.71 | 9 | +5.7115 | 2 (-2.0723) | $0.87 (0.18630) | 2.0 |
-| Baseline: keep $100 in XRP | 77.1917 | +0.0000 | $0.00 | 77.1917 | $60.77 | — | | | | | |
+| `xrp_stacker_6pct` | **46.3378** | **-30.8539** (-39.97%) | $25.01 | 77.5239 (+0.43%) | $62.14 | +0.28 | 9 | +5.7115 | 2 (-2.0723) | $0.87 (0.18630) | 2.0 |
+| Baseline: keep $100 in XRP | 77.1917 | +0.0000 | $0.00 | 77.1917 | $61.86 | — | | | | | |
 
 - Rules: 4 sell slices of 15% of the sellable stack at +6% steps above the reference; each sold slice rebuys with ALL its RLUSD one step (6%) lower, so each round trip ends with more XRP. No RLUSD profit is banked. Cost 0.25% per fill (AMM 0.205% + slippage) + network fee. Ladder trails down when nothing is parked and price is 6% below the reference. A slice parked over 14 days is bought back at market (can lose XRP).
 - Orders now (reference 0.647): rebuy 0.6470 rebuy 0.6858 rebuy 0.7270 sell 0.8168
@@ -72,12 +72,12 @@ $100 deposited 50/50 into the XRP/RLUSD AMM pool on 2026-10-20T08:43:56+00:00 at
 
 | | **Value (RLUSD/USD)** | Change vs $100 | XRP | RLUSD | XRP-equivalent* |
 |---|---|---|---|---|---|
-| AMM LP position now (fees included) | **$78.90** | -21.10 | 50.0388 | $39.51 | 100.1936 |
-| Hold the same 50/50 (no pool) | $80.40 | -19.60 | 38.5793 | $50.02 | 102.0854 |
-| Baseline: keep $100 in XRP | $60.77 | -39.23 | 77.1917 | $0.00 | 77.1917 |
+| AMM LP position now (fees included) | **$79.61** | -20.39 | 49.7299 | $39.75 | 99.3086 |
+| Hold the same 50/50 (no pool) | $80.94 | -19.06 | 38.5793 | $50.02 | 100.9663 |
+| Baseline: keep $100 in XRP | $61.86 | -38.14 | 77.1917 | $0.00 | 77.1917 |
 
-- LP vs hold-50/50: **-1.859%** = impermanent loss -3.000% + fees earned ≈ +1.176% (pool fee 0.315%, pool share 0.002418%)
-- LP vs keep $100 in XRP: **+18.13 USD** · XRP-equivalent: +29.80%
+- LP vs hold-50/50: **-1.648%** = impermanent loss -2.855% + fees earned ≈ +1.243% (pool fee 0.315%, pool share 0.002418%)
+- LP vs keep $100 in XRP: **+17.74 USD** · XRP-equivalent: +28.65%
 - Fees paid: $0.03 (taker cost on the XRP half + 0.00008 XRP network fees for TrustSet, OfferCreate, AMMDeposit and the future AMMWithdraw, already deducted). Reserve locked: 1.4 XRP (base + RLUSD line + LP-token line), not spent.
 
 Logs: `logs/summary.csv`, `logs/<strategy>_ticks.csv`, `logs/<strategy>_fills.csv`, `logs/amm_lp_ticks.csv`, `logs/tax_export.csv`.
@@ -85,13 +85,13 @@ Logs: `logs/summary.csv`, `logs/<strategy>_ticks.csv`, `logs/<strategy>_fills.cs
 <!-- LEVERAGE-PAPER-BEGIN -->
 ## Separate line: LEVERAGED XRP grid, paper perpetual futures (`lev_2x`, `lev_5x`, PAPER-NOT-REAL)
 
-Modelled on Binance USDⓈ-M XRPUSDT perps, isolated margin. Started **2026-10-26T15:45:00+00:00** at **$1.3024**, $100 paper each, not in the $300 total. Scoreboard: USD vs keep $100 in XRP bought at the same start. Last update 2026-12-19T02:59:11+00:00 at $0.7880 (prices: `binance_spot_data_api`, funding: `okx_proxy`).
+Modelled on Binance USDⓈ-M XRPUSDT perps, isolated margin. Started **2026-10-26T15:45:00+00:00** at **$1.3024**, $100 paper each, not in the $300 total. Scoreboard: USD vs keep $100 in XRP bought at the same start. Last update 2026-12-19T08:28:08+00:00 at $0.8022 (prices: `binance_spot_data_api`, funding: `okx_proxy`).
 
 | Line | **Value (USD, if closed now)** | Change vs $100 | **vs keep $100 in XRP** | Position XRP (avg entry) | Liquidation price | Open levels | Round trips | Fees paid (trading + funding) | **Liquidations (margin lost)** | Max drawdown |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `lev_2x` (2x) | **$38.39** | -61.61 | **-22.08** | 171.90 (1.14194) | 0.57618 | 10/10 | 9 | $0.53 ($0.11 + $0.41) | **0** ($0.00) | 86.2% |
-| `lev_5x` (5x) | **$1.28** | -98.72 | **-59.20** | 0.00 (—) | — | 0/10 | 9 | $0.78 ($0.28 + $0.50) | **1** ($97.68) | 98.8% |
-| Baseline: keep $100 in XRP | $60.47 | -39.53 | — | 76.74 | — | | | $0.05 | 0 | |
+| `lev_2x` (2x) | **$40.82** | -59.18 | **-20.75** | 171.90 (1.14194) | 0.57626 | 10/10 | 9 | $0.54 ($0.11 + $0.43) | **0** ($0.00) | 86.2% |
+| `lev_5x` (5x) | **$1.28** | -98.72 | **-60.29** | 0.00 (—) | — | 0/10 | 9 | $0.78 ($0.28 + $0.50) | **1** ($97.68) | 98.8% |
+| Baseline: keep $100 in XRP | $61.56 | -38.44 | — | 76.74 | — | | | $0.05 | 0 | |
 
 - Rules: 10 buy levels 2% apart below the start, $10 margin each (2x = $20 of XRP, 5x = $50), take profit +2% per level, profit kept in USDT, static ladder. Costs: 0.02% maker per fill, 8-hourly funding, and the value assumes a market close (0.05% taker + 0.05% slippage). Liquidation when margin + unrealised P/L falls to 0.5% of the position; the whole margin is lost. Backtest: `leverage/backtest_leverage_output.txt`.
 - Not available to US residents on Binance.com; Binance.US has no futures or margin. This line is for learning only.
@@ -100,7 +100,7 @@ Modelled on Binance USDⓈ-M XRPUSDT perps, isolated margin. Started **2026-10-2
 <!-- LEVERAGE-TA-BEGIN -->
 ## Separate line: TA long/short on leverage, paper perpetual futures (`lev_ta_2x`, `lev_ta_5x`, PAPER-NOT-REAL)
 
-Started **2026-10-26T16:15:00+00:00** at **$1.2938**, $100 paper each, not in the $300 total. Last update 2026-12-19T02:59:12+00:00 at $0.7880. 1h trend now: **unclear**, RSI(14) 67.51 (prices `binance_spot_data_api`, funding `okx_proxy`).
+Started **2026-10-26T16:15:00+00:00** at **$1.2938**, $100 paper each, not in the $300 total. Last update 2026-12-19T08:28:09+00:00 at $0.8022. 1h trend now: **unclear**, RSI(14) 70.11 (prices `binance_spot_data_api`, funding `okx_proxy`).
 
 ### $50 / $100 / $500 side by side (`_50` / `_500` lines are the same strategy with $50 / $500; profit after fees + funding; worst drawdown = biggest drop from a high; max loss = lowest value vs start)
 
@@ -109,15 +109,15 @@ Started **2026-10-26T16:15:00+00:00** at **$1.2938**, $100 paper each, not in th
 | `lev_ta_2x` (2x) | FLAT | 46 (16) | **-4.61** | -14.18 (23.8%), low -5.99 | 0 | **-9.22** | -28.37 (23.8%), low -11.98 | 0 | **-46.11** | -141.84 (23.8%), low -59.88 | 0 |
 | `lev_ta_5x` (5x) | FLAT | 46 (16) | **-17.49** | -38.56 (54.3%), low -17.49 | 0 | **-34.98** | -77.13 (54.3%), low -34.98 | 0 | **-174.92** | -385.63 (54.3%), low -174.92 | 0 |
 
-Keep $50 / $100 / $500 in XRP: -19.56 / -39.12 / -195.62.
+Keep $50 / $100 / $500 in XRP: -19.01 / -38.03 / -190.14.
 
 ### Details ($100 lines)
 
 | Line | **Value (USD, if closed now)** | Change vs $100 | **vs keep $100 in XRP** | Position (entry / stop / target / liq) | Trades (wins) | Longs / shorts | Fees paid (trading + funding) | **Liquidations** | Max drawdown |
 |---|---|---|---|---|---|---|---|---|---|
-| `lev_ta_2x` (2x) | **$90.78** | -9.22 | **+29.90** | FLAT | 46 (16) | 3 / 43 | $8.27 ($8.34 + $-0.07) | **0** ($0.00) | 23.8% |
-| `lev_ta_5x` (5x) | **$65.02** | -34.98 | **+4.14** | FLAT | 46 (16) | 3 / 43 | $19.39 ($19.51 + $-0.12) | **0** ($0.00) | 54.3% |
-| Baseline: keep $100 in XRP | $60.88 | -39.12 | — | | | | $0.05 | 0 | |
+| `lev_ta_2x` (2x) | **$90.78** | -9.22 | **+28.81** | FLAT | 46 (16) | 3 / 43 | $8.27 ($8.34 + $-0.07) | **0** ($0.00) | 23.8% |
+| `lev_ta_5x` (5x) | **$65.02** | -34.98 | **+3.04** | FLAT | 46 (16) | 3 / 43 | $19.39 ($19.51 + $-0.12) | **0** ($0.00) | 54.3% |
+| Baseline: keep $100 in XRP | $61.97 | -38.03 | — | | | | $0.05 | 0 | |
 
 - Rules: 1h trend = EMA50 vs EMA200 + price vs EMA200. Uptrend: long when RSI(14) turns up from under 40 or MACD crosses up. Downtrend: short when RSI turns down from over 60 or MACD crosses down. Unclear trend: flat. Stop 1.5x ATR(14), target 3x ATR, one position at a time, whole balance as isolated margin. Costs: market entry/stop 0.05% taker + 0.05% slippage, target 0.02% maker, 8-hourly funding (longs pay / shorts receive when positive), liquidation at 0.5% maintenance. Backtest: `leverage/backtest_ta_output.txt`.
 <!-- LEVERAGE-TA-END -->
@@ -150,22 +150,22 @@ Rule-based: long scout, short scout, idle guard, chart reader, with crowding, Fe
 
 | Line | Started | **Value (USD, if closed now)** | Change vs $100 | **vs holding the coin** | Position (entry / stop / target / liq) | Trades (wins) | Longs / shorts | Ties | Fees + funding | **Liquidations** | Max drawdown | Last votes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| `com_xrp_2x` | 2026-10-26T16:40:00+00:00 | **$100.63** | +0.63 | **+39.55** | FLAT | 9 (3) | 0 / 9 | 0 | $1.43 | **0** | 7.2% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "IDLE"} |
-| `com_xrp_5x` | 2026-10-26T16:40:00+00:00 | **$98.20** | -1.80 | **+37.11** | FLAT | 9 (3) | 0 / 9 | 0 | $3.56 | **0** | 17.2% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "IDLE"} |
-| `com_xrp_mix` (5x trades: 0) | 2026-10-26T17:00:00+00:00 | **$100.63** | +0.63 | **+39.86** | FLAT | 9 (3) | 0 / 9 | 0 | $1.43 | **0** | 7.2% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "IDLE"} |
-| `com_xrp_proxy_2x` | 2026-10-26T17:00:00+00:00 | **$100.00** | +0.00 | **+39.23** | FLAT | 0 (0) | 0 / 0 | 0 | $0.00 | **0** | 0.0% | {"casey": "IDLE", "pip": "IDLE", "theo": "SHORT", "remy": "IDLE"} |
-| `com_xrp_proxy_5x` | 2026-10-26T17:00:00+00:00 | **$100.00** | +0.00 | **+39.23** | FLAT | 0 (0) | 0 / 0 | 0 | $0.00 | **0** | 0.0% | {"casey": "IDLE", "pip": "IDLE", "theo": "SHORT", "remy": "IDLE"} |
-| `com_xrp_proxy_mix` (5x trades: 0) | 2026-10-26T17:00:00+00:00 | **$100.00** | +0.00 | **+39.23** | FLAT | 0 (0) | 0 / 0 | 0 | $0.00 | **0** | 0.0% | {"casey": "IDLE", "pip": "IDLE", "theo": "SHORT", "remy": "IDLE"} |
-| `com_xrp_5x_quick` | 2026-10-26T17:15:00+00:00 | **$113.95** | +13.95 | **+53.41** | FLAT | 13 (7) | 0 / 13 | 0 | $5.70 | **0** | 13.7% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "IDLE"} |
-| `com_btc_2x` | 2026-10-26T16:40:00+00:00 | **$97.70** | -2.30 | **+39.26** | FLAT | 8 (2) | 0 / 8 | 0 | $1.26 | **0** | 8.0% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "IDLE"} |
-| `com_btc_5x` | 2026-10-26T16:40:00+00:00 | **$93.30** | -6.70 | **+34.86** | FLAT | 8 (2) | 0 / 8 | 0 | $3.00 | **0** | 19.4% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "IDLE"} |
-| `com_btc_mix` (5x trades: 0) | 2026-10-26T17:00:00+00:00 | **$97.70** | -2.30 | **+39.48** | FLAT | 8 (2) | 0 / 8 | 0 | $1.26 | **0** | 8.0% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "IDLE"} |
-| `com_btc_proxy_2x` | 2026-10-26T17:00:00+00:00 | **$100.00** | +0.00 | **+41.78** | FLAT | 0 (0) | 0 / 0 | 0 | $0.00 | **0** | 0.0% | {"casey": "IDLE", "pip": "IDLE", "theo": "SHORT", "remy": "IDLE"} |
-| `com_btc_proxy_5x` | 2026-10-26T17:00:00+00:00 | **$100.00** | +0.00 | **+41.78** | FLAT | 0 (0) | 0 / 0 | 0 | $0.00 | **0** | 0.0% | {"casey": "IDLE", "pip": "IDLE", "theo": "SHORT", "remy": "IDLE"} |
-| `com_btc_proxy_mix` (5x trades: 0) | 2026-10-26T17:00:00+00:00 | **$100.00** | +0.00 | **+41.78** | FLAT | 0 (0) | 0 / 0 | 0 | $0.00 | **0** | 0.0% | {"casey": "IDLE", "pip": "IDLE", "theo": "SHORT", "remy": "IDLE"} |
-| `com_btc_5x_quick` | 2026-10-26T17:15:00+00:00 | **$87.95** | -12.05 | **+29.92** | FLAT | 8 (2) | 0 / 8 | 0 | $2.97 | **0** | 20.9% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "IDLE"} |
-- Crowding XRPUSDT now: funding 0.01%/8h, OI 24h 3.49%, long/short accounts 2.76 (85th pct of 7d), Fear & Greed 12 -> **not crowded** (sources: okx_rubik, alternative.me)
-- Crowding BTCUSDT now: funding 0.0056%/8h, OI 24h 1.24%, long/short accounts 2.46 (77th pct of 7d), Fear & Greed 12 -> **not crowded** (sources: okx_rubik, alternative.me)
+| `com_xrp_2x` | 2026-10-26T16:40:00+00:00 | **$100.63** | +0.63 | **+38.45** | FLAT | 9 (3) | 0 / 9 | 0 | $1.43 | **0** | 7.2% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "SHORT"} |
+| `com_xrp_5x` | 2026-10-26T16:40:00+00:00 | **$98.20** | -1.80 | **+36.01** | FLAT | 9 (3) | 0 / 9 | 0 | $3.56 | **0** | 17.2% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "SHORT"} |
+| `com_xrp_mix` (5x trades: 0) | 2026-10-26T17:00:00+00:00 | **$100.63** | +0.63 | **+38.77** | FLAT | 9 (3) | 0 / 9 | 0 | $1.43 | **0** | 7.2% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "SHORT"} |
+| `com_xrp_proxy_2x` | 2026-10-26T17:00:00+00:00 | **$100.00** | +0.00 | **+38.13** | FLAT | 0 (0) | 0 / 0 | 0 | $0.00 | **0** | 0.0% | {"casey": "IDLE", "pip": "IDLE", "theo": "SHORT", "remy": "IDLE"} |
+| `com_xrp_proxy_5x` | 2026-10-26T17:00:00+00:00 | **$100.00** | +0.00 | **+38.13** | FLAT | 0 (0) | 0 / 0 | 0 | $0.00 | **0** | 0.0% | {"casey": "IDLE", "pip": "IDLE", "theo": "SHORT", "remy": "IDLE"} |
+| `com_xrp_proxy_mix` (5x trades: 0) | 2026-10-26T17:00:00+00:00 | **$100.00** | +0.00 | **+38.13** | FLAT | 0 (0) | 0 / 0 | 0 | $0.00 | **0** | 0.0% | {"casey": "IDLE", "pip": "IDLE", "theo": "SHORT", "remy": "IDLE"} |
+| `com_xrp_5x_quick` | 2026-10-26T17:15:00+00:00 | **$113.95** | +13.95 | **+52.32** | FLAT | 13 (7) | 0 / 13 | 0 | $5.70 | **0** | 13.7% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "SHORT"} |
+| `com_btc_2x` | 2026-10-26T16:40:00+00:00 | **$97.70** | -2.30 | **+38.57** | FLAT | 8 (2) | 0 / 8 | 0 | $1.26 | **0** | 8.0% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "IDLE"} |
+| `com_btc_5x` | 2026-10-26T16:40:00+00:00 | **$93.30** | -6.70 | **+34.17** | FLAT | 8 (2) | 0 / 8 | 0 | $3.00 | **0** | 19.4% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "IDLE"} |
+| `com_btc_mix` (5x trades: 0) | 2026-10-26T17:00:00+00:00 | **$97.70** | -2.30 | **+38.78** | FLAT | 8 (2) | 0 / 8 | 0 | $1.26 | **0** | 8.0% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "IDLE"} |
+| `com_btc_proxy_2x` | 2026-10-26T17:00:00+00:00 | **$100.00** | +0.00 | **+41.09** | FLAT | 0 (0) | 0 / 0 | 0 | $0.00 | **0** | 0.0% | {"casey": "IDLE", "pip": "IDLE", "theo": "SHORT", "remy": "IDLE"} |
+| `com_btc_proxy_5x` | 2026-10-26T17:00:00+00:00 | **$100.00** | +0.00 | **+41.09** | FLAT | 0 (0) | 0 / 0 | 0 | $0.00 | **0** | 0.0% | {"casey": "IDLE", "pip": "IDLE", "theo": "SHORT", "remy": "IDLE"} |
+| `com_btc_proxy_mix` (5x trades: 0) | 2026-10-26T17:00:00+00:00 | **$100.00** | +0.00 | **+41.09** | FLAT | 0 (0) | 0 / 0 | 0 | $0.00 | **0** | 0.0% | {"casey": "IDLE", "pip": "IDLE", "theo": "SHORT", "remy": "IDLE"} |
+| `com_btc_5x_quick` | 2026-10-26T17:15:00+00:00 | **$87.95** | -12.05 | **+29.23** | FLAT | 8 (2) | 0 / 8 | 0 | $2.97 | **0** | 20.9% | {"long_scout": "IDLE", "short_scout": "IDLE", "idle_guard": "SHORT", "chart_reader": "IDLE"} |
+- Crowding XRPUSDT now: funding 0.01%/8h, OI 24h 8.09%, long/short accounts 2.78 (88th pct of 7d), Fear & Greed 12 -> **not crowded** (sources: okx_rubik, alternative.me)
+- Crowding BTCUSDT now: funding 0.0054%/8h, OI 24h 0.87%, long/short accounts 2.22 (38th pct of 7d), Fear & Greed 12 -> **not crowded** (sources: okx_rubik, alternative.me)
 
 Mix = 2x, stepping to 5x only on strong reads (4/4 agree, or avg confidence >= 0.75 with 1h and 4h trends aligned). Crowding = >= 2 of funding extreme, OI +5%/24h, long/short ratio extreme vs 7 days, Fear & Greed extreme.
 
@@ -175,12 +175,12 @@ Backtest: `leverage/backtest_committee_output.txt`. Team committee (human/agent 
 <!-- KRAKEN-1K-BEGIN -->
 ## Candidate live setup (PAPER-NOT-REAL): $1,000 on Kraken US XRP perpetual PXRPUH, committee 'get on base' line, 2x and 3x caps
 
-Same committee signals/rules as `com_xrp_5x_quick` (take profit +1.5% underlying, stop the tighter of 1% or 1.5x ATR), whole 500-XRP contracts only, Kraken fees $0.0113/contract/side + 0.05% slippage on market fills, funding stand-in (`okx_proxy`), liquidation at 17% maintenance margin + $10 fee. Last update 2026-12-19T02:59:21+00:00 at $0.7880. Target: $4/day after fees.
+Same committee signals/rules as `com_xrp_5x_quick` (take profit +1.5% underlying, stop the tighter of 1% or 1.5x ATR), whole 500-XRP contracts only, Kraken fees $0.0113/contract/side + 0.05% slippage on market fills, funding stand-in (`okx_proxy`), liquidation at 17% maintenance margin + $10 fee. Last update 2026-12-19T08:28:18+00:00 at $0.8022. Target: $4/day after fees.
 
 | Line | Started | **P/L after fees + funding** | **$/day vs $4 target** | Worst drawdown | Trades (win rate) | Longs: closed (wins) P/L | Shorts: closed (wins) P/L | Contracts held now | Fees / funding | Liquidations | vs hold $1,000 XRP |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `com_xrp_kraken_1k_2x` (2x cap) | 2026-10-26T18:15:00+00:00 | **+65.81** | **+1.23** (-2.77 vs $4) | -56.84 (5.2%) | 13 (54%) | 0 | 13 (54% wins) +65.81 | 0 (FLAT) | $0.99 / $-1.12 | 0 | +459.87 |
-| `com_xrp_kraken_1k_3x` (3x cap) | 2026-10-26T18:15:00+00:00 | **+120.86** | **+2.26** (-1.74 vs $4) | -89.71 (7.7%) | 13 (54%) | 0 | 13 (54% wins) +120.86 | 0 (FLAT) | $1.63 / $-1.70 | 0 | +514.91 |
+| `com_xrp_kraken_1k_2x` (2x cap) | 2026-10-26T18:15:00+00:00 | **+65.81** | **+1.23** (-2.77 vs $4) | -56.84 (5.2%) | 13 (54%) | 0 | 13 (54% wins) +65.81 | 0 (FLAT) | $0.99 / $-1.12 | 0 | +448.95 |
+| `com_xrp_kraken_1k_3x` (3x cap) | 2026-10-26T18:15:00+00:00 | **+120.86** | **+2.26** (-1.74 vs $4) | -89.71 (7.7%) | 13 (54%) | 0 | 13 (54% wins) +120.86 | 0 (FLAT) | $1.63 / $-1.70 | 0 | +503.99 |
 
 - $/day is P/L since start divided by days running; tiny in the first days. Backtest: `leverage/backtest_contracts_1k_output.txt`. Kraken's PXRPUH initial margin is unverified (3x assumed safer than 5x).
 <!-- KRAKEN-1K-END -->
@@ -188,17 +188,17 @@ Same committee signals/rules as `com_xrp_5x_quick` (take profit +1.5% underlying
 <!-- SIZES:BEGIN -->
 ## Every XRPL line at $100 vs $500 (PAPER; $100 is what actually ran, $500 is scaled)
 
-$500 = the $100 result x5 minus extra price impact for 5x larger orders, using live XRP/RLUSD AMM depth (pool 2,069,102 XRP / 1,633,568 RLUSD from https://xrplcluster.com). Worst drawdown = biggest drop from a high point in the line's history. Profit is after fees.
+$500 = the $100 result x5 minus extra price impact for 5x larger orders, using live XRP/RLUSD AMM depth (pool 2,056,429 XRP / 1,643,847 RLUSD from https://xrplcluster.com). Worst drawdown = biggest drop from a high point in the line's history. Profit is after fees.
 
 | Line | **$100: profit** | $100: worst drawdown | **$500: profit** | $500: worst drawdown | Extra cost at $500 (depth) |
 |---|---|---|---|---|---|
-| `dip_ladder` | **-35.94** | -45.82 | **-179.74** | -229.10 | $0.0160 (10 fills) |
-| `scalp_2pct` | **-31.27** | -38.59 | **-156.40** | -192.95 | $0.0295 (27 fills) |
-| `scalp_2pct_rlusd` | **-30.72** | -37.90 | **-153.65** | -189.49 | $0.0298 (27 fills) |
-| `xrp_stacker` | **-39.84** | -45.85 | **-199.38** | -229.26 | $0.1817 (41 fills) |
-| `xrp_stacker_6pct` | **-38.51** | -46.24 | **-192.73** | -231.19 | $0.1595 (26 fills) |
-| `amm_lp` | **-21.10** | -26.72 | **-105.50** | -133.59 | $0.0000 (0 fills) |
-| `lev_2x` | **-61.61** | -76.68 | **-308.04** | -383.42 | $0.0000 (0 fills) |
+| `dip_ladder` | **-34.80** | -45.82 | **-173.99** | -229.10 | $0.0159 (10 fills) |
+| `scalp_2pct` | **-30.04** | -38.59 | **-150.23** | -192.95 | $0.0293 (27 fills) |
+| `scalp_2pct_rlusd` | **-29.51** | -37.90 | **-147.57** | -189.49 | $0.0296 (27 fills) |
+| `xrp_stacker` | **-39.36** | -45.85 | **-196.98** | -229.26 | $0.1805 (41 fills) |
+| `xrp_stacker_6pct` | **-37.86** | -46.24 | **-189.45** | -231.19 | $0.1585 (26 fills) |
+| `amm_lp` | **-20.39** | -26.72 | **-101.97** | -133.59 | $0.0000 (0 fills) |
+| `lev_2x` | **-59.18** | -76.68 | **-295.91** | -383.42 | $0.0000 (0 fills) |
 | `lev_5x` | **-98.72** | -104.60 | **-493.62** | -523.01 | $0.0000 (0 fills) |
 
 Leverage TA and committee lines run real $50/$100/$500 twins; see their sections below.
