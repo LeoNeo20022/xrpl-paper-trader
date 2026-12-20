@@ -13,7 +13,7 @@
  "max_dd_pct": 0.0,
  "realised_usd": 0.0,
  "last_signal_ts": null,
- "last_funding_ts": 1797753600,
+ "last_funding_ts": 1797782400,
  "last_stop_ts": null,
  "ties": [],
  "shadows": [],
@@ -21,17 +21,17 @@
   "LONG": 0,
   "SHORT": 0,
   "TIE": 0,
-  "IDLE": 5259
+  "IDLE": 5277
  },
  "started": "2026-10-26T17:00:00+00:00",
  "start_price": 80236.25,
- "crowded_votes": 1435,
+ "crowded_votes": 1444,
  "rules_fired": {
-  "theo": 193,
+  "theo": 211,
   "remy": 576,
-  "casey": 229
+  "casey": 241
  },
- "last_run": "2026-12-20T11:42:32+00:00",
+ "last_run": "2026-12-20T16:11:30+00:00",
  "max_dd_usd": 0.0,
  "min_equity": 100.0
 }
