@@ -918,7 +918,7 @@
     "xrp_usd_entry": 1.29657
    }
   ],
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "last_exit": {
    "r32nbPw6cyt3KdxinB4ua6WSLRrrF4SXAC-4C61756768000000000000000000000000000000": 1792954486.8406022,
    "r4Peot5JGx6KPRX147oZ2TbRSocLdzBHvy-4641444500000000000000000000000000000000": 1793028354.4259543,
@@ -948,7 +948,7 @@
   "trustset_fees_xrp": 0.03166299999999997
  },
  "dip_bounce": {
-  "buys_today": 3,
+  "buys_today": 0,
   "cash_usd": 44.02281,
   "closed": [
    {
@@ -11800,7 +11800,7 @@
     "xrp_usd_entry": 0.77126
    }
   ],
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "last_exit": {
    "r32nbPw6cyt3KdxinB4ua6WSLRrrF4SXAC-4C61756768000000000000000000000000000000": 1794753530.4726164,
    "r3YS7og21UrYRCdhXmU6rzDcMWoDo4f7hm-425249434B590000000000000000000000000000": 1794782064.6303692,
@@ -11927,11 +11927,11 @@
     "excursion_src": "live from 2026-12-19T20:28",
     "issuer": "rHYYwa8esP5eJCiWnSVY7STTHVH1iQVKqR",
     "key": "rHYYwa8esP5eJCiWnSVY7STTHVH1iQVKqR-57414C5255530000000000000000000000000000",
-    "last_ratio_net": 1.0496,
+    "last_ratio_net": 1.0726,
     "legs": [],
     "name": "WALRUS",
-    "peak_hours": 3.42,
-    "peak_x": 1.0496,
+    "peak_hours": 5.53,
+    "peak_x": 1.0726,
     "pool_xrp_entry": 2341.93823,
     "remaining": 1.0,
     "t": 1797711824.228125,
@@ -11957,11 +11957,11 @@
     "excursion_src": "live from 2026-12-19T23:13",
     "issuer": "rspYcqzdPTjaUPmWg9i1vK5LJLSyfJUpH4",
     "key": "rspYcqzdPTjaUPmWg9i1vK5LJLSyfJUpH4-53454E5400000000000000000000000000000000",
-    "last_ratio_net": 0.9862,
+    "last_ratio_net": 1.0735,
     "legs": [],
     "name": "SENT",
-    "peak_hours": 3.09,
-    "peak_x": 0.9862,
+    "peak_hours": 5.19,
+    "peak_x": 1.0735,
     "pool_xrp_entry": 2074.560542,
     "remaining": 1.0,
     "t": 1797713023.8231065,
@@ -11986,7 +11986,7 @@
   "trustset_fees_xrp": 0.6777660000000062
  },
  "hold": {
-  "buys_today": 4,
+  "buys_today": 0,
   "cash_usd": 3.818405,
   "closed": [
    {
@@ -17071,7 +17071,7 @@
     "xrp_usd_entry": 0.7282
    }
   ],
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "last_exit": {
    "r32nbPw6cyt3KdxinB4ua6WSLRrrF4SXAC-4C61756768000000000000000000000000000000": 1797128317.1116028,
    "r4GD2HMVKJWhfzvgHcUL6frneuUACAzqwo-416D657269636146697273740000000000000000": 1793879482.2018464,
@@ -17127,7 +17127,7 @@
     "excursion_src": "live from 2026-12-18T22:36",
     "issuer": "rhCAT4hRdi2Y9puNdkpMzxrdKa5wkppR62",
     "key": "rhCAT4hRdi2Y9puNdkpMzxrdKa5wkppR62-46555A5A59000000000000000000000000000000",
-    "last_ratio_net": 1.0374,
+    "last_ratio_net": 1.0286,
     "legs": [],
     "name": "FUZZY",
     "peak_hours": 21.87,
@@ -17156,7 +17156,7 @@
     "excursion_src": "live from 2026-12-19T12:58",
     "issuer": "rHLRdLwXiBZSD53ZQz8ogGJz25LzNCCjSz",
     "key": "rHLRdLwXiBZSD53ZQz8ogGJz25LzNCCjSz-4752494D00000000000000000000000000000000",
-    "last_ratio_net": 0.9986,
+    "last_ratio_net": 0.9984,
     "legs": [],
     "name": "GRIM",
     "peak_hours": 4.67,
@@ -17185,7 +17185,7 @@
     "excursion_src": "live from 2026-12-19T12:58",
     "issuer": "rnHDzEH4xyW6u4LbXqDoX1uk36v5ovhbFi",
     "key": "rnHDzEH4xyW6u4LbXqDoX1uk36v5ovhbFi-4465657054696465000000000000000000000000",
-    "last_ratio_net": 0.9871,
+    "last_ratio_net": 0.9872,
     "legs": [],
     "name": "DeepTide",
     "peak_hours": 0.08,
@@ -17214,7 +17214,7 @@
     "excursion_src": "live from 2026-12-19T12:58",
     "issuer": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q",
     "key": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX",
-    "last_ratio_net": 1.0161,
+    "last_ratio_net": 1.0162,
     "legs": [],
     "name": "PLX",
     "peak_hours": 7.66,
@@ -17244,7 +17244,7 @@
     "excursion_src": "live from 2026-12-19T20:28",
     "issuer": "rJwLNwaBUh9a7ajk9FeeLAuA791wVe3oyg",
     "key": "rJwLNwaBUh9a7ajk9FeeLAuA791wVe3oyg-50524F4649540000000000000000000000000000",
-    "last_ratio_net": 0.9826,
+    "last_ratio_net": 0.9807,
     "legs": [],
     "name": "PROFIT",
     "peak_hours": 0.08,
@@ -17256,7 +17256,7 @@
     "tokens_gross": 27692624.807992063,
     "tokens_net": 27454289.845628183,
     "tp_done": false,
-    "trough_x": 0.9818,
+    "trough_x": 0.9807,
     "ts": "2026-12-19T20:23:44+00:00",
     "usd_cost": 10.0,
     "warnings": [
@@ -17272,7 +17272,7 @@
   "trustset_fees_xrp": 0.1518619999999994
  },
  "plus5": {
-  "buys_today": 2,
+  "buys_today": 0,
   "cash_usd": 6.238753,
   "closed": [
    {
@@ -22874,7 +22874,7 @@
     "xrp_usd_entry": 0.73587
    }
   ],
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "last_exit": {
    "r32nbPw6cyt3KdxinB4ua6WSLRrrF4SXAC-4C61756768000000000000000000000000000000": 1797128317.1116028,
    "r4pXXQzJ8soYSX4QKeeW4BzRQS1PCtVYLJ-5345414C00000000000000000000000000000000": 1797071422.715981,
@@ -22927,7 +22927,7 @@
     "excursion_src": "live from 2026-12-18T22:36",
     "issuer": "rhCAT4hRdi2Y9puNdkpMzxrdKa5wkppR62",
     "key": "rhCAT4hRdi2Y9puNdkpMzxrdKa5wkppR62-46555A5A59000000000000000000000000000000",
-    "last_ratio_net": 1.0374,
+    "last_ratio_net": 1.0286,
     "legs": [],
     "name": "FUZZY",
     "peak_hours": 21.87,
@@ -22956,7 +22956,7 @@
     "excursion_src": "live from 2026-12-18T22:36",
     "issuer": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q",
     "key": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX",
-    "last_ratio_net": 1.0158,
+    "last_ratio_net": 1.0159,
     "legs": [],
     "name": "PLX",
     "peak_hours": 21.87,
@@ -22986,7 +22986,7 @@
     "excursion_src": "live from 2026-12-19T12:58",
     "issuer": "rHLRdLwXiBZSD53ZQz8ogGJz25LzNCCjSz",
     "key": "rHLRdLwXiBZSD53ZQz8ogGJz25LzNCCjSz-4752494D00000000000000000000000000000000",
-    "last_ratio_net": 0.9986,
+    "last_ratio_net": 0.9984,
     "legs": [],
     "name": "GRIM",
     "peak_hours": 4.67,
@@ -23015,7 +23015,7 @@
     "excursion_src": "live from 2026-12-19T12:58",
     "issuer": "rnHDzEH4xyW6u4LbXqDoX1uk36v5ovhbFi",
     "key": "rnHDzEH4xyW6u4LbXqDoX1uk36v5ovhbFi-4465657054696465000000000000000000000000",
-    "last_ratio_net": 0.9871,
+    "last_ratio_net": 0.9872,
     "legs": [],
     "name": "DeepTide",
     "peak_hours": 0.08,
@@ -23042,8 +23042,8 @@
   "trustset_fees_xrp": 0.20858199999999888
  },
  "scalp": {
-  "buys_today": 10,
-  "cash_usd": 50.597855,
+  "buys_today": 3,
+  "cash_usd": 20.597807,
   "closed": [
    {
     "amm_fee": 0.00224,
@@ -44404,7 +44404,7 @@
     "xrp_usd_entry": 0.7906
    }
   ],
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "last_exit": {
    "r32nbPw6cyt3KdxinB4ua6WSLRrrF4SXAC-4C61756768000000000000000000000000000000": 1796898050.0697567,
    "r4GD2HMVKJWhfzvgHcUL6frneuUACAzqwo-416D657269636146697273740000000000000000": 1794531866.2930436,
@@ -44471,15 +44471,84 @@
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1797302418.8832786,
    "rwxrCZTjrxXmtYA6v6krDKjjFaRuUiAhvJ-62756C6C00000000000000000000000000000000": 1795559911.753455
   },
-  "net_fees_xrp": 1.3796659999998913,
-  "positions": [],
+  "net_fees_xrp": 1.3797859999998907,
+  "positions": [
+   {
+    "amm_fee": 0.00218,
+    "currency": "50484E4958000000000000000000000000000000",
+    "entry_eff_px": 5.756421105181403e-06,
+    "entry_spot": 5.743444233120792e-06,
+    "issuer": "rDFXbW2ZZCG5WgPtqwNiA2xZokLMm9ivmN",
+    "key": "rDFXbW2ZZCG5WgPtqwNiA2xZokLMm9ivmN-50484E4958000000000000000000000000000000",
+    "legs": [],
+    "name": "PHNIX",
+    "pool_xrp_entry": 173613.00727,
+    "remaining": 1.0,
+    "t": 1797731719.6135125,
+    "tf": 0.0,
+    "tokens_gross": 2209088.939694776,
+    "tokens_net": 2204108.9245052813,
+    "tp_done": false,
+    "ts": "2026-12-20T01:55:19+00:00",
+    "usd_cost": 10.0,
+    "warnings": [],
+    "xrp_cost": 12.687779131140886,
+    "xrp_usd_entry": 0.78816
+   },
+   {
+    "amm_fee": 0.0,
+    "currency": "41524D5900000000000000000000000000000000",
+    "entry_eff_px": 0.004443109369181908,
+    "entry_spot": 0.004442836579608203,
+    "issuer": "rGG3wQ4kUzd7Jnmk1n5NWPZjjut62kCBfC",
+    "key": "rGG3wQ4kUzd7Jnmk1n5NWPZjjut62kCBfC-41524D5900000000000000000000000000000000",
+    "legs": [],
+    "name": "ARMY",
+    "pool_xrp_entry": 212086.717698,
+    "remaining": 1.0,
+    "t": 1797731719.6135125,
+    "tf": 0.0,
+    "tokens_gross": 2855.7834401056843,
+    "tokens_net": 2855.6081061486534,
+    "tp_done": false,
+    "ts": "2026-12-20T01:55:19+00:00",
+    "usd_cost": 10.0,
+    "warnings": [],
+    "xrp_cost": 12.687779131140886,
+    "xrp_usd_entry": 0.78816
+   },
+   {
+    "amm_fee": 0.00131,
+    "currency": "4465657054696465000000000000000000000000",
+    "entry_eff_px": 3.347243035730798e-07,
+    "entry_spot": 3.337918775849842e-07,
+    "issuer": "rnHDzEH4xyW6u4LbXqDoX1uk36v5ovhbFi",
+    "key": "rnHDzEH4xyW6u4LbXqDoX1uk36v5ovhbFi-4465657054696465000000000000000000000000",
+    "legs": [],
+    "name": "DeepTide",
+    "pool_xrp_entry": 8572.021662,
+    "remaining": 1.0,
+    "t": 1797731719.6135125,
+    "tf": 0.0,
+    "tokens_gross": 38011048.1505367,
+    "tokens_net": 37905162.53436848,
+    "tp_done": false,
+    "ts": "2026-12-20T01:55:19+00:00",
+    "usd_cost": 10.0,
+    "warnings": [
+     "top-10 holders own 31%"
+    ],
+    "xrp_cost": 12.687779131140886,
+    "xrp_usd_entry": 0.78816
+   }
+  ],
   "start_usd": 100.0,
   "start_xrp_usd": 1.28151,
-  "trustset_fees_xrp": 0.6897070000000146
+  "trustset_fees_xrp": 0.6897670000000147
  },
  "slow_scalp": {
-  "buys_today": 4,
-  "cash_usd": 2.666912,
+  "buys_today": 1,
+  "cash_usd": 2.781232,
   "closed": [
    {
     "amm_fee": 0.00311,
@@ -59662,9 +59731,52 @@
     ],
     "xrp_cost": 12.945821736034695,
     "xrp_usd_entry": 0.77245
+   },
+   {
+    "amm_fee": 0.00023,
+    "closed_ts": "2026-12-20T01:55:19+00:00",
+    "currency": "4752494D00000000000000000000000000000000",
+    "entry_eff_px": 0.003453311471704569,
+    "entry_spot": 0.0034497904672402707,
+    "excursion_src": "live from 2026-12-19T02:00",
+    "issuer": "rHLRdLwXiBZSD53ZQz8ogGJz25LzNCCjSz",
+    "key": "rHLRdLwXiBZSD53ZQz8ogGJz25LzNCCjSz-4752494D00000000000000000000000000000000",
+    "last_ratio_net": 1.015,
+    "legs": [
+     {
+      "fraction_of_buy": 1.0,
+      "pnl_usd_gross": 0.1351,
+      "pnl_usd_net": 0.1144,
+      "pnl_xrp_gross": 0.215487,
+      "pnl_xrp_net": 0.189203,
+      "reason": "time limit 24h (x1.01 net)",
+      "ts": "2026-12-20T01:55:19+00:00"
+     }
+    ],
+    "name": "GRIM",
+    "peak_hours": 5.28,
+    "peak_x": 1.021,
+    "pnl_usd_net": 0.1144,
+    "pnl_xrp_net": 0.189203,
+    "pool_xrp_entry": 16024.761898,
+    "remaining": 0.0,
+    "t": 1797645314.517969,
+    "tf": 0.0,
+    "tokens_gross": 3665.0526308884478,
+    "tokens_net": 3661.315734642342,
+    "tp_done": false,
+    "trigger": "slow_scalp: new/top-15 trending, round trip 0.05% <= 2.0%",
+    "trough_x": 0.998,
+    "ts": "2026-12-19T01:55:14+00:00",
+    "usd_cost": 10.0,
+    "warnings": [
+     "top-10 holders own 35%"
+    ],
+    "xrp_cost": 12.643663627972842,
+    "xrp_usd_entry": 0.79091
    }
   ],
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "last_exit": {
    "r32nbPw6cyt3KdxinB4ua6WSLRrrF4SXAC-4C61756768000000000000000000000000000000": 1796960410.140084,
    "r4GD2HMVKJWhfzvgHcUL6frneuUACAzqwo-416D657269636146697273740000000000000000": 1793664396.4467962,
@@ -59684,7 +59796,7 @@
    "rGG3wQ4kUzd7Jnmk1n5NWPZjjut62kCBfC-41524D5900000000000000000000000000000000": 1797633983.1973631,
    "rGHtYnnigyuaHehWGfAdoEhkoirkGNdZzo-7363726170000000000000000000000000000000": 1797302418.8832786,
    "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX": 1797722030.631532,
-   "rHLRdLwXiBZSD53ZQz8ogGJz25LzNCCjSz-4752494D00000000000000000000000000000000": 1795559911.753455,
+   "rHLRdLwXiBZSD53ZQz8ogGJz25LzNCCjSz-4752494D00000000000000000000000000000000": 1797731719.6135125,
    "rHcU3JWTp7fnea3xgvbV8pCbEp9S3HjSUz-4342495244000000000000000000000000000000": 1796142003.1190648,
    "rJ8jyXpdAZhfxMamtLadk8LYFxd1ff6iKQ-5357495443480000000000000000000000000000": 1795054322.443709,
    "rJEApMjV7KVVopB8NB1WXQpQYVu84vRGTa-5045504500000000000000000000000000000000": 1793577822.8542128,
@@ -59727,38 +59839,8 @@
    "rwfGtVZKpPX6vb51xE5RGTgXkQ4W9wSUrz-53504C4153480000000000000000000000000000": 1794703883.202312,
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1797071422.715981
   },
-  "net_fees_xrp": 1.2230539999999483,
+  "net_fees_xrp": 1.223133999999948,
   "positions": [
-   {
-    "amm_fee": 0.00023,
-    "currency": "4752494D00000000000000000000000000000000",
-    "entry_eff_px": 0.003453311471704569,
-    "entry_spot": 0.0034497904672402707,
-    "excursion_src": "live from 2026-12-19T02:00",
-    "issuer": "rHLRdLwXiBZSD53ZQz8ogGJz25LzNCCjSz",
-    "key": "rHLRdLwXiBZSD53ZQz8ogGJz25LzNCCjSz-4752494D00000000000000000000000000000000",
-    "last_ratio_net": 1.0152,
-    "legs": [],
-    "name": "GRIM",
-    "peak_hours": 5.28,
-    "peak_x": 1.021,
-    "pool_xrp_entry": 16024.761898,
-    "remaining": 1.0,
-    "t": 1797645314.517969,
-    "tf": 0.0,
-    "tokens_gross": 3665.0526308884478,
-    "tokens_net": 3661.315734642342,
-    "tp_done": false,
-    "trigger": "slow_scalp: new/top-15 trending, round trip 0.05% <= 2.0%",
-    "trough_x": 0.998,
-    "ts": "2026-12-19T01:55:14+00:00",
-    "usd_cost": 10.0,
-    "warnings": [
-     "top-10 holders own 35%"
-    ],
-    "xrp_cost": 12.643663627972842,
-    "xrp_usd_entry": 0.79091
-   },
    {
     "amm_fee": 0.00461,
     "currency": "44524F5000000000000000000000000000000000",
@@ -59797,7 +59879,7 @@
     "excursion_src": "live from 2026-12-19T20:28",
     "issuer": "rDFXbW2ZZCG5WgPtqwNiA2xZokLMm9ivmN",
     "key": "rDFXbW2ZZCG5WgPtqwNiA2xZokLMm9ivmN-50484E4958000000000000000000000000000000",
-    "last_ratio_net": 0.9964,
+    "last_ratio_net": 0.9925,
     "legs": [],
     "name": "PHNIX",
     "peak_hours": 0.17,
@@ -59810,7 +59892,7 @@
     "tokens_net": 2195869.229140972,
     "tp_done": false,
     "trigger": "slow_scalp: new/top-15 trending, round trip 0.44% <= 2.0%",
-    "trough_x": 0.9955,
+    "trough_x": 0.9925,
     "ts": "2026-12-19T20:23:44+00:00",
     "usd_cost": 10.0,
     "warnings": [],
@@ -59825,11 +59907,11 @@
     "excursion_src": "live from 2026-12-19T23:18",
     "issuer": "r4pXXQzJ8soYSX4QKeeW4BzRQS1PCtVYLJ",
     "key": "r4pXXQzJ8soYSX4QKeeW4BzRQS1PCtVYLJ-5345414C00000000000000000000000000000000",
-    "last_ratio_net": 0.9786,
+    "last_ratio_net": 0.985,
     "legs": [],
     "name": "SEAL",
-    "peak_hours": 0.42,
-    "peak_x": 0.9795,
+    "peak_hours": 2.69,
+    "peak_x": 0.985,
     "pool_xrp_entry": 39595.743709,
     "remaining": 1.0,
     "t": 1797722030.631532,
@@ -59844,11 +59926,34 @@
     "warnings": [],
     "xrp_cost": 12.611294675511388,
     "xrp_usd_entry": 0.79294
+   },
+   {
+    "amm_fee": 0.01,
+    "currency": "504947454F4E5300000000000000000000000000",
+    "entry_eff_px": 0.00033830202619348083,
+    "entry_spot": 0.00033460000472902447,
+    "issuer": "rfQVVT7X5FynwK87EczgP2T8RQXmQcQSf",
+    "key": "rfQVVT7X5FynwK87EczgP2T8RQXmQcQSf-504947454F4E5300000000000000000000000000",
+    "legs": [],
+    "name": "PIGEONS",
+    "pool_xrp_entry": 13196.935225,
+    "remaining": 1.0,
+    "t": 1797731719.6135125,
+    "tf": 0.0,
+    "tokens_gross": 37919.24372928827,
+    "tokens_net": 37504.29541880581,
+    "tp_done": false,
+    "trigger": "slow_scalp: new/top-15 trending, round trip 1.99% <= 2.0%",
+    "ts": "2026-12-20T01:55:19+00:00",
+    "usd_cost": 10.0,
+    "warnings": [],
+    "xrp_cost": 12.687779131140886,
+    "xrp_usd_entry": 0.78816
    }
   ],
   "start_ts": "2026-10-24T13:37:52+00:00",
   "start_usd": 100.0,
   "start_xrp_usd": 1.28033,
-  "trustset_fees_xrp": 0.6114610000000087
+  "trustset_fees_xrp": 0.6115010000000087
  }
 }
