@@ -17401,7 +17401,7 @@
     "last_ratio_net": 1.0682,
     "legs": [],
     "name": "PLX",
-    "peak_hours": 47.23,
+    "peak_hours": 47.31,
     "peak_x": 1.0682,
     "pool_xrp_entry": 38768.42709,
     "remaining": 1.0,
@@ -23143,7 +23143,7 @@
     "last_ratio_net": 1.0679,
     "legs": [],
     "name": "PLX",
-    "peak_hours": 61.6,
+    "peak_hours": 61.69,
     "peak_x": 1.0679,
     "pool_xrp_entry": 38768.793999,
     "remaining": 1.0,
@@ -23226,8 +23226,8 @@
   "trustset_fees_xrp": 0.20858199999999888
  },
  "scalp": {
-  "buys_today": 6,
-  "cash_usd": 38.90276,
+  "buys_today": 7,
+  "cash_usd": 28.902745,
   "closed": [
    {
     "amm_fee": 0.00224,
@@ -45279,17 +45279,21 @@
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1797302418.8832786,
    "rwxrCZTjrxXmtYA6v6krDKjjFaRuUiAhvJ-62756C6C00000000000000000000000000000000": 1795559911.753455
   },
-  "net_fees_xrp": 1.4327259999998858,
+  "net_fees_xrp": 1.4327659999998856,
   "positions": [
    {
     "amm_fee": 0.0,
     "currency": "41524D5900000000000000000000000000000000",
     "entry_eff_px": 0.0044862958319042395,
     "entry_spot": 0.0044860112202327745,
+    "excursion_src": "live from 2026-12-21T12:12",
     "issuer": "rGG3wQ4kUzd7Jnmk1n5NWPZjjut62kCBfC",
     "key": "rGG3wQ4kUzd7Jnmk1n5NWPZjjut62kCBfC-41524D5900000000000000000000000000000000",
+    "last_ratio_net": 0.9964,
     "legs": [],
     "name": "ARMY",
+    "peak_hours": 0.08,
+    "peak_x": 0.9964,
     "pool_xrp_entry": 213115.589855,
     "remaining": 1.0,
     "t": 1797854850.0535789,
@@ -45297,16 +45301,41 @@
     "tokens_gross": 2942.0367208636535,
     "tokens_net": 2941.8500773564015,
     "tp_done": false,
+    "trough_x": 0.9964,
     "ts": "2026-12-21T12:07:30+00:00",
     "usd_cost": 10.0,
     "warnings": [],
     "xrp_cost": 13.198009740131189,
     "xrp_usd_entry": 0.75769
+   },
+   {
+    "amm_fee": 0.00137,
+    "currency": "4465657054696465000000000000000000000000",
+    "entry_eff_px": 3.526376264488545e-07,
+    "entry_spot": 3.516299790216988e-07,
+    "issuer": "rnHDzEH4xyW6u4LbXqDoX1uk36v5ovhbFi",
+    "key": "rnHDzEH4xyW6u4LbXqDoX1uk36v5ovhbFi-4465657054696465000000000000000000000000",
+    "legs": [],
+    "name": "DeepTide",
+    "pool_xrp_entry": 8852.88883,
+    "remaining": 1.0,
+    "t": 1797855148.76042,
+    "tf": 0.0,
+    "tokens_gross": 37569998.224688485,
+    "tokens_net": 37462643.50922439,
+    "tp_done": false,
+    "ts": "2026-12-21T12:12:28+00:00",
+    "usd_cost": 10.0,
+    "warnings": [
+     "top-10 holders own 31%"
+    ],
+    "xrp_cost": 13.210737687592475,
+    "xrp_usd_entry": 0.75696
    }
   ],
   "start_usd": 100.0,
   "start_xrp_usd": 1.28151,
-  "trustset_fees_xrp": 0.7162370000000153
+  "trustset_fees_xrp": 0.7162570000000154
  },
  "slow_scalp": {
   "buys_today": 1,
@@ -60807,7 +60836,7 @@
     "excursion_src": "live from 2026-12-20T18:00",
     "issuer": "rGG3wQ4kUzd7Jnmk1n5NWPZjjut62kCBfC",
     "key": "rGG3wQ4kUzd7Jnmk1n5NWPZjjut62kCBfC-41524D5900000000000000000000000000000000",
-    "last_ratio_net": 1.0078,
+    "last_ratio_net": 1.0043,
     "legs": [],
     "name": "ARMY",
     "peak_hours": 3.3,
@@ -60838,7 +60867,7 @@
     "last_ratio_net": 0.9997,
     "legs": [],
     "name": "ATM",
-    "peak_hours": 15.23,
+    "peak_hours": 15.31,
     "peak_x": 0.9997,
     "pool_xrp_entry": 72871.241708,
     "remaining": 1.0,
@@ -60866,7 +60895,7 @@
     "last_ratio_net": 0.9999,
     "legs": [],
     "name": "PLX",
-    "peak_hours": 7.69,
+    "peak_hours": 7.78,
     "peak_x": 0.9999,
     "pool_xrp_entry": 40127.634214,
     "remaining": 1.0,
