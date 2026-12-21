@@ -151,3 +151,5 @@ ts,event,price,qty_xrp,notional_usd,margin_usd,fee_usd,stop,target,liq_price,why
 2026-12-20T14:00:00+00:00,STOP_LOSS_LONG,0.78638,407.629,,,0.16027,,,,,-4.04,0.0,,,,binance_spot_data_api,PAPER-NOT-REAL
 2026-12-20T19:00:00+00:00,OPEN_LONG,0.7905,384.719,304.1181,60.8236,0.15206,0.78056,0.81037,0.63557,"MACD in uptrend, ATR 0.0066",,,,,,binance_spot_data_api,PAPER-NOT-REAL
 2026-12-20T21:35:00+00:00,STOP_LOSS_LONG,0.78017,384.719,,,0.15007,,,,,-4.2762,0.0,,,,binance_spot_data_api,PAPER-NOT-REAL
+2026-12-21T00:00:00+00:00,OPEN_LONG,0.77869,363.162,282.7903,56.5581,0.1414,0.7679,0.80028,0.62608,"RSI in uptrend, ATR 0.0072",,,,,,binance_spot_data_api,PAPER-NOT-REAL
+2026-12-21T01:00:00+00:00,STOP_LOSS_LONG,0.76751,363.162,,,0.13937,,,,,-4.3401,0.0,,,,binance_spot_data_api,PAPER-NOT-REAL
