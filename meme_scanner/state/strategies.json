@@ -949,7 +949,7 @@
  },
  "dip_bounce": {
   "buys_today": 2,
-  "cash_usd": 56.787927,
+  "cash_usd": 67.934867,
   "closed": [
    {
     "amm_fee": 0.00255,
@@ -12141,6 +12141,49 @@
     ],
     "xrp_cost": 13.336889837289943,
     "xrp_usd_entry": 0.7498
+   },
+   {
+    "amm_fee": 0.00295,
+    "closed_ts": "2026-12-22T10:01:47+00:00",
+    "currency": "CNS",
+    "entry_eff_px": 4.057829697473207e-07,
+    "entry_spot": 4.027481051750071e-07,
+    "excursion_src": "live from 2026-12-22T09:36",
+    "issuer": "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB",
+    "key": "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB-CNS",
+    "last_ratio_net": 1.1198,
+    "legs": [
+     {
+      "fraction_of_buy": 1.0,
+      "pnl_usd_gross": 1.3186,
+      "pnl_usd_net": 1.147,
+      "pnl_xrp_gross": 1.827733,
+      "pnl_xrp_net": 1.597802,
+      "reason": "take profit (x1.12 net)",
+      "ts": "2026-12-22T10:01:47+00:00"
+     }
+    ],
+    "name": "CNS",
+    "peak_hours": 0.5,
+    "peak_x": 1.1198,
+    "pnl_usd_net": 1.147,
+    "pnl_xrp_net": 1.597802,
+    "pool_xrp_entry": 2915.065852,
+    "remaining": 0.0,
+    "t": 1797931906.4114602,
+    "tf": 0.0,
+    "tokens_gross": 33114717.775008854,
+    "tokens_net": 32867051.679361425,
+    "tp_done": true,
+    "trigger": "dip_bounce: 15.1% below 24h high 4.74287e-07 XRP, age 454.1d",
+    "trough_x": 0.989,
+    "ts": "2026-12-22T09:31:46+00:00",
+    "usd_cost": 10.0,
+    "warnings": [
+     "only 28% of LP burned (liquidity can be pulled)"
+    ],
+    "xrp_cost": 13.336889837289943,
+    "xrp_usd_entry": 0.7498
    }
   ],
   "day": "2026-12-22",
@@ -12154,7 +12197,7 @@
    "r4Peot5JGx6KPRX147oZ2TbRSocLdzBHvy-4641444500000000000000000000000000000000": 1793116560.9762795,
    "r4UPddYeGeZgDhSGPkooURsQtmGda4oYQW-584D454D45000000000000000000000000000000": 1795922690.4584086,
    "r4pXXQzJ8soYSX4QKeeW4BzRQS1PCtVYLJ-5345414C00000000000000000000000000000000": 1797800328.3804626,
-   "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB-CNS": 1797800028.914769,
+   "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB-CNS": 1797933707.1050909,
    "r9Qk4VGodriw2xKLG9sRbTXWgknkz9TkDd-5465646479000000000000000000000000000000": 1797711824.228125,
    "r9cXzxVoKRTPFXASnkdVWkvRDwSuT1zCuF-424F524F53000000000000000000000000000000": 1793932878.170908,
    "r9mZNnos1GLtc55tkmr21G9BgXxV7w9hT1-5852504D00000000000000000000000000000000": 1796314733.7855632,
@@ -12230,7 +12273,7 @@
    "rwfGtVZKpPX6vb51xE5RGTgXkQ4W9wSUrz-53504C4153480000000000000000000000000000": 1793923380.3853269,
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1796219943.4692442
   },
-  "net_fees_xrp": 1.3562519999999645,
+  "net_fees_xrp": 1.3562919999999643,
   "positions": [
    {
     "amm_fee": 0.00996,
@@ -12243,7 +12286,7 @@
     "last_ratio_net": 0.9751,
     "legs": [],
     "name": "BRICKY",
-    "peak_hours": 12.92,
+    "peak_hours": 13.01,
     "peak_x": 0.9751,
     "pool_xrp_entry": 4272.641958,
     "remaining": 1.0,
@@ -12259,42 +12302,12 @@
     "warnings": [],
     "xrp_cost": 13.369520167921173,
     "xrp_usd_entry": 0.74797
-   },
-   {
-    "amm_fee": 0.00295,
-    "currency": "CNS",
-    "entry_eff_px": 4.057829697473207e-07,
-    "entry_spot": 4.027481051750071e-07,
-    "excursion_src": "live from 2026-12-22T09:36",
-    "issuer": "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB",
-    "key": "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB-CNS",
-    "last_ratio_net": 0.989,
-    "legs": [],
-    "name": "CNS",
-    "peak_hours": 0.25,
-    "peak_x": 0.9891,
-    "pool_xrp_entry": 2915.065852,
-    "remaining": 1.0,
-    "t": 1797931906.4114602,
-    "tf": 0.0,
-    "tokens_gross": 33114717.775008854,
-    "tokens_net": 32867051.679361425,
-    "tp_done": false,
-    "trigger": "dip_bounce: 15.1% below 24h high 4.74287e-07 XRP, age 454.1d",
-    "trough_x": 0.989,
-    "ts": "2026-12-22T09:31:46+00:00",
-    "usd_cost": 10.0,
-    "warnings": [
-     "only 28% of LP burned (liquidity can be pulled)"
-    ],
-    "xrp_cost": 13.336889837289943,
-    "xrp_usd_entry": 0.7498
    }
   ],
   "start_ts": "2026-10-24T13:37:52+00:00",
   "start_usd": 100.0,
   "start_xrp_usd": 1.28033,
-  "trustset_fees_xrp": 0.6780660000000065
+  "trustset_fees_xrp": 0.6780860000000065
  },
  "hold": {
   "buys_today": 1,
@@ -17601,7 +17614,7 @@
     "last_ratio_net": 1.0125,
     "legs": [],
     "name": "NORTH",
-    "peak_hours": 6.87,
+    "peak_hours": 7.37,
     "peak_x": 1.0125,
     "pool_xrp_entry": 14696.538137,
     "remaining": 1.0,
@@ -23424,7 +23437,7 @@
     "last_ratio_net": 1.0125,
     "legs": [],
     "name": "NORTH",
-    "peak_hours": 6.87,
+    "peak_hours": 7.37,
     "peak_x": 1.0125,
     "pool_xrp_entry": 14696.538137,
     "remaining": 1.0,
@@ -45913,7 +45926,7 @@
     "last_ratio_net": 0.9812,
     "legs": [],
     "name": "SEAL",
-    "peak_hours": 0.42,
+    "peak_hours": 0.5,
     "peak_x": 0.9812,
     "pool_xrp_entry": 46554.24548,
     "remaining": 1.0,
@@ -45940,7 +45953,7 @@
     "last_ratio_net": 0.9784,
     "legs": [],
     "name": "PIGEONS",
-    "peak_hours": 0.42,
+    "peak_hours": 0.5,
     "peak_x": 0.9784,
     "pool_xrp_entry": 15591.648117,
     "remaining": 1.0,
@@ -61701,7 +61714,7 @@
     "last_ratio_net": 0.9784,
     "legs": [],
     "name": "PIGEONS",
-    "peak_hours": 0.42,
+    "peak_hours": 0.5,
     "peak_x": 0.9784,
     "pool_xrp_entry": 15591.648117,
     "remaining": 1.0,
