@@ -23692,8 +23692,8 @@
   "trustset_fees_xrp": 0.20874199999999882
  },
  "scalp": {
-  "buys_today": 7,
-  "cash_usd": 37.280946,
+  "buys_today": 8,
+  "cash_usd": 27.280931,
   "closed": [
    {
     "amm_fee": 0.00224,
@@ -46199,7 +46199,7 @@
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1797302418.8832786,
    "rwxrCZTjrxXmtYA6v6krDKjjFaRuUiAhvJ-62756C6C00000000000000000000000000000000": 1795559911.753455
   },
-  "net_fees_xrp": 1.4336059999998818,
+  "net_fees_xrp": 1.4336459999998816,
   "positions": [
    {
     "amm_fee": 0.00544,
@@ -46212,7 +46212,7 @@
     "last_ratio_net": 0.9881,
     "legs": [],
     "name": "Teddy",
-    "peak_hours": 0.08,
+    "peak_hours": 0.17,
     "peak_x": 0.9881,
     "pool_xrp_entry": 26200.708942,
     "remaining": 1.0,
@@ -46229,11 +46229,35 @@
     ],
     "xrp_cost": 13.573677923770225,
     "xrp_usd_entry": 0.73672
+   },
+   {
+    "amm_fee": 0.00286,
+    "currency": "46555A5A59000000000000000000000000000000",
+    "entry_eff_px": 5.0987785467615115e-05,
+    "entry_spot": 5.084050532917219e-05,
+    "issuer": "rhCAT4hRdi2Y9puNdkpMzxrdKa5wkppR62",
+    "key": "rhCAT4hRdi2Y9puNdkpMzxrdKa5wkppR62-46555A5A59000000000000000000000000000000",
+    "legs": [],
+    "name": "FUZZY",
+    "pool_xrp_entry": 499014.226509,
+    "remaining": 1.0,
+    "t": 1797960207.1512706,
+    "tf": 0.0,
+    "tokens_gross": 267232.161685905,
+    "tokens_net": 266460.25152333284,
+    "tp_done": false,
+    "ts": "2026-12-22T17:23:27+00:00",
+    "usd_cost": 10.0,
+    "warnings": [
+     "only 24% of LP burned (liquidity can be pulled)"
+    ],
+    "xrp_cost": 13.58621814031846,
+    "xrp_usd_entry": 0.73604
    }
   ],
   "start_usd": 100.0,
   "start_xrp_usd": 1.28151,
-  "trustset_fees_xrp": 0.7166770000000158
+  "trustset_fees_xrp": 0.7166970000000158
  },
  "slow_scalp": {
   "buys_today": 2,
