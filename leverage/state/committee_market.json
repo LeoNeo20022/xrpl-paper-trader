@@ -2,20 +2,20 @@
  "xrp": {
   "started": "2026-10-26T16:40:00+00:00",
   "start_price": 1.2894,
-  "last_candle_ts": 1798125000,
-  "last_close": 0.8217,
+  "last_candle_ts": 1798125900,
+  "last_close": 0.8219,
   "baseline_units": 77.51669380138533,
-  "last_run": "2026-12-24T15:17:47+00:00",
+  "last_run": "2026-12-24T15:32:47+00:00",
   "source": "binance_spot_data_api",
   "funding_source": "okx_proxy"
  },
  "btc": {
   "started": "2026-10-26T16:40:00+00:00",
   "start_price": 79940.0,
-  "last_candle_ts": 1798125000,
-  "last_close": 49880.91,
+  "last_candle_ts": 1798125900,
+  "last_close": 49559.5,
   "baseline_units": 0.001250313047129175,
-  "last_run": "2026-12-24T15:17:47+00:00",
+  "last_run": "2026-12-24T15:32:47+00:00",
   "source": "binance_spot_data_api",
   "funding_source": "okx_proxy"
  }
