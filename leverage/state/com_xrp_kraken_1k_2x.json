@@ -13,7 +13,7 @@
  "max_dd_pct": 5.175387347263294,
  "realised_usd": 65.81000756980802,
  "last_signal_ts": 1797078600,
- "last_funding_ts": 1798185600,
+ "last_funding_ts": 1798214400,
  "last_stop_ts": 1797138300,
  "ties": [],
  "shadows": [],
@@ -21,21 +21,21 @@
   "LONG": 0,
   "SHORT": 50,
   "TIE": 0,
-  "IDLE": 5699
+  "IDLE": 5719
  },
  "started": "2026-10-26T18:15:00+00:00",
  "start_price": 1.2998,
- "last_candle_ts": 1798212300,
+ "last_candle_ts": 1798230300,
  "venue": "Kraken Derivatives US PXRPUH (paper)",
- "last_run": "2026-12-25T15:34:34+00:00",
+ "last_run": "2026-12-25T20:33:55+00:00",
  "rules_fired": {
-  "R3": 1439,
-  "R1": 657,
+  "R3": 1447,
+  "R1": 663,
   "R6": 116
  },
  "max_dd_usd": 56.83865140815715,
  "min_equity": 968.8884826398111,
- "crowded_votes": 1944,
+ "crowded_votes": 1964,
  "loss_usd": -120.38291992719849,
  "by_side": {
   "SHORT": [
