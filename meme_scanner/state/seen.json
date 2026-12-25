@@ -70,11 +70,11 @@
  },
  "r33jHP8k9eFY9Vf1SLU2XKfoQ8A3SkXPEh-6277696600000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "bwif",
-  "pool_xrp": 8433,
-  "reasons": "not new and not top trending; 24h volume 280 XRP too low",
-  "sig": "SKIP_ENTRY|not new and not top trending; 24h volume 280 XRP too low",
+  "pool_xrp": 8434,
+  "reasons": "not new and not top trending; 24h volume 281 XRP too low",
+  "sig": "SKIP_ENTRY|not new and not top trending; 24h volume 281 XRP too low",
   "top10_cache": {
    "src": "ledger (724 holders)",
    "t": 1797800028.914769,
@@ -162,7 +162,7 @@
  },
  "r3Dxjo8Atm6MqiJyaCXezSuktTzS9uKZ1i-4341545641580000000000000000000000000000": {
   "first_seen": "2026-12-03T16:18:53+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "CATVAX",
   "pool_xrp": 690,
   "reasons": "pool too small (xrpl.to TVL 1,380 XRP)",
@@ -190,6 +190,17 @@
   "reasons": "pool too small (xrpl.to TVL 1,174 XRP)",
   "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 1,174 XRP)",
   "url": "https://xrpl.to/token/r3LXwcvxiENopYX9UuFcKxmRJ1Q6YZAczx-4247313233484541525400000000000000000000",
+  "verdict": "FAIL_SAFETY",
+  "warnings": ""
+ },
+ "r3RLKHhrMVPuXb7jJqKZf6TYardnpnjWnF-4655525259000000000000000000000000000000": {
+  "first_seen": "2026-12-25T06:38:31+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
+  "name": "FURRY",
+  "pool_xrp": 1759,
+  "reasons": "pool 1,759 XRP < 2,000",
+  "sig": "FAIL_SAFETY|pool 1,759 XRP < 2,000",
+  "url": "https://xrpl.to/token/r3RLKHhrMVPuXb7jJqKZf6TYardnpnjWnF-4655525259000000000000000000000000000000",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
  },
@@ -354,11 +365,11 @@
  },
  "r3yNCFqURZggBiEoJTZKt3cQ7qo59yYD7N-NLT": {
   "first_seen": "2026-12-22T21:56:30+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "NLT",
-  "pool_xrp": 99,
-  "reasons": "pool too small (xrpl.to TVL 197 XRP)",
-  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 197 XRP)",
+  "pool_xrp": 104,
+  "reasons": "pool too small (xrpl.to TVL 207 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 207 XRP)",
   "url": "https://xrpl.to/token/r3yNCFqURZggBiEoJTZKt3cQ7qo59yYD7N-NLT",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
@@ -553,9 +564,9 @@
  },
  "r4ZosXJjnRikUaRyTTAjTx84Si6NJhaazf-59454C4C4F570000000000000000000000000000": {
   "first_seen": "2026-11-03T20:26:35+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "YELLOW",
-  "pool_xrp": 51008,
+  "pool_xrp": 51053,
   "reasons": "issuer not blackholed (can still mint/freeze)",
   "sig": "FAIL_SAFETY|issuer not blackholed (can still mint/freeze)",
   "url": "https://xrpl.to/token/r4ZosXJjnRikUaRyTTAjTx84Si6NJhaazf-59454C4C4F570000000000000000000000000000",
@@ -597,17 +608,17 @@
  },
  "r4pXXQzJ8soYSX4QKeeW4BzRQS1PCtVYLJ-5345414C00000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "SEAL",
-  "pool_xrp": 48302,
+  "pool_xrp": 45506,
   "reasons": "",
   "sig": "PASS|",
-  "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
-  "sig_slow_scalp": "ELIGIBLE|",
+  "sig_dip_bounce": "ELIGIBLE|",
+  "sig_slow_scalp": "SKIP|round-trip cost .% > .%",
   "top10_cache": {
-   "src": "ledger (1369 holders)",
-   "t": 1798145489.939221,
-   "v": 20.54851095065834
+   "src": "ledger (1370 holders)",
+   "t": 1798180711.0810368,
+   "v": 20.29739000292988
   },
   "url": "https://xrpl.to/token/r4pXXQzJ8soYSX4QKeeW4BzRQS1PCtVYLJ-5345414C00000000000000000000000000000000",
   "verdict": "PASS",
@@ -626,20 +637,21 @@
  },
  "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB-CNS": {
   "first_seen": "2026-12-18T14:11:53+00:00",
-  "last_seen": "2026-12-24T20:51:29+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "CNS",
-  "pool_xrp": 5480,
-  "reasons": "not new and not top trending",
-  "sig": "SKIP_ENTRY|not new and not top trending",
+  "pool_xrp": 6216,
+  "reasons": "",
+  "sig": "PASS|",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
+  "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
-   "src": "ledger (182 holders)",
-   "t": 1798012729.3624504,
-   "v": 35.986540357703014
+   "src": "ledger (220 holders)",
+   "t": 1798180711.0810368,
+   "v": 36.367108670698926
   },
   "url": "https://xrpl.to/token/r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB-CNS",
-  "verdict": "SKIP_ENTRY",
-  "warnings": "only 26% of LP burned (liquidity can be pulled); top-10 holders own 35%"
+  "verdict": "PASS",
+  "warnings": "only 26% of LP burned (liquidity can be pulled); top-10 holders own 36%"
  },
  "r4urMBPaKfYncVVJFBRqfsHhDBsyacUMzh-XFG": {
   "first_seen": "2026-12-05T07:35:44+00:00",
@@ -785,11 +797,11 @@
  },
  "r9Qk4VGodriw2xKLG9sRbTXWgknkz9TkDd-5465646479000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "Teddy",
   "pool_xrp": 26601,
-  "reasons": "not new and not top trending",
-  "sig": "SKIP_ENTRY|not new and not top trending",
+  "reasons": "not new and not top trending; 24h volume 337 XRP too low",
+  "sig": "SKIP_ENTRY|not new and not top trending; 24h volume 337 XRP too low",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
@@ -1127,7 +1139,7 @@
  },
  "rBFJGmWj6YaabVCxfsjiCM8pfYXs8xFdeC-UGA": {
   "first_seen": "2026-10-24T13:37:52+00:00",
-  "last_seen": "2026-12-24T20:56:30+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "UGA",
   "pool_xrp": 8669,
   "reasons": "not new and not top trending",
@@ -1156,9 +1168,9 @@
  },
  "rBQftsx8vp5ymLv9pJC188BDrZQdZKNYUW-4C4F564500000000000000000000000000000000": {
   "first_seen": "2026-10-29T01:33:10+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "LOVE",
-  "pool_xrp": 3336,
+  "pool_xrp": 3722,
   "reasons": "top-10 holders own 71% (excl. AMM)",
   "sig": "FAIL_SAFETY|top-10 holders own 71% (excl. AMM)",
   "top10_cache": {
@@ -1399,11 +1411,11 @@
  },
  "rD3ydFiRhdevPAbspLAhR5BvMi9QrvMp9j-ZKT": {
   "first_seen": "2026-12-24T14:48:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "ZKT",
-  "pool_xrp": 39,
-  "reasons": "pool too small (xrpl.to TVL 78 XRP)",
-  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 78 XRP)",
+  "pool_xrp": 37,
+  "reasons": "pool too small (xrpl.to TVL 74 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 74 XRP)",
   "url": "https://xrpl.to/token/rD3ydFiRhdevPAbspLAhR5BvMi9QrvMp9j-ZKT",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
@@ -1489,16 +1501,16 @@
  },
  "rDFXbW2ZZCG5WgPtqwNiA2xZokLMm9ivmN-50484E4958000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "PHNIX",
-  "pool_xrp": 177716,
+  "pool_xrp": 178436,
   "reasons": "",
   "sig": "PASS|",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
    "src": "xrpl.to (too many holders to scan)",
-   "t": 1798145489.939221,
+   "t": 1798180711.0810368,
    "v": 20.69
   },
   "url": "https://xrpl.to/token/rDFXbW2ZZCG5WgPtqwNiA2xZokLMm9ivmN-50484E4958000000000000000000000000000000",
@@ -1529,11 +1541,11 @@
  },
  "rDKJWtrPqKiMBzK9FTVvebMVec7FJtJLx6-486F72697A6F6E00000000000000000000000000": {
   "first_seen": "2026-10-24T20:01:27+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "Horizon",
   "pool_xrp": 18656,
-  "reasons": "not new and not top trending; 24h volume 86 XRP too low",
-  "sig": "SKIP_ENTRY|not new and not top trending; 24h volume 86 XRP too low",
+  "reasons": "not new and not top trending; 24h volume 91 XRP too low",
+  "sig": "SKIP_ENTRY|not new and not top trending; 24h volume 91 XRP too low",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
    "src": "ledger (1277 holders)",
@@ -1991,9 +2003,9 @@
  },
  "rExSpmk2PAqxKRTT3mhjCrCpqVasBra5v8-54494D4500000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-24T20:56:30+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "TIME",
-  "pool_xrp": 6358,
+  "pool_xrp": 6504,
   "reasons": "not new and not top trending",
   "sig": "SKIP_ENTRY|not new and not top trending",
   "sig_breakout": "ELIGIBLE|",
@@ -2043,11 +2055,11 @@
  },
  "rG4HrAYnrT2ijoUsX4AUyQm2ocNXf4KWaU-424F4D4200000000000000000000000000000000": {
   "first_seen": "2026-12-24T07:01:45+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "BOMB",
-  "pool_xrp": 36,
-  "reasons": "pool too small (xrpl.to TVL 72 XRP)",
-  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 72 XRP)",
+  "pool_xrp": 35,
+  "reasons": "pool too small (xrpl.to TVL 70 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 70 XRP)",
   "url": "https://xrpl.to/token/rG4HrAYnrT2ijoUsX4AUyQm2ocNXf4KWaU-424F4D4200000000000000000000000000000000",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
@@ -2138,20 +2150,20 @@
  },
  "rGG3wQ4kUzd7Jnmk1n5NWPZjjut62kCBfC-41524D5900000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "ARMY",
-  "pool_xrp": 214290,
-  "reasons": "not new and not top trending",
-  "sig": "SKIP_ENTRY|not new and not top trending",
+  "pool_xrp": 214153,
+  "reasons": "",
+  "sig": "PASS|",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
    "src": "xrpl.to (too many holders to scan)",
-   "t": 1798125494.5620866,
-   "v": 15.23
+   "t": 1798180711.0810368,
+   "v": 15.27
   },
   "url": "https://xrpl.to/token/rGG3wQ4kUzd7Jnmk1n5NWPZjjut62kCBfC-41524D5900000000000000000000000000000000",
-  "verdict": "SKIP_ENTRY",
+  "verdict": "PASS",
   "warnings": ""
  },
  "rGGTx2B14imh3fCu1HAWQbiZTA6Uit2GbH-52495A4C00000000000000000000000000000000": {
@@ -2229,9 +2241,9 @@
  },
  "rGJbFqiLdh23e9WigQ5sxTfFqTENveLX21-XOX": {
   "first_seen": "2026-10-24T13:43:58+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "XOX",
-  "pool_xrp": 10637,
+  "pool_xrp": 10638,
   "reasons": "not new and not top trending",
   "sig": "SKIP_ENTRY|not new and not top trending",
   "sig_breakout": "ELIGIBLE|",
@@ -2259,17 +2271,17 @@
  },
  "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "PLX",
-  "pool_xrp": 40070,
+  "pool_xrp": 40142,
   "reasons": "",
   "sig": "PASS|",
   "sig_dip_bounce": "ELIGIBLE|",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
-   "src": "ledger (1613 holders)",
-   "t": 1798145489.939221,
-   "v": 35.05512747196339
+   "src": "ledger (1622 holders)",
+   "t": 1798180711.0810368,
+   "v": 35.130213609217165
   },
   "url": "https://xrpl.to/token/rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX",
   "verdict": "PASS",
@@ -2592,11 +2604,11 @@
  },
  "rHXMH6ARceDPHK9PkAD7RbRfek8Pm9FxXg-PQX": {
   "first_seen": "2026-12-24T01:33:51+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "PQX",
-  "pool_xrp": 47,
-  "reasons": "pool too small (xrpl.to TVL 93 XRP)",
-  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 93 XRP)",
+  "pool_xrp": 53,
+  "reasons": "pool too small (xrpl.to TVL 106 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 106 XRP)",
   "url": "https://xrpl.to/token/rHXMH6ARceDPHK9PkAD7RbRfek8Pm9FxXg-PQX",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
@@ -2946,11 +2958,11 @@
  },
  "rJZQFGazMQ9MEAFUYbPMvM8bLsLpA58t71-4149424142590000000000000000000000000000": {
   "first_seen": "2026-12-24T20:21:29+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "AIBABY",
   "pool_xrp": 34,
-  "reasons": "pool too small (xrpl.to TVL 67 XRP)",
-  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 67 XRP)",
+  "reasons": "pool too small (xrpl.to TVL 69 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 69 XRP)",
   "url": "https://xrpl.to/token/rJZQFGazMQ9MEAFUYbPMvM8bLsLpA58t71-4149424142590000000000000000000000000000",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
@@ -3024,18 +3036,18 @@
  },
  "rJfQFeHTZcnRsY4Ba5sJVKUhLs48E9apBn-5055505045540000000000000000000000000000": {
   "first_seen": "2026-10-25T14:34:21+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "PUPPET",
-  "pool_xrp": 8539,
+  "pool_xrp": 8549,
   "reasons": "",
   "sig": "PASS|",
   "sig_breakout": "ELIGIBLE|",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
-   "src": "ledger (578 holders)",
-   "t": 1798143689.4867806,
-   "v": 42.94525670492948
+   "src": "ledger (581 holders)",
+   "t": 1798180711.0810368,
+   "v": 42.67714760345488
   },
   "url": "https://xrpl.to/token/rJfQFeHTZcnRsY4Ba5sJVKUhLs48E9apBn-5055505045540000000000000000000000000000",
   "verdict": "PASS",
@@ -3081,9 +3093,9 @@
  },
  "rJwLNwaBUh9a7ajk9FeeLAuA791wVe3oyg-50524F4649540000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "PROFIT",
-  "pool_xrp": 42970,
+  "pool_xrp": 43063,
   "reasons": "not new and not top trending",
   "sig": "SKIP_ENTRY|not new and not top trending",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
@@ -3270,9 +3282,9 @@
  },
  "rKVyXn1AhqMTvNA9hS6XkFjQNn2VE8Nz88-5245414C00000000000000000000000000000000": {
   "first_seen": "2026-10-26T06:55:04+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "REAL",
-  "pool_xrp": 4830,
+  "pool_xrp": 4767,
   "reasons": "excluded tag: Scam",
   "sig": "FAIL_SAFETY|excluded tag: Scam",
   "url": "https://xrpl.to/token/rKVyXn1AhqMTvNA9hS6XkFjQNn2VE8Nz88-5245414C00000000000000000000000000000000",
@@ -3330,7 +3342,7 @@
  },
  "rKiCet8SdvWxPXnAgYarFUXMh1zCPz432Y-XLM": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "XLM",
   "pool_xrp": 163920,
   "reasons": "issuer not blackholed (can still mint/freeze)",
@@ -3592,11 +3604,11 @@
  },
  "rLWCx7obzMRbFfreNR6eScPz6GWj4xbr4v-4B454B4955530000000000000000000000000000": {
   "first_seen": "2026-12-25T00:25:59+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "KEKIUS",
-  "pool_xrp": 1524,
-  "reasons": "pool too small (xrpl.to TVL 3,048 XRP)",
-  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 3,048 XRP)",
+  "pool_xrp": 1539,
+  "reasons": "pool too small (xrpl.to TVL 3,078 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 3,078 XRP)",
   "url": "https://xrpl.to/token/rLWCx7obzMRbFfreNR6eScPz6GWj4xbr4v-4B454B4955530000000000000000000000000000",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
@@ -3658,11 +3670,11 @@
  },
  "rLeGXSzGpGDxBnEPzCbYiUofRTcnHMnGif-2442555253540000000000000000000000000000": {
   "first_seen": "2026-11-01T00:48:38+00:00",
-  "last_seen": "2026-11-17T21:50:18+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "$BURST",
-  "pool_xrp": 2605,
-  "reasons": "top-10 holders own 88% (excl. AMM)",
-  "sig": "FAIL_SAFETY|top-10 holders own 88% (excl. AMM)",
+  "pool_xrp": 2524,
+  "reasons": "top-10 holders own 87% (excl. AMM)",
+  "sig": "FAIL_SAFETY|top-10 holders own 87% (excl. AMM)",
   "top10_cache": {
    "src": "ledger (143 holders)",
    "t": 1794889908.4184947,
@@ -3670,7 +3682,7 @@
   },
   "url": "https://xrpl.to/token/rLeGXSzGpGDxBnEPzCbYiUofRTcnHMnGif-2442555253540000000000000000000000000000",
   "verdict": "FAIL_SAFETY",
-  "warnings": "only 47% of LP burned (liquidity can be pulled)"
+  "warnings": ""
  },
  "rLeoKQq5YRwPicXsiwuiuB31c9UsMkMoQz-tom": {
   "first_seen": "2026-12-18T14:16:52+00:00",
@@ -3751,17 +3763,17 @@
  },
  "rLqUC2eCPohYvJCEBJ77eCCqVL2uEiczjA-5852646F67650000000000000000000000000000": {
   "first_seen": "2026-10-24T19:46:27+00:00",
-  "last_seen": "2026-12-05T00:40:16+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "XRdoge",
-  "pool_xrp": 11136,
+  "pool_xrp": 9434,
   "reasons": "not new and not top trending",
   "sig": "SKIP_ENTRY|not new and not top trending",
   "sig_breakout": "ELIGIBLE|",
-  "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
+  "sig_dip_bounce": "ELIGIBLE|",
   "top10_cache": {
    "src": "xrpl.to (too many holders to scan)",
-   "t": 1793441210.1598694,
-   "v": 30.75
+   "t": 1798180711.0810368,
+   "v": 30.92
   },
   "url": "https://xrpl.to/token/rLqUC2eCPohYvJCEBJ77eCCqVL2uEiczjA-5852646F67650000000000000000000000000000",
   "verdict": "SKIP_ENTRY",
@@ -3809,11 +3821,11 @@
  },
  "rM1J2Mc2eCSFpCz5QXxhDG2KWkGQWgy87r-BXE": {
   "first_seen": "2026-10-24T19:35:41+00:00",
-  "last_seen": "2026-12-24T20:56:30+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "BXE",
-  "pool_xrp": 867,
-  "reasons": "pool too small (xrpl.to TVL 1,735 XRP)",
-  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 1,735 XRP)",
+  "pool_xrp": 876,
+  "reasons": "pool too small (xrpl.to TVL 1,753 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 1,753 XRP)",
   "url": "https://xrpl.to/token/rM1J2Mc2eCSFpCz5QXxhDG2KWkGQWgy87r-BXE",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
@@ -3941,9 +3953,9 @@
  },
  "rMFL2KuFPMuiujdbVGbMzNNjj5QKyd6dZf-586D656E00000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "Xmen",
-  "pool_xrp": 9489,
+  "pool_xrp": 9454,
   "reasons": "not new and not top trending",
   "sig": "SKIP_ENTRY|not new and not top trending",
   "sig_breakout": "SKIP|last-hour volume  not above prior hour  XRP",
@@ -4059,11 +4071,11 @@
  },
  "rMdeGucgwqLpdTTTDnBW7e9g5WzQA8hDEN-5143415400000000000000000000000000000000": {
   "first_seen": "2026-12-24T14:48:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "QCAT",
-  "pool_xrp": 54,
-  "reasons": "pool too small (xrpl.to TVL 109 XRP)",
-  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 109 XRP)",
+  "pool_xrp": 51,
+  "reasons": "pool too small (xrpl.to TVL 103 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 103 XRP)",
   "url": "https://xrpl.to/token/rMdeGucgwqLpdTTTDnBW7e9g5WzQA8hDEN-5143415400000000000000000000000000000000",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
@@ -4602,11 +4614,11 @@
  },
  "rPW5rKNpbAhF2SyVgnUk14StRVbhHnaXqa-535445414B000000000000000000000000000000": {
   "first_seen": "2026-12-24T20:21:29+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "STEAK",
-  "pool_xrp": 21,
-  "reasons": "pool too small (xrpl.to TVL 43 XRP)",
-  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 43 XRP)",
+  "pool_xrp": 16,
+  "reasons": "pool too small (xrpl.to TVL 32 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 32 XRP)",
   "url": "https://xrpl.to/token/rPW5rKNpbAhF2SyVgnUk14StRVbhHnaXqa-535445414B000000000000000000000000000000",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
@@ -4696,11 +4708,11 @@
  },
  "rPgMEb8z4BZ5eVj5Betpi34kV6GU1zMXgL-SLY": {
   "first_seen": "2026-12-24T14:48:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "SLY",
-  "pool_xrp": 38,
-  "reasons": "pool too small (xrpl.to TVL 76 XRP)",
-  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 76 XRP)",
+  "pool_xrp": 31,
+  "reasons": "pool too small (xrpl.to TVL 61 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 61 XRP)",
   "url": "https://xrpl.to/token/rPgMEb8z4BZ5eVj5Betpi34kV6GU1zMXgL-SLY",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
@@ -4740,17 +4752,17 @@
  },
  "rPrAEfVATUNDTJm9CUa8tYeD7oJrVdEGhU-4641524D00000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "FARM",
-  "pool_xrp": 50255,
+  "pool_xrp": 50391,
   "reasons": "",
   "sig": "PASS|",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
-   "src": "ledger (987 holders)",
-   "t": 1798145489.939221,
-   "v": 48.387614645414004
+   "src": "ledger (988 holders)",
+   "t": 1798180711.0810368,
+   "v": 48.337366091960895
   },
   "url": "https://xrpl.to/token/rPrAEfVATUNDTJm9CUa8tYeD7oJrVdEGhU-4641524D00000000000000000000000000000000",
   "verdict": "PASS",
@@ -4780,11 +4792,11 @@
  },
  "rPxw83ZP6thv7KmG5DpAW4cDW55DZRZ9wu-5363686D65636B6C657300000000000000000000": {
   "first_seen": "2026-10-27T19:15:56+00:00",
-  "last_seen": "2026-12-24T07:36:45+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "Schmeckles",
-  "pool_xrp": 15414,
-  "reasons": "not new and not top trending; 24h volume 131 XRP too low",
-  "sig": "SKIP_ENTRY|not new and not top trending; 24h volume 131 XRP too low",
+  "pool_xrp": 15641,
+  "reasons": "not new and not top trending; 24h volume 353 XRP too low",
+  "sig": "SKIP_ENTRY|not new and not top trending; 24h volume 353 XRP too low",
   "sig_dip_bounce": "ELIGIBLE|",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
@@ -4820,11 +4832,11 @@
  },
  "rPz9bsto7F4adfUfE5iDQAgW2DWo74YZsw-SIB": {
   "first_seen": "2026-10-24T13:37:52+00:00",
-  "last_seen": "2026-11-18T13:23:56+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "SIB",
-  "pool_xrp": 329,
-  "reasons": "pool too small (xrpl.to TVL 658 XRP)",
-  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 658 XRP)",
+  "pool_xrp": 533,
+  "reasons": "pool too small (xrpl.to TVL 1,065 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 1,065 XRP)",
   "url": "https://xrpl.to/token/rPz9bsto7F4adfUfE5iDQAgW2DWo74YZsw-SIB",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
@@ -5092,16 +5104,16 @@
  },
  "rURxaGdf9PpkYeU6ZXe7PuENVuBKk2iAV4-PBM": {
   "first_seen": "2026-10-25T16:57:36+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "PBM",
-  "pool_xrp": 2175,
+  "pool_xrp": 2170,
   "reasons": "not new and not top trending",
   "sig": "SKIP_ENTRY|not new and not top trending",
   "sig_dip_bounce": "ELIGIBLE|",
   "top10_cache": {
-   "src": "ledger (441 holders)",
-   "t": 1798143689.4867806,
-   "v": 27.104660473697223
+   "src": "ledger (435 holders)",
+   "t": 1798180711.0810368,
+   "v": 27.104700589331937
   },
   "url": "https://xrpl.to/token/rURxaGdf9PpkYeU6ZXe7PuENVuBKk2iAV4-PBM",
   "verdict": "SKIP_ENTRY",
@@ -5397,9 +5409,9 @@
  },
  "ra9g3LAJm9xJu8Awe7oWzR6VXFB1mpFtSe-EVR": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "EVR",
-  "pool_xrp": 6561,
+  "pool_xrp": 6386,
   "reasons": "not a meme (stablecoin/major/KYC issuer)",
   "sig": "FAIL_SAFETY|not a meme (stablecoin/major/KYC issuer)",
   "url": "https://xrpl.to/token/ra9g3LAJm9xJu8Awe7oWzR6VXFB1mpFtSe-EVR",
@@ -5437,11 +5449,11 @@
  },
  "raDZ4t8WPXkmDfJWMLBcNZmmSHmBC523NZ-ATM": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-24T20:31:29+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "ATM",
-  "pool_xrp": 73024,
-  "reasons": "not new and not top trending; 24h volume 328 XRP too low",
-  "sig": "SKIP_ENTRY|not new and not top trending; 24h volume 328 XRP too low",
+  "pool_xrp": 72626,
+  "reasons": "not new and not top trending",
+  "sig": "SKIP_ENTRY|not new and not top trending",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
@@ -5540,15 +5552,15 @@
  },
  "raadqNCqPHhqpb5HEMBjbfFa21YYu9GWfW-gei": {
   "first_seen": "2026-10-26T22:11:40+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "gei",
-  "pool_xrp": 2523,
-  "reasons": "top-10 holders own 67% (excl. AMM)",
-  "sig": "FAIL_SAFETY|top-10 holders own 67% (excl. AMM)",
+  "pool_xrp": 2507,
+  "reasons": "top-10 holders own 66% (excl. AMM)",
+  "sig": "FAIL_SAFETY|top-10 holders own 66% (excl. AMM)",
   "top10_cache": {
-   "src": "ledger (621 holders)",
-   "t": 1798158359.5828621,
-   "v": 66.51008286256808
+   "src": "ledger (624 holders)",
+   "t": 1798180711.0810368,
+   "v": 66.35762253133028
   },
   "url": "https://xrpl.to/token/raadqNCqPHhqpb5HEMBjbfFa21YYu9GWfW-gei",
   "verdict": "FAIL_SAFETY",
@@ -5684,9 +5696,9 @@
  },
  "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ-4E4F525448000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "NORTH",
-  "pool_xrp": 18262,
+  "pool_xrp": 18463,
   "reasons": "not new and not top trending",
   "sig": "SKIP_ENTRY|not new and not top trending",
   "sig_breakout": "ELIGIBLE|",
@@ -5694,8 +5706,8 @@
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
    "src": "ledger (555 holders)",
-   "t": 1798145489.939221,
-   "v": 27.376737561419496
+   "t": 1798180711.0810368,
+   "v": 27.336300897087707
   },
   "url": "https://xrpl.to/token/razRVbPbtNtFt5TTa63XE122uRzoYooEpJ-4E4F525448000000000000000000000000000000",
   "verdict": "SKIP_ENTRY",
@@ -5736,9 +5748,9 @@
  },
  "rctArjqVvTHihekzDeecKo6mkTYTUSBNc-SGB": {
   "first_seen": "2026-10-24T14:44:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "SGB",
-  "pool_xrp": 12749,
+  "pool_xrp": 12686,
   "reasons": "not a meme (stablecoin/major/KYC issuer)",
   "sig": "FAIL_SAFETY|not a meme (stablecoin/major/KYC issuer)",
   "url": "https://xrpl.to/token/rctArjqVvTHihekzDeecKo6mkTYTUSBNc-SGB",
@@ -5747,9 +5759,9 @@
  },
  "rcxJwVnftZzXqyH9YheB8TgeiZUhNo1Eu-FLR": {
   "first_seen": "2026-10-27T03:20:58+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "FLR",
-  "pool_xrp": 50202,
+  "pool_xrp": 50177,
   "reasons": "not a meme (stablecoin/major/KYC issuer)",
   "sig": "FAIL_SAFETY|not a meme (stablecoin/major/KYC issuer)",
   "url": "https://xrpl.to/token/rcxJwVnftZzXqyH9YheB8TgeiZUhNo1Eu-FLR",
@@ -5824,15 +5836,15 @@
  },
  "rfGCeDUdtbzKbXfgvrpG745qdC1hcZBz8S-SLT": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "SLT",
-  "pool_xrp": 42690,
+  "pool_xrp": 44013,
   "reasons": "top-10 holders own 60% (excl. AMM)",
   "sig": "FAIL_SAFETY|top-10 holders own 60% (excl. AMM)",
   "top10_cache": {
    "src": "xrpl.to (too many holders to scan)",
-   "t": 1798096306.13094,
-   "v": 59.9
+   "t": 1798180711.0810368,
+   "v": 60.07
   },
   "url": "https://xrpl.to/token/rfGCeDUdtbzKbXfgvrpG745qdC1hcZBz8S-SLT",
   "verdict": "FAIL_SAFETY",
@@ -5880,17 +5892,17 @@
  },
  "rfQVVT7X5FynwK87EczgP2T8RQXmQcQSf-504947454F4E5300000000000000000000000000": {
   "first_seen": "2026-10-24T11:19:59+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "PIGEONS",
-  "pool_xrp": 15954,
+  "pool_xrp": 15989,
   "reasons": "",
   "sig": "PASS|",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
-  "sig_slow_scalp": "ELIGIBLE|",
+  "sig_slow_scalp": "SKIP|round-trip cost .% > .%",
   "top10_cache": {
-   "src": "ledger (802 holders)",
-   "t": 1798145489.939221,
-   "v": 27.618486403961956
+   "src": "ledger (800 holders)",
+   "t": 1798180711.0810368,
+   "v": 27.61849289656521
   },
   "url": "https://xrpl.to/token/rfQVVT7X5FynwK87EczgP2T8RQXmQcQSf-504947454F4E5300000000000000000000000000",
   "verdict": "PASS",
@@ -5964,16 +5976,16 @@
  },
  "rfcasq9uRbvwcmLFvc4ti3j8Qt1CYCGgHz-589": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "589",
-  "pool_xrp": 26403,
+  "pool_xrp": 26574,
   "reasons": "",
   "sig": "PASS|",
   "sig_dip_bounce": "ELIGIBLE|",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
    "src": "xrpl.to (too many holders to scan)",
-   "t": 1798145489.939221,
+   "t": 1798180711.0810368,
    "v": 18.39
   },
   "url": "https://xrpl.to/token/rfcasq9uRbvwcmLFvc4ti3j8Qt1CYCGgHz-589",
@@ -6009,7 +6021,7 @@
  },
  "rfixJmyQsNzN7svKG4kWEREMQCbpPEMnY5-4749524C50455045000000000000000000000000": {
   "first_seen": "2026-12-22T09:31:46+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "GIRLPEPE",
   "pool_xrp": 42,
   "reasons": "pool too small (xrpl.to TVL 84 XRP)",
@@ -6086,9 +6098,9 @@
  },
  "rfmS3zqrQrka8wVyhXifEeyTwe8AMz2Yhw-SHX": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "SHX",
-  "pool_xrp": 80343,
+  "pool_xrp": 80008,
   "reasons": "issuer not blackholed (can still mint)",
   "sig": "FAIL_SAFETY|issuer not blackholed (can still mint)",
   "url": "https://xrpl.to/token/rfmS3zqrQrka8wVyhXifEeyTwe8AMz2Yhw-SHX",
@@ -6225,7 +6237,7 @@
  },
  "rh5jzTCdMRCVjQ7LT6zucjezC47KATkuvv-7853504543544152000000000000000000000000": {
   "first_seen": "2026-10-26T08:37:29+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "xSPECTAR",
   "pool_xrp": 9422,
   "reasons": "not a meme (stablecoin/major/KYC issuer)",
@@ -6280,16 +6292,16 @@
  },
  "rhCAT4hRdi2Y9puNdkpMzxrdKa5wkppR62-46555A5A59000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "FUZZY",
-  "pool_xrp": 532041,
+  "pool_xrp": 536087,
   "reasons": "",
   "sig": "PASS|",
   "sig_dip_bounce": "ELIGIBLE|",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
    "src": "xrpl.to (too many holders to scan)",
-   "t": 1798143689.4867806,
+   "t": 1798180711.0810368,
    "v": 18.43
   },
   "url": "https://xrpl.to/token/rhCAT4hRdi2Y9puNdkpMzxrdKa5wkppR62-46555A5A59000000000000000000000000000000",
@@ -6354,9 +6366,9 @@
  },
  "rhYhn7s6z4HAfuJm7ehuSE7wxepRoUPwpi-424348414D500000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "BCHAMP",
-  "pool_xrp": 81062,
+  "pool_xrp": 80956,
   "reasons": "not new and not top trending",
   "sig": "SKIP_ENTRY|not new and not top trending",
   "sig_dip_bounce": "ELIGIBLE|",
@@ -6372,7 +6384,7 @@
  },
  "rhcyBrowwApgNonehKBj8Po5z4gTyRknaU-VGB": {
   "first_seen": "2026-10-27T18:38:39+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "VGB",
   "pool_xrp": 514,
   "reasons": "pool too small (xrpl.to TVL 1,028 XRP)",
@@ -6738,21 +6750,21 @@
  },
  "rnHDzEH4xyW6u4LbXqDoX1uk36v5ovhbFi-4465657054696465000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "DeepTide",
-  "pool_xrp": 10382,
-  "reasons": "24h volume 409 XRP too low",
-  "sig": "SKIP_ENTRY|24h volume 409 XRP too low",
+  "pool_xrp": 10420,
+  "reasons": "",
+  "sig": "PASS|",
   "sig_breakout": "ELIGIBLE|",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
-   "src": "ledger (567 holders)",
-   "t": 1798158359.5828621,
-   "v": 30.6301867619646
+   "src": "ledger (568 holders)",
+   "t": 1798180711.0810368,
+   "v": 30.630186761964595
   },
   "url": "https://xrpl.to/token/rnHDzEH4xyW6u4LbXqDoX1uk36v5ovhbFi-4465657054696465000000000000000000000000",
-  "verdict": "SKIP_ENTRY",
+  "verdict": "PASS",
   "warnings": "top-10 holders own 31%"
  },
  "rnJVpZVXVxCuPTB5AR4FrqViX2e3wffy4f-4C54525042000000000000000000000000000000": {
@@ -6817,9 +6829,9 @@
  },
  "rnNErmg9xVmcxxNZUwivbJSH6i9GUwYPFj-434F444544000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "CODED",
-  "pool_xrp": 5586,
+  "pool_xrp": 5627,
   "reasons": "not new and not top trending",
   "sig": "SKIP_ENTRY|not new and not top trending",
   "sig_breakout": "ELIGIBLE|",
@@ -6880,16 +6892,16 @@
  },
  "rnhtvpHsAgigmVemgtzt7pujj4gv6LVL2a-4C49485541000000000000000000000000000000": {
   "first_seen": "2026-10-24T21:17:51+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "LIHUA",
-  "pool_xrp": 4184,
+  "pool_xrp": 4217,
   "reasons": "not new and not top trending",
   "sig": "SKIP_ENTRY|not new and not top trending",
   "sig_dip_bounce": "ELIGIBLE|",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
    "src": "xrpl.to (too many holders to scan)",
-   "t": 1798145489.939221,
+   "t": 1798180711.0810368,
    "v": 30.27
   },
   "url": "https://xrpl.to/token/rnhtvpHsAgigmVemgtzt7pujj4gv6LVL2a-4C49485541000000000000000000000000000000",
@@ -6909,9 +6921,9 @@
  },
  "rnmJEi7hzEL34R7x48e732qvSnmF5wsLtQ-SPY": {
   "first_seen": "2026-10-24T13:43:58+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "SPY",
-  "pool_xrp": 11349,
+  "pool_xrp": 11321,
   "reasons": "top-10 holders own 79% (excl. AMM)",
   "sig": "FAIL_SAFETY|top-10 holders own 79% (excl. AMM)",
   "top10_cache": {
@@ -7030,9 +7042,9 @@
  },
  "rp5CUgVjAhuthJs8LdjTXFdNWJzfQqc3p2-464C414D45000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:57:40+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "FLAME",
-  "pool_xrp": 10273,
+  "pool_xrp": 10279,
   "reasons": "not new and not top trending",
   "sig": "SKIP_ENTRY|not new and not top trending",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
@@ -7263,11 +7275,11 @@
  },
  "rpiLonFvnsi4PYRcCbuHW5aBqv3LXTQqyT-534E4F5742414C4C000000000000000000000000": {
   "first_seen": "2026-12-25T00:25:59+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "SNOWBALL",
-  "pool_xrp": 39,
-  "reasons": "pool too small (xrpl.to TVL 78 XRP)",
-  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 78 XRP)",
+  "pool_xrp": 40,
+  "reasons": "pool too small (xrpl.to TVL 81 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 81 XRP)",
   "url": "https://xrpl.to/token/rpiLonFvnsi4PYRcCbuHW5aBqv3LXTQqyT-534E4F5742414C4C000000000000000000000000",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
@@ -7314,9 +7326,9 @@
  },
  "rpwAnF1mMZRszxdinETFHwzGQiPgsv3jHR-4245525400000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-24T20:56:30+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "BERT",
-  "pool_xrp": 23718,
+  "pool_xrp": 23737,
   "reasons": "not new and not top trending",
   "sig": "SKIP_ENTRY|not new and not top trending",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
@@ -7332,11 +7344,11 @@
  },
  "rpyCbPfyyEEj5h79Rmn276pp9ZXnZLLK87-534556454E504354000000000000000000000000": {
   "first_seen": "2026-12-25T00:25:59+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "SEVENPCT",
-  "pool_xrp": 32,
-  "reasons": "pool too small (xrpl.to TVL 63 XRP)",
-  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 63 XRP)",
+  "pool_xrp": 30,
+  "reasons": "pool too small (xrpl.to TVL 60 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 60 XRP)",
   "url": "https://xrpl.to/token/rpyCbPfyyEEj5h79Rmn276pp9ZXnZLLK87-534556454E504354000000000000000000000000",
   "verdict": "FAIL_SAFETY",
   "warnings": ""
@@ -7566,6 +7578,17 @@
   "verdict": "SKIP_ENTRY",
   "warnings": ""
  },
+ "rsapwpPfZ6iS9rpD52adA8zW2Rb1TZsV6a-424746414D494C59000000000000000000000000": {
+  "first_seen": "2026-12-25T06:38:31+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
+  "name": "BGFAMILY",
+  "pool_xrp": 213,
+  "reasons": "pool too small (xrpl.to TVL 426 XRP)",
+  "sig": "FAIL_SAFETY|pool too small (xrpl.to TVL 426 XRP)",
+  "url": "https://xrpl.to/token/rsapwpPfZ6iS9rpD52adA8zW2Rb1TZsV6a-424746414D494C59000000000000000000000000",
+  "verdict": "FAIL_SAFETY",
+  "warnings": ""
+ },
  "rsax5bX1Z3ks7KBsApepAoCuX177aYAhwV-4A45535445520000000000000000000000000000": {
   "first_seen": "2026-10-24T20:11:27+00:00",
   "last_seen": "2026-12-23T21:26:14+00:00",
@@ -7777,9 +7800,9 @@
  },
  "rswh1fvyLqHizBS2awu1vs6QcmwTBd9qiv-XAH": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "XAH",
-  "pool_xrp": 89845,
+  "pool_xrp": 91044,
   "reasons": "not a meme (stablecoin/major/KYC issuer)",
   "sig": "FAIL_SAFETY|not a meme (stablecoin/major/KYC issuer)",
   "url": "https://xrpl.to/token/rswh1fvyLqHizBS2awu1vs6QcmwTBd9qiv-XAH",
@@ -7816,16 +7839,16 @@
  },
  "rszenFJoDdiGjyezQc8pME9KWDQH43Tswh-44524F5000000000000000000000000000000000": {
   "first_seen": "2026-10-24T11:16:14+00:00",
-  "last_seen": "2026-12-25T01:01:00+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "DROP",
-  "pool_xrp": 119706,
+  "pool_xrp": 120590,
   "reasons": "",
   "sig": "PASS|",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
    "src": "xrpl.to (too many holders to scan)",
-   "t": 1798145790.8406901,
+   "t": 1798180711.0810368,
    "v": 18.23
   },
   "url": "https://xrpl.to/token/rszenFJoDdiGjyezQc8pME9KWDQH43Tswh-44524F5000000000000000000000000000000000",
@@ -8112,11 +8135,11 @@
  },
  "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": {
   "first_seen": "2026-10-24T16:57:21+00:00",
-  "last_seen": "2026-12-23T21:11:14+00:00",
+  "last_seen": "2026-12-25T06:38:31+00:00",
   "name": "BURN",
-  "pool_xrp": 20855,
-  "reasons": "not new and not top trending; 24h volume 405 XRP too low",
-  "sig": "SKIP_ENTRY|not new and not top trending; 24h volume 405 XRP too low",
+  "pool_xrp": 20715,
+  "reasons": "not new and not top trending; 24h volume 344 XRP too low",
+  "sig": "SKIP_ENTRY|not new and not top trending; 24h volume 344 XRP too low",
   "sig_dip_bounce": "SKIP|only .% below h high (ledger spot)",
   "sig_slow_scalp": "ELIGIBLE|",
   "top10_cache": {
@@ -8126,7 +8149,7 @@
   },
   "url": "https://xrpl.to/token/rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000",
   "verdict": "SKIP_ENTRY",
-  "warnings": "top-10 holders own 34%"
+  "warnings": ""
  },
  "rwoUFvP1nmT8gvYEAstKMjBwUojB3P75Gd-4752554D50000000000000000000000000000000": {
   "first_seen": "2026-11-08T13:29:09+00:00",
