@@ -6,9 +6,9 @@
  "excursion_backfill_exit_rows": 46,
  "excursion_backfill_fails": 0,
  "excursion_backfill_open": 35,
- "last_discovery": "2026-12-26T00:00:06+00:00",
- "last_discovery_t": 1798243206.9616911,
- "last_run": "2026-12-26T00:00:06+00:00",
+ "last_discovery": "2026-12-26T00:05:06+00:00",
+ "last_discovery_t": 1798243506.5600502,
+ "last_run": "2026-12-26T00:05:06+00:00",
  "last_scanned_ledger": 108207252,
  "last_stats": {
   "bought": {
@@ -16,7 +16,7 @@
    "dip_bounce": 0,
    "hold": 0,
    "plus5": 0,
-   "scalp": 4,
+   "scalp": 0,
    "slow_scalp": 0
   },
   "checked": 65,
@@ -31,13 +31,13 @@
   },
   "ohlc_calls": 0,
   "passed": 11,
-  "runtime_s": 24.1,
-  "seen": 144
+  "runtime_s": 24.4,
+  "seen": 143
  },
- "network_fee_xrp_used": 0.005081,
- "open_ledger_fee_xrp": 0.005081,
+ "network_fee_xrp_used": 0.005061,
+ "open_ledger_fee_xrp": 0.005061,
  "warnings": [],
- "xrp_usd": 0.81845,
+ "xrp_usd": 0.81756,
  "xrp_usd_src": "bitstamp",
  "xrplto_calls_last_discovery": 4,
  "xrplto_keyed": true,
