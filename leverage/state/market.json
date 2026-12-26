@@ -2,11 +2,11 @@
  "started": "2026-10-26T15:45:00+00:00",
  "start_price": 1.3024,
  "start_source": "binance_spot_data_api",
- "last_candle_ts": 1798323600,
+ "last_candle_ts": 1798324500,
  "baseline_xrp": 76.74295530367495,
- "last_close": 0.8025,
- "last_run": "2026-12-26T22:26:58+00:00",
+ "last_close": 0.8021,
+ "last_run": "2026-12-26T22:41:58+00:00",
  "last_source": "binance_spot_data_api",
  "last_funding_source": "okx_proxy",
- "candles_this_run": 40
+ "candles_this_run": 3
 }
