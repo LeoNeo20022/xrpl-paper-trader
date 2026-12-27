@@ -948,8 +948,8 @@
   "trustset_fees_xrp": 0.03166299999999997
  },
  "dip_bounce": {
-  "buys_today": 2,
-  "cash_usd": 64.479805,
+  "buys_today": 3,
+  "cash_usd": 54.479789,
   "closed": [
    {
     "amm_fee": 0.00255,
@@ -12862,7 +12862,7 @@
    "rwfGtVZKpPX6vb51xE5RGTgXkQ4W9wSUrz-53504C4153480000000000000000000000000000": 1793923380.3853269,
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1796219943.4692442
   },
-  "net_fees_xrp": 1.4184659999999605,
+  "net_fees_xrp": 1.4185059999999603,
   "positions": [
    {
     "amm_fee": 0.00023,
@@ -12872,7 +12872,7 @@
     "excursion_src": "live from 2026-12-27T10:16",
     "issuer": "rPeUGJhb6DrrTSRA8WPnae8fv4x3P6G7HS",
     "key": "rPeUGJhb6DrrTSRA8WPnae8fv4x3P6G7HS-535741524D000000000000000000000000000000",
-    "last_ratio_net": 1.0265,
+    "last_ratio_net": 1.0192,
     "legs": [],
     "name": "SWARM",
     "peak_hours": 7.35,
@@ -12902,11 +12902,11 @@
     "excursion_src": "live from 2026-12-27T21:18",
     "issuer": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ",
     "key": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ-4E4F525448000000000000000000000000000000",
-    "last_ratio_net": 0.9779,
+    "last_ratio_net": 0.9849,
     "legs": [],
     "name": "NORTH",
-    "peak_hours": 0.08,
-    "peak_x": 0.9789,
+    "peak_hours": 0.25,
+    "peak_x": 0.9849,
     "pool_xrp_entry": 20036.913667,
     "remaining": 1.0,
     "t": 1798406008.1600702,
@@ -12921,12 +12921,38 @@
     "warnings": [],
     "xrp_cost": 12.491880277819417,
     "xrp_usd_entry": 0.80052
+   },
+   {
+    "amm_fee": 0.00485,
+    "currency": "CNS",
+    "entry_eff_px": 1.593496628147153e-06,
+    "entry_spot": 1.5826868113299386e-06,
+    "issuer": "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB",
+    "key": "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB-CNS",
+    "legs": [],
+    "name": "CNS",
+    "pool_xrp_entry": 6412.467056,
+    "remaining": 1.0,
+    "t": 1798406908.1245987,
+    "tf": 0.0,
+    "tokens_gross": 7920138.201339518,
+    "tokens_net": 7866410.291527087,
+    "tp_done": false,
+    "trigger": "dip_bounce: 16.1% below 24h high 1.88651e-06 XRP, age 459.6d",
+    "ts": "2026-12-27T21:28:28+00:00",
+    "usd_cost": 10.0,
+    "warnings": [
+     "only 26% of LP burned (liquidity can be pulled)",
+     "top-10 holders own 36%"
+    ],
+    "xrp_cost": 12.535098275170476,
+    "xrp_usd_entry": 0.79776
    }
   ],
   "start_ts": "2026-10-24T13:37:52+00:00",
   "start_usd": 100.0,
   "start_xrp_usd": 1.28033,
-  "trustset_fees_xrp": 0.7091730000000068
+  "trustset_fees_xrp": 0.7091930000000068
  },
  "hold": {
   "buys_today": 1,
@@ -18596,7 +18622,7 @@
     "excursion_src": "live from 2026-12-25T20:02",
     "issuer": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q",
     "key": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX",
-    "last_ratio_net": 1.0887,
+    "last_ratio_net": 1.0874,
     "legs": [],
     "name": "PLX",
     "peak_hours": 45.57,
@@ -18653,7 +18679,7 @@
     "excursion_src": "live from 2026-12-25T23:45",
     "issuer": "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB",
     "key": "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB-CNS",
-    "last_ratio_net": 0.9814,
+    "last_ratio_net": 0.9603,
     "legs": [],
     "name": "CNS",
     "peak_hours": 4.27,
@@ -18665,7 +18691,7 @@
     "tokens_gross": 7501359.258650546,
     "tokens_net": 7461989.724634414,
     "tp_done": false,
-    "trough_x": 0.9814,
+    "trough_x": 0.9603,
     "ts": "2026-12-25T23:40:07+00:00",
     "usd_cost": 10.0,
     "warnings": [
@@ -18683,7 +18709,7 @@
     "excursion_src": "live from 2026-12-27T03:17",
     "issuer": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ",
     "key": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ-4E4F525448000000000000000000000000000000",
-    "last_ratio_net": 1.0605,
+    "last_ratio_net": 1.0681,
     "legs": [],
     "name": "NORTH",
     "peak_hours": 14.08,
@@ -24838,7 +24864,7 @@
     "excursion_src": "live from 2026-12-25T20:02",
     "issuer": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ",
     "key": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ-4E4F525448000000000000000000000000000000",
-    "last_ratio_net": 1.003,
+    "last_ratio_net": 1.0102,
     "legs": [],
     "name": "NORTH",
     "peak_hours": 45.57,
@@ -24894,7 +24920,7 @@
     "excursion_src": "live from 2026-12-26T03:26",
     "issuer": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q",
     "key": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX",
-    "last_ratio_net": 1.0843,
+    "last_ratio_net": 1.083,
     "legs": [],
     "name": "PLX",
     "peak_hours": 38.18,
