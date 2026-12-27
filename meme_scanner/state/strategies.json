@@ -948,8 +948,8 @@
   "trustset_fees_xrp": 0.03166299999999997
  },
  "dip_bounce": {
-  "buys_today": 1,
-  "cash_usd": 74.479821,
+  "buys_today": 2,
+  "cash_usd": 64.479805,
   "closed": [
    {
     "amm_fee": 0.00255,
@@ -12862,7 +12862,7 @@
    "rwfGtVZKpPX6vb51xE5RGTgXkQ4W9wSUrz-53504C4153480000000000000000000000000000": 1793923380.3853269,
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1796219943.4692442
   },
-  "net_fees_xrp": 1.4184259999999607,
+  "net_fees_xrp": 1.4184659999999605,
   "positions": [
    {
     "amm_fee": 0.00023,
@@ -12872,7 +12872,7 @@
     "excursion_src": "live from 2026-12-27T10:16",
     "issuer": "rPeUGJhb6DrrTSRA8WPnae8fv4x3P6G7HS",
     "key": "rPeUGJhb6DrrTSRA8WPnae8fv4x3P6G7HS-535741524D000000000000000000000000000000",
-    "last_ratio_net": 1.0492,
+    "last_ratio_net": 1.0265,
     "legs": [],
     "name": "SWARM",
     "peak_hours": 7.35,
@@ -12893,12 +12893,35 @@
     ],
     "xrp_cost": 12.43239883135451,
     "xrp_usd_entry": 0.80435
+   },
+   {
+    "amm_fee": 0.01,
+    "currency": "4E4F525448000000000000000000000000000000",
+    "entry_eff_px": 0.000200357070732117,
+    "entry_spot": 0.00019823083281421872,
+    "issuer": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ",
+    "key": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ-4E4F525448000000000000000000000000000000",
+    "legs": [],
+    "name": "NORTH",
+    "pool_xrp_entry": 20036.913667,
+    "remaining": 1.0,
+    "t": 1798406008.1600702,
+    "tf": 0.0,
+    "tokens_gross": 63016.837998792886,
+    "tokens_net": 62348.08800195233,
+    "tp_done": false,
+    "trigger": "dip_bounce: 15.9% below 24h high 0.000235812 XRP, age 428.0d",
+    "ts": "2026-12-27T21:13:28+00:00",
+    "usd_cost": 10.0,
+    "warnings": [],
+    "xrp_cost": 12.491880277819417,
+    "xrp_usd_entry": 0.80052
    }
   ],
   "start_ts": "2026-10-24T13:37:52+00:00",
   "start_usd": 100.0,
   "start_xrp_usd": 1.28033,
-  "trustset_fees_xrp": 0.7091530000000068
+  "trustset_fees_xrp": 0.7091730000000068
  },
  "hold": {
   "buys_today": 1,
@@ -18538,7 +18561,7 @@
     "excursion_src": "live from 2026-12-25T20:02",
     "issuer": "rJfQFeHTZcnRsY4Ba5sJVKUhLs48E9apBn",
     "key": "rJfQFeHTZcnRsY4Ba5sJVKUhLs48E9apBn-5055505045540000000000000000000000000000",
-    "last_ratio_net": 1.0175,
+    "last_ratio_net": 1.0176,
     "legs": [],
     "name": "PUPPET",
     "peak_hours": 24.73,
@@ -18568,7 +18591,7 @@
     "excursion_src": "live from 2026-12-25T20:02",
     "issuer": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q",
     "key": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX",
-    "last_ratio_net": 1.0919,
+    "last_ratio_net": 1.0896,
     "legs": [],
     "name": "PLX",
     "peak_hours": 45.57,
@@ -18598,7 +18621,7 @@
     "excursion_src": "live from 2026-12-25T20:02",
     "issuer": "rDFXbW2ZZCG5WgPtqwNiA2xZokLMm9ivmN",
     "key": "rDFXbW2ZZCG5WgPtqwNiA2xZokLMm9ivmN-50484E4958000000000000000000000000000000",
-    "last_ratio_net": 1.0293,
+    "last_ratio_net": 1.0296,
     "legs": [],
     "name": "PHNIX",
     "peak_hours": 31.24,
@@ -18625,7 +18648,7 @@
     "excursion_src": "live from 2026-12-25T23:45",
     "issuer": "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB",
     "key": "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB-CNS",
-    "last_ratio_net": 1.0207,
+    "last_ratio_net": 0.982,
     "legs": [],
     "name": "CNS",
     "peak_hours": 4.27,
@@ -18637,7 +18660,7 @@
     "tokens_gross": 7501359.258650546,
     "tokens_net": 7461989.724634414,
     "tp_done": false,
-    "trough_x": 0.99,
+    "trough_x": 0.982,
     "ts": "2026-12-25T23:40:07+00:00",
     "usd_cost": 10.0,
     "warnings": [
@@ -18655,7 +18678,7 @@
     "excursion_src": "live from 2026-12-27T03:17",
     "issuer": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ",
     "key": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ-4E4F525448000000000000000000000000000000",
-    "last_ratio_net": 1.1374,
+    "last_ratio_net": 1.0616,
     "legs": [],
     "name": "NORTH",
     "peak_hours": 14.08,
@@ -24780,7 +24803,7 @@
     "excursion_src": "live from 2026-12-25T20:02",
     "issuer": "rJfQFeHTZcnRsY4Ba5sJVKUhLs48E9apBn",
     "key": "rJfQFeHTZcnRsY4Ba5sJVKUhLs48E9apBn-5055505045540000000000000000000000000000",
-    "last_ratio_net": 1.0175,
+    "last_ratio_net": 1.0176,
     "legs": [],
     "name": "PUPPET",
     "peak_hours": 24.73,
@@ -24810,7 +24833,7 @@
     "excursion_src": "live from 2026-12-25T20:02",
     "issuer": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ",
     "key": "razRVbPbtNtFt5TTa63XE122uRzoYooEpJ-4E4F525448000000000000000000000000000000",
-    "last_ratio_net": 1.0757,
+    "last_ratio_net": 1.0041,
     "legs": [],
     "name": "NORTH",
     "peak_hours": 45.57,
@@ -24837,7 +24860,7 @@
     "excursion_src": "live from 2026-12-26T03:26",
     "issuer": "rBFJGmWj6YaabVCxfsjiCM8pfYXs8xFdeC",
     "key": "rBFJGmWj6YaabVCxfsjiCM8pfYXs8xFdeC-UGA",
-    "last_ratio_net": 0.9785,
+    "last_ratio_net": 0.9818,
     "legs": [],
     "name": "UGA",
     "peak_hours": 0.58,
@@ -24866,7 +24889,7 @@
     "excursion_src": "live from 2026-12-26T03:26",
     "issuer": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q",
     "key": "rGLEgQdktoN4Be5thhk6seg1HifGPBxY5Q-PLX",
-    "last_ratio_net": 1.0874,
+    "last_ratio_net": 1.0852,
     "legs": [],
     "name": "PLX",
     "peak_hours": 38.18,
@@ -49645,8 +49668,8 @@
   "trustset_fees_xrp": 0.8398840000000167
  },
  "slow_scalp": {
-  "buys_today": 4,
-  "cash_usd": 1.964141,
+  "buys_today": 5,
+  "cash_usd": 1.835691,
   "closed": [
    {
     "amm_fee": 0.00311,
@@ -66306,6 +66329,49 @@
     "warnings": [],
     "xrp_cost": 12.413878716404941,
     "xrp_usd_entry": 0.80555
+   },
+   {
+    "amm_fee": 0.00214,
+    "closed_ts": "2026-12-27T21:13:28+00:00",
+    "currency": "UGA",
+    "entry_eff_px": 0.01296304703049384,
+    "entry_spot": 0.012917530067830661,
+    "excursion_src": "live from 2026-12-26T20:31",
+    "issuer": "rBFJGmWj6YaabVCxfsjiCM8pfYXs8xFdeC",
+    "key": "rBFJGmWj6YaabVCxfsjiCM8pfYXs8xFdeC-UGA",
+    "last_ratio_net": 0.9937,
+    "legs": [
+     {
+      "fraction_of_buy": 1.0,
+      "pnl_usd_gross": -0.0588,
+      "pnl_usd_net": -0.1284,
+      "pnl_xrp_gross": 0.009053,
+      "pnl_xrp_net": -0.07795,
+      "reason": "time limit 24h (x0.99 net)",
+      "ts": "2026-12-27T21:13:28+00:00"
+     }
+    ],
+    "name": "UGA",
+    "peak_hours": 24.78,
+    "peak_x": 0.9937,
+    "pnl_usd_net": -0.1284,
+    "pnl_xrp_net": -0.07795,
+    "pool_xrp_entry": 9008.94927,
+    "remaining": 0.0,
+    "t": 1798316800.7026157,
+    "tf": 0.0,
+    "tokens_gross": 960.664401968917,
+    "tokens_net": 957.29123471793,
+    "tp_done": false,
+    "trigger": "slow_scalp: new/top-15 trending, round trip 0.43% <= 2.0%",
+    "trough_x": 0.9829,
+    "ts": "2026-12-26T20:26:40+00:00",
+    "usd_cost": 10.0,
+    "warnings": [
+     "only 49% of LP burned (liquidity can be pulled)"
+    ],
+    "xrp_cost": 12.409411297528045,
+    "xrp_usd_entry": 0.80584
    }
   ],
   "day": "2026-12-27",
@@ -66318,7 +66384,7 @@
    "r4tQnePn6NDdfcCYEbKhPu97jUQsyTSWBB-CNS": 1798242606.3382795,
    "r9Qk4VGodriw2xKLG9sRbTXWgknkz9TkDd-5465646479000000000000000000000000000000": 1798073932.2926903,
    "r9sH6YEVRyg8uYaKfyk1EfH36Lfq7a8PUD-544F544F00000000000000000000000000000000": 1794764099.9196115,
-   "rBFJGmWj6YaabVCxfsjiCM8pfYXs8xFdeC-UGA": 1794293514.511627,
+   "rBFJGmWj6YaabVCxfsjiCM8pfYXs8xFdeC-UGA": 1798406008.1600702,
    "rCULtAKrKbQjk1Tpmg5hkw4dpcf9S9KCs-43554C5400000000000000000000000000000000": 1798182211.0277436,
    "rDAgpQSwp41PCrG7LyqxtAxbvssFM7rH6d-246D617800000000000000000000000000000000": 1797931906.4114602,
    "rDFXbW2ZZCG5WgPtqwNiA2xZokLMm9ivmN-50484E4958000000000000000000000000000000": 1798280674.6194043,
@@ -66372,38 +66438,8 @@
    "rwfGtVZKpPX6vb51xE5RGTgXkQ4W9wSUrz-53504C4153480000000000000000000000000000": 1794703883.202312,
    "rwgNTwrsZKPe7xYCy4emjFAYpgnuioHSkd-4255524E00000000000000000000000000000000": 1797071422.715981
   },
-  "net_fees_xrp": 1.3312899999999375,
+  "net_fees_xrp": 1.331369999999937,
   "positions": [
-   {
-    "amm_fee": 0.00214,
-    "currency": "UGA",
-    "entry_eff_px": 0.01296304703049384,
-    "entry_spot": 0.012917530067830661,
-    "excursion_src": "live from 2026-12-26T20:31",
-    "issuer": "rBFJGmWj6YaabVCxfsjiCM8pfYXs8xFdeC",
-    "key": "rBFJGmWj6YaabVCxfsjiCM8pfYXs8xFdeC-UGA",
-    "last_ratio_net": 0.9904,
-    "legs": [],
-    "name": "UGA",
-    "peak_hours": 13.74,
-    "peak_x": 0.9933,
-    "pool_xrp_entry": 9008.94927,
-    "remaining": 1.0,
-    "t": 1798316800.7026157,
-    "tf": 0.0,
-    "tokens_gross": 960.664401968917,
-    "tokens_net": 957.29123471793,
-    "tp_done": false,
-    "trigger": "slow_scalp: new/top-15 trending, round trip 0.43% <= 2.0%",
-    "trough_x": 0.9829,
-    "ts": "2026-12-26T20:26:40+00:00",
-    "usd_cost": 10.0,
-    "warnings": [
-     "only 49% of LP burned (liquidity can be pulled)"
-    ],
-    "xrp_cost": 12.409411297528045,
-    "xrp_usd_entry": 0.80584
-   },
    {
     "amm_fee": 0.00218,
     "currency": "50484E4958000000000000000000000000000000",
@@ -66412,7 +66448,7 @@
     "excursion_src": "live from 2026-12-27T10:31",
     "issuer": "rDFXbW2ZZCG5WgPtqwNiA2xZokLMm9ivmN",
     "key": "rDFXbW2ZZCG5WgPtqwNiA2xZokLMm9ivmN-50484E4958000000000000000000000000000000",
-    "last_ratio_net": 0.9908,
+    "last_ratio_net": 0.9911,
     "legs": [],
     "name": "PHNIX",
     "peak_hours": 0.33,
@@ -66440,11 +66476,11 @@
     "excursion_src": "live from 2026-12-27T17:02",
     "issuer": "rJwLNwaBUh9a7ajk9FeeLAuA791wVe3oyg",
     "key": "rJwLNwaBUh9a7ajk9FeeLAuA791wVe3oyg-50524F4649540000000000000000000000000000",
-    "last_ratio_net": 0.9829,
+    "last_ratio_net": 0.9911,
     "legs": [],
     "name": "PROFIT",
-    "peak_hours": 0.08,
-    "peak_x": 0.9829,
+    "peak_hours": 4.27,
+    "peak_x": 0.9911,
     "pool_xrp_entry": 43512.759831,
     "remaining": 1.0,
     "t": 1798390629.7837768,
@@ -66470,7 +66506,7 @@
     "excursion_src": "live from 2026-12-27T17:02",
     "issuer": "rGG3wQ4kUzd7Jnmk1n5NWPZjjut62kCBfC",
     "key": "rGG3wQ4kUzd7Jnmk1n5NWPZjjut62kCBfC-41524D5900000000000000000000000000000000",
-    "last_ratio_net": 1.0004,
+    "last_ratio_net": 1.0,
     "legs": [],
     "name": "ARMY",
     "peak_hours": 0.58,
@@ -66489,11 +66525,36 @@
     "warnings": [],
     "xrp_cost": 12.465408491436264,
     "xrp_usd_entry": 0.80222
+   },
+   {
+    "amm_fee": 0.00284,
+    "currency": "46555A5A59000000000000000000000000000000",
+    "entry_eff_px": 5.8262129113057545e-05,
+    "entry_spot": 5.809521762731074e-05,
+    "issuer": "rhCAT4hRdi2Y9puNdkpMzxrdKa5wkppR62",
+    "key": "rhCAT4hRdi2Y9puNdkpMzxrdKa5wkppR62-46555A5A59000000000000000000000000000000",
+    "legs": [],
+    "name": "FUZZY",
+    "pool_xrp_entry": 534448.661121,
+    "remaining": 1.0,
+    "t": 1798406008.1600702,
+    "tf": 0.0,
+    "tokens_gross": 215024.24447321368,
+    "tokens_net": 214408.2351260962,
+    "tp_done": false,
+    "trigger": "slow_scalp: new/top-15 trending, round trip 0.57% <= 2.0%",
+    "ts": "2026-12-27T21:13:28+00:00",
+    "usd_cost": 10.0,
+    "warnings": [
+     "only 24% of LP burned (liquidity can be pulled)"
+    ],
+    "xrp_cost": 12.491880277819417,
+    "xrp_usd_entry": 0.80052
    }
   ],
   "start_ts": "2026-10-24T13:37:52+00:00",
   "start_usd": 100.0,
   "start_xrp_usd": 1.28033,
-  "trustset_fees_xrp": 0.6655790000000099
+  "trustset_fees_xrp": 0.66561900000001
  }
 }
