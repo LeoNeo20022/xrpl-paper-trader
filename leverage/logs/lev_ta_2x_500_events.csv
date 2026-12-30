@@ -178,3 +178,4 @@ ts,event,price,qty_xrp,notional_usd,margin_usd,fee_usd,stop,target,liq_price,why
 2026-12-29T16:00:00+00:00,FUNDING,0.7497,,,,,,,,okx_proxy,,-0.016616,2.34706026756e-05,,,binance_spot_data_api,PAPER-NOT-REAL
 2026-12-30T00:00:00+00:00,FUNDING,0.7504,,,,,,,,okx_proxy,,-0.024509,3.45876389324e-05,,,binance_spot_data_api,PAPER-NOT-REAL
 2026-12-30T08:00:00+00:00,FUNDING,0.7566,,,,,,,,okx_proxy,,-0.019437,2.72050133412e-05,,,binance_spot_data_api,PAPER-NOT-REAL
+2026-12-30T16:00:00+00:00,FUNDING,0.7497,,,,,,,,okx_proxy,,-0.054578,7.70938562772e-05,,,binance_spot_data_api,PAPER-NOT-REAL
