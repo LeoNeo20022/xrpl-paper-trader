@@ -51481,7 +51481,7 @@
     "excursion_src": "live from 2026-12-30T10:42",
     "issuer": "rsEaYfqdZKNbD3SK55xzcjPm3nDrMj4aUT",
     "key": "rsEaYfqdZKNbD3SK55xzcjPm3nDrMj4aUT-5852504200000000000000000000000000000000",
-    "last_ratio_net": 0.9653,
+    "last_ratio_net": 0.9652,
     "legs": [],
     "name": "XRPB",
     "peak_hours": 0.08,
@@ -51493,7 +51493,7 @@
     "tokens_gross": 33824.424314631455,
     "tokens_net": 33551.440188278044,
     "tp_done": false,
-    "trough_x": 0.9653,
+    "trough_x": 0.9652,
     "ts": "2026-12-30T10:37:22+00:00",
     "usd_cost": 10.0,
     "warnings": [
