@@ -6453,3 +6453,4 @@ ts,coin,decision,in_position,long_scout,short_scout,idle_guard,chart_reader,long
 2027-01-01T21:30:00+00:00,XRPUSDT,IDLE,FLAT,IDLE,IDLE,IDLE,IDLE,0,0,0,0,no uptrend,extreme fear (F&G 19): one trigger not enough,choppy ADX 15,no clear structure,-0.001,0.97,2.83,84,19,,1,1,down,down,below,1.04,up,,
 2027-01-01T21:45:00+00:00,XRPUSDT,IDLE,FLAT,IDLE,SHORT,IDLE,IDLE,0,0.8,0,0,no uptrend,downtrend + breakdown below 24h low 0.7376 + MACD turning down,choppy ADX 15,no clear structure,-0.001,0.97,2.83,84,19,,1,1,down,down,below,1.04,up,,
 2027-01-01T22:00:00+00:00,XRPUSDT,IDLE,FLAT,IDLE,IDLE,IDLE,IDLE,0,0,0,0,no uptrend,"downtrend, no bounce/breakdown",choppy ADX 16,no clear structure,-0.001,1.2,2.83,83,19,,1,1,down,down,below,-0.32,,,
+2027-01-01T22:15:00+00:00,XRPUSDT,IDLE,FLAT,IDLE,IDLE,IDLE,IDLE,0,0,0,0,no uptrend,"downtrend, no bounce/breakdown",choppy ADX 16,no clear structure,-0.001,1.2,2.83,83,19,,1,1,down,down,below,-0.32,,,
