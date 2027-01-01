@@ -13,7 +13,7 @@
  "max_dd_pct": 7.9620488007433154,
  "realised_usd": -26.071449812269634,
  "last_signal_ts": 1798729200,
- "last_funding_ts": 1798761600,
+ "last_funding_ts": 1798790400,
  "last_stop_ts": 1798732500,
  "ties": [],
  "shadows": [],
@@ -21,13 +21,13 @@
   "LONG": 3,
   "SHORT": 39,
   "TIE": 0,
-  "IDLE": 6354
+  "IDLE": 6386
  },
- "last_run": "2027-01-01T07:36:42+00:00",
+ "last_run": "2027-01-01T15:49:43+00:00",
  "crowded_votes": 1852,
  "rules_fired": {
   "R6": 140,
-  "R3": 1440,
+  "R3": 1444,
   "R1": 496
  },
  "max_dd_usd": 39.810244003716605,
