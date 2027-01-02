@@ -13,7 +13,7 @@
  "max_dd_pct": 19.35649011334618,
  "realised_usd": -68.21485988700942,
  "last_signal_ts": 1798729200,
- "last_funding_ts": 1798848000,
+ "last_funding_ts": 1798876800,
  "last_stop_ts": 1798732500,
  "ties": [],
  "shadows": [],
@@ -21,9 +21,9 @@
   "LONG": 3,
   "SHORT": 39,
   "TIE": 0,
-  "IDLE": 6432
+  "IDLE": 6458
  },
- "last_run": "2027-01-02T03:05:48+00:00",
+ "last_run": "2027-01-02T09:37:06+00:00",
  "crowded_votes": 1852,
  "rules_fired": {
   "R6": 140,
