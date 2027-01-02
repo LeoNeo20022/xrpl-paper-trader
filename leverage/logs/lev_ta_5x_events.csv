@@ -187,3 +187,4 @@ ts,event,price,qty_xrp,notional_usd,margin_usd,fee_usd,stop,target,liq_price,why
 2027-01-01T22:00:00+00:00,OPEN_SHORT,0.73873,251.507,185.7959,37.1592,0.0929,0.74695,0.72229,0.88207,"MACD in downtrend, ATR 0.0055",,,,,,binance_spot_data_api,PAPER-NOT-REAL
 2027-01-02T00:00:00+00:00,FUNDING,0.7298,,,,,,,,okx_proxy,,0.002704,-1.4730231103e-05,,,binance_spot_data_api,PAPER-NOT-REAL
 2027-01-02T00:10:00+00:00,TAKE_PROFIT_SHORT,0.72229,251.507,,,0.03633,,,,,4.0039,0.0027,,,,binance_spot_data_api,PAPER-NOT-REAL
+2027-01-02T17:00:00+00:00,OPEN_SHORT,0.70875,290.324,205.7655,41.1531,0.10288,0.71785,0.69053,0.84626,"MACD in downtrend, ATR 0.0061",,,,,,binance_spot_data_api,PAPER-NOT-REAL
